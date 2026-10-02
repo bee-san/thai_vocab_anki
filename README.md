@@ -2,7 +2,51 @@
 
 ## Project status
 
-**Full implementation plan.** This repository contains the specification for a personal Thai vocabulary Anki deck and, as the build proceeds, its pipeline and data. Progress, decisions, and the next step are tracked in [PROGRESS.md](PROGRESS.md).
+**Built and released as v1.0.0.** The plan below has been implemented: 1,500 notes, word and sentence audio for every note, light and dark templates, a three-a-day preset, a 30-card pilot, and automated, native-Anki and browser validation. Native-speaker proofreading and phone-app testing are still pending (see [docs/VALIDATION.md](docs/VALIDATION.md)). Progress and decisions are logged in [PROGRESS.md](PROGRESS.md).
+
+### Start studying
+
+1. Download `Thai_From_Zero_1.5K.apkg` from the [v1.0.0 release](https://github.com/bee-san/thai_vocab_anki/releases/tag/v1.0.0) and import it into Anki (or start with `Thai_From_Zero_1.5K_Pilot.apkg`, the first 30 cards; importing the full deck later keeps their reviews).
+2. Keep "Import deck presets" on. Check the deck options: **3 new cards/day**, **9999 reviews/day**, **Ascending position**, **Order gathered**, **show new cards after reviews**.
+3. Open `Start_Here.html` from the release's guide zip for the first session, grading, the romanisation toggle, and a tones refresher.
+4. On each card, read the word and its sentence, decide what the word means, reveal, listen to the word and the sentence, and say both once. Again if you missed the meaning, Good if you knew it.
+
+| What you get | Actual v1.0.0 |
+| --- | --- |
+| Notes / cards | 1,500 / 1,500, in teaching order (pilot: 30) |
+| Examples using only earlier words (after card 100) | 1,400 of 1,400 (100%) |
+| Word audio | 1,370 human (Lingopolo), 130 synthetic (Edge TTS, Thai voices) |
+| Sentence audio | 998 human (Lingopolo 966, Tatoeba 32), 502 synthetic |
+| Words with a "read as" respelling | 160 |
+
+Browse: [all 1,500 words](docs/WORDS.md) · [design decisions](docs/DESIGN.md) · [validation evidence](docs/VALIDATION.md) · [50-note spot-check](docs/SPOT_CHECK.md) · [sources and licences](SOURCES.md) · [authoring rules](docs/AUTHORING.md) · [media manifest](data/media-manifest.json)
+
+![Answer side at phone width](docs/images/answer-mobile.png)
+
+### Build and validate
+
+Requires Python 3.12 with [uv](https://docs.astral.sh/uv/), ffmpeg/ffprobe, Docker (for Anki's backend, whose wheel needs glibc ≥ 2.35) and a Chromium binary (`CHROMIUM_PATH`).
+
+```sh
+uv sync --python 3.12 --extra test
+.venv/bin/python scripts/fetch_sources.py        # frequency lists, Wiktionary, Tatoeba (cached in .cache/)
+.venv/bin/python scripts/lingopolo_index.py      # one-time polite crawl of Lingopolo's dictionary listing
+.venv/bin/python scripts/build_candidates.py     # data/candidates.tsv
+.venv/bin/python scripts/extract_wiktionary.py   # data/sources/wiktionary-deck.json
+.venv/bin/python scripts/check_entries.py        # vocabulary rule for data/examples/*.txt
+.venv/bin/python scripts/fetch_audio.py          # human audio first, Edge TTS for gaps (cached)
+.venv/bin/python deck.py                         # build/*.apkg, build/notes.json
+.venv/bin/python scripts/make_docs.py            # previews, Start Here, docs/WORDS.md
+.venv/bin/pytest -q
+.venv/bin/python scripts/validate.py             # content, pronunciation, audio, packages
+scripts/validate_anki.sh                         # native Anki 26.9.3 in a disposable container
+.venv/bin/python scripts/validate_visuals.py     # layouts, contrast, playback, screenshots
+.venv/bin/python scripts/make_release.py         # build/release/ with SHA256SUMS
+```
+
+The editable sources are `data/wordlist.txt` (one line per entry, in teaching order) and `data/examples/*.txt` (one segmented example per entry); see [docs/AUTHORING.md](docs/AUTHORING.md). Generated audio lives in `media/` (gitignored); its provenance and checksums are in `data/media-manifest.json`.
+
+The sections below are the implementation plan the build follows.
 
 The deck is inspired by [Kaishi 1.5k](https://github.com/donkuri/kaishi) and follows the owner's [Spanish From Zero · 1.5K](https://github.com/bee-san/spanish_anki) plan. Its Thai curriculum, examples, and design are selected independently. It is not an official Kaishi adaptation or an affiliated release.
 
@@ -86,6 +130,8 @@ Every source below was actually requested from this build machine on 2 October 2
 | Forvo | Direct requests (HTTP 403 in the alphabet project); API needs credentials | Not usable | Proprietary | Not used |
 
 **Feasibility conclusion:** human word recordings are available for roughly 80–90% of the likely vocabulary through Lingopolo's listing (with Lingua Libre/Commons as a small fallback), and about 8,800 human sentence recordings exist (Lingopolo ≈8,200, Tatoeba 588 licensed) for sentences that happen to fit; Edge TTS reliably fills every gap with a Thai voice of the right gender. The build cannot honestly be advertised as fully native-recorded. Sentence audio will be mostly synthetic because examples are written to the curriculum constraint; actual human/synthetic counts are reported separately for words and sentences.
+
+**Actual result (v1.0.0):** 1,370 of 1,500 word clips are human (Lingopolo). Sentence audio turned out better than expected: a finder listed recorded Lingopolo and Tatoeba sentences that already satisfy the vocabulary rule for an entry, and reviewers adopted them where they were at least as good, so 998 of 1,500 examples have a native recording (502 synthetic). No Commons recording qualified under the native-speaker rule.
 
 ## 3. Vocabulary selection
 
@@ -210,7 +256,7 @@ Each manifest entry records its card association, role (word/sentence), human/sy
 
 ### Canonical vocabulary data
 
-One editable source of truth (`data/entries/*.yaml`, in teaching order) covers, per entry:
+One editable source of truth, in teaching order: `data/wordlist.txt` (one line per entry: headword with optional sense suffix, part of speech, meaning, short gloss, classifier, note, topic tags) and `data/examples/*.txt` (one line per entry: segmented example, translation, sentence note, glossed extras). Together they cover, per entry:
 
 - Stable identifier (independent of position), teaching position, Thai headword, part of speech, primary meaning, other senses, classifier.
 - Segmented example, English translation, optional per-token glosses, example source (authored / Lingopolo / Tatoeba), usage note, topic tags.

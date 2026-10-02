@@ -29,7 +29,7 @@ nav{position:sticky;top:0;z-index:5;background:#1f2b29;color:#fff;padding:10px 1
 nav input[type=search]{padding:6px 8px;border-radius:6px;border:0;min-width:180px}
 nav label{white-space:nowrap}
 .pair{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;padding:14px 8px;border-bottom:1px solid #cfc7b3}
-.pair .card{width:100%;max-width:480px;border-radius:14px;box-shadow:0 1px 4px rgba(0,0,0,.15);overflow:hidden}
+.pair .card{width:100%;max-width:660px;border-radius:14px;box-shadow:0 1px 4px rgba(0,0,0,.15);overflow:hidden}
 .side-label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#56655f;padding:6px 18px 0}
 .nightMode .side-label{color:#a9bbb3}
 .hide-answers .answer-side{display:none}

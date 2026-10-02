@@ -674,7 +674,7 @@ In actual teaching order (card position = new-card order). Romanisation is Paibo
 | 655 | ผล | pǒn | result; effect | มันได้ผลทุกครั้ง — It works every time. | H/H |
 | 656 | เจ้าของ | jâo-kɔ̌ɔng | owner | ผมเป็นเจ้าของร้านนี้ — I'm the owner of this shop. | H/H |
 | 657 | ยอมรับ | yɔɔm-ráp | to accept; to admit | ฉันยอมรับว่าฉันผิด — I admit I was wrong. | H/H |
-| 658 | ชัดเจน | chát-jeen | clear | คุณออกเสียงภาษาไทยได้ชัดเจน — You pronounce Thai very clearly. | H/H |
+| 658 | ชัดเจน | chát-jeen | clear | คุณออกเสียงภาษาไทยได้ชัดเจน — You pronounce Thai clearly. | H/H |
 | 659 | พิเศษ | pí-sèet | special; extra | วันนี้มีอะไรพิเศษไหมคะ — Is there anything special today? | H/S |
 | 660 | ช่วง | chûuang | period; range | ราคาอาหารขึ้นมากในช่วงนี้ — Food prices have gone up a lot lately. | H/H |
 | 661 | รักษา | rák-sǎa | to treat (illness); to keep | หมอรักษาเขาจนหายค่ะ — The doctor treated him until he recovered. | H/S |
