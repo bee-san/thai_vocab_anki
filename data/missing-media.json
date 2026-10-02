@@ -1,0 +1,13 @@
+[
+ {
+  "text": "ฉันซื้อเสื้อผ้าใหม่ค่ะ",
+  "voice": "th-TH-PremwadeeNeural",
+  "error": "synthesis failed: No audio was received. Please verify that your parameters are correct."
+ },
+ {
+  "entry_id": "เสื้อผ้า",
+  "role": "sentence",
+  "text": "ฉันซื้อเสื้อผ้าใหม่ค่ะ",
+  "error": "no audio"
+ }
+]

@@ -48,3 +48,12 @@ Further rules, all enforced by `python scripts/check_entries.py --range 301-500`
 ช้า | พูด ช้า ๆ หน่อย ได้ ไหม คะ | Could you speak a bit more slowly? | ช้าๆ "slowly": ๆ repeats the word. |
 ห้องนอน | บ้าน นี้ มี ห้องนอน สาม ห้อง ค่ะ | This house has three bedrooms. | ห้อง is also the classifier for rooms. |
 ```
+
+## Preferring human-recorded sentences
+
+`python scripts/find_human_sentences.py` writes `data/human-sentence-candidates.tsv`: Lingopolo and CC BY 4.0 Tatoeba sentences that have a native recording, segment completely into deck words, and whose newest word is the entry (so they already satisfy the vocabulary rule). When a candidate is at least as good as the authored example, use it; its recording then becomes the sentence audio.
+
+- Copy the candidate's Thai **exactly**. The recording must match the text character for character. You may only drop `?`, `!` and `_` tokens (Thai rarely writes them; matching ignores them), add a sense suffix (`ที่#which`, `ผม#hair`, `ถูก#passive`, `คืน#return`, `ใต้#south`) where that sense is meant, or re-split tokens without changing characters.
+- Good candidates: natural, everyday, show the entry's primary meaning, at most about ten words. Skip dictionary-style fragments ("to be possible"), odd or overly specific content, and sentences whose meaning of the target differs from the card.
+- Write your own natural English translation for the meaning in context (no "(male polite form)" labels).
+- Keep or adapt the sentence note so it still fits the new example.
