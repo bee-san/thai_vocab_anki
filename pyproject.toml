@@ -1,0 +1,31 @@
+[project]
+name = "thai-from-zero-1500"
+version = "1.0.0"
+description = "Thai From Zero · 1.5K: a beginner Thai vocabulary deck packaged as an offline Anki deck"
+requires-python = ">=3.11"
+dependencies = [
+    "genanki==0.13.1",
+    "edge-tts==7.2.8",
+    "pythainlp==5.3.8",
+    "requests==2.34.2",
+    "beautifulsoup4==4.15.0",
+    "PyYAML==6.0.3",
+]
+
+[project.optional-dependencies]
+test = [
+    "playwright==1.63.0",
+    "pytest==9.1.1",
+]
+# Anki's own backend for native import/render validation. Its wheels need
+# glibc >= 2.35, so scripts/validate_anki.sh runs it in a Debian container.
+anki = [
+    "anki==26.9.3",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

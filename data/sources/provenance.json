@@ -1,0 +1,99 @@
+{
+  "tnc_freq.txt": {
+    "url": "https://github.com/PyThaiNLP/pythainlp/blob/v5.3.8/pythainlp/corpus/tnc_freq.txt",
+    "licence": "CC0 1.0 (PyThaiNLP corpus licence)",
+    "package": "pythainlp==5.3.8",
+    "sha256": "554984d62e8735e2705bb30b06096d5710d0c9011e340ab717134e10d6dd0dda",
+    "retrieved_at": "2026-10-02T08:58:25+00:00"
+  },
+  "ttc_freq.txt": {
+    "url": "https://github.com/PyThaiNLP/pythainlp/blob/v5.3.8/pythainlp/corpus/ttc_freq.txt",
+    "licence": "CC0 1.0 (PyThaiNLP corpus licence)",
+    "package": "pythainlp==5.3.8",
+    "sha256": "add82083660baa939f2103f1dfde74f6de90ce48e7fb94965d55fc785121dc89",
+    "retrieved_at": "2026-10-02T08:58:25+00:00"
+  },
+  "opensubtitles_th_50k.txt": {
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/th/th_50k.txt",
+    "licence": "CC BY-SA 4.0 (FrequencyWords content; derived from OpenSubtitles 2018)",
+    "bytes": 1504712,
+    "sha256": "20e7052f2d64222e1420c5d0b4ed6b68cd6290f0cf8b908d8bc6b0af781b6083",
+    "committed": true,
+    "retrieved_at": "2026-10-02T08:58:25+00:00"
+  },
+  "wiktionary_chula_top2000.wiki": {
+    "url": "https://en.wiktionary.org/w/index.php?title=Wiktionary:Frequency_lists/Thai_Chula&action=raw",
+    "licence": "CC BY-SA 4.0 (Wiktionary)",
+    "bytes": 48257,
+    "sha256": "ef4a31df315d4a0fc2124a217e3d6cef04900fc4be0aaab937797439179f2821",
+    "committed": true,
+    "retrieved_at": "2026-10-02T08:58:25+00:00"
+  },
+  "wiktionary_200_basic_thai_words.wiki": {
+    "url": "https://en.wiktionary.org/w/index.php?title=Appendix:200_basic_Thai_words&action=raw",
+    "licence": "CC BY-SA 4.0 (Wiktionary)",
+    "bytes": 5235,
+    "sha256": "9b279be27189d0b9f1a5dcf74d8a0dfbb3606207ef2e8953e95893eeea46dc57",
+    "committed": true,
+    "retrieved_at": "2026-10-02T08:58:25+00:00"
+  },
+  "kaikki-thai.jsonl": {
+    "url": "https://kaikki.org/dictionary/Thai/kaikki.org-dictionary-Thai.jsonl",
+    "licence": "CC BY-SA 4.0 and GFDL (Wiktionary, extracted by kaikki.org/wiktextract)",
+    "bytes": 50456126,
+    "sha256": "202acdc93b99bfeb240d48ee48a9f520160a85aa951ecb653eeb3d93b0b6fb57",
+    "committed": false,
+    "retrieved_at": "2026-10-02T08:58:25+00:00"
+  },
+  "tha_sentences.tsv.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/tha/tha_sentences.tsv.bz2",
+    "licence": "CC BY 2.0 FR (Tatoeba sentences)",
+    "bytes": 72082,
+    "sha256": "d03a70b0189cf410e3b6ce4d6e0daa4062a01518d71ed1efd2fbed619669e5a4",
+    "committed": false,
+    "retrieved_at": "2026-10-02T08:58:25+00:00"
+  },
+  "tha-eng_links.tsv.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/tha/tha-eng_links.tsv.bz2",
+    "licence": "CC BY 2.0 FR (Tatoeba links)",
+    "bytes": 29147,
+    "sha256": "77ef983b1c2dcfca59b43ece5066a578f84968278b08a3828ed9b18c04b47fc5",
+    "committed": false,
+    "retrieved_at": "2026-10-02T08:58:25+00:00"
+  },
+  "eng_sentences.tsv.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+    "licence": "CC BY 2.0 FR (Tatoeba sentences)",
+    "bytes": 24887945,
+    "sha256": "f0568ae34496f8a03758ce6821b68da04b1fe67a9300de8d26d50494ae5aceab",
+    "committed": false,
+    "retrieved_at": "2026-10-02T08:58:25+00:00"
+  },
+  "sentences_with_audio.tar.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/sentences_with_audio.tar.bz2",
+    "licence": "Metadata; each recording carries its own licence column",
+    "bytes": 6378949,
+    "sha256": "8c26d4fb2764115f093a9cf263bccf2d16e0b7fd14a5c0246e20941abaf432fa",
+    "committed": false,
+    "retrieved_at": "2026-10-02T08:58:25+00:00"
+  },
+  "tatoeba-thai.json": {
+    "derived_from": [
+      "tha_sentences.tsv.bz2",
+      "tha-eng_links.tsv.bz2",
+      "eng_sentences.tsv.bz2",
+      "sentences_with_audio.tar.bz2"
+    ],
+    "licence": "Sentences CC BY 2.0 FR; recordings per-row licence (only CC BY 4.0 rows are used)",
+    "sentences": 6851,
+    "with_audio": 721,
+    "sha256": "a2085d4734c953fe51016f939cd7f881644e119caae5240054c6aff264664664"
+  },
+  "lingualibre-thai.json": {
+    "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation-tha",
+    "licence": "Per file (Lingua Libre recordings are normally CC BY-SA 4.0)",
+    "files": 289,
+    "words": 289,
+    "sha256": "b9c1c9c17b7672d8da7ad8f16be2e40ba96e17cc630096480c95e2c8a03db354"
+  }
+}
