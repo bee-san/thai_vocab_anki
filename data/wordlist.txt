@@ -1,0 +1,1509 @@
+# Thai From Zero · 1.5K — ordered word list (teaching order = line order).
+# Columns: thai | pos | meaning | gloss | classifier | note | tags
+#   thai        headword exactly as written; "#sense" makes a distinct ID for a homograph (shown without it)
+#   pos         n v adj adv pron part prep conj num clf intj det q phr aux
+#   meaning     primary English meaning shown on the card
+#   gloss       short label for word-by-word breakdowns (defaults to the first part of meaning)
+#   classifier  usual classifier(s) for countable nouns, separated by "/"
+#   note        one concise usage note (optional)
+#   tags        topic tags, space separated
+สวัสดี | intj | hello; goodbye | hello | | Used at any time of day, for hello and for goodbye. Add ครับ or ค่ะ to be polite. | greetings
+ครับ | part | polite particle (male speaker) | (polite, male) | | Men end polite sentences with ครับ. On its own it also means "yes". | particle
+ค่ะ | part | polite particle (female speaker, statements) | (polite, female) | | Women end polite statements with ค่ะ; in questions they use คะ. On its own it means "yes". | particle
+ขอบคุณ | intj | thank you | thank you | | | greetings
+ไม่ | adv | not; no | not | | Goes before a verb or adjective: ไม่ไป "not go". | function
+ใช่ | adj | yes; that's right | yes, right | | Confirms what was said. ไม่ใช่ means "no, it isn't". | function
+ผม | pron | I; me (male speaker) | I (male) | | The polite "I" for men. Women say ฉัน or ดิฉัน. | pronoun
+ไป | v | to go | go | | | action
+มา | v | to come | come | | | action
+ไหม | part | yes/no question particle | (question) | | Turns a statement into a yes/no question. Usually said mái, not the dictionary mǎi. | particle question
+คุณ | pron | you | you | | The polite "you" for adults; also a title before a name (คุณสมชาย). | pronoun
+คะ | part | polite particle (female speaker, questions) | (polite question, female) | | Women use high-tone คะ in questions and falling-tone ค่ะ in statements. | particle
+ฉัน | pron | I; me | I | | Used by women, and by anyone in casual speech and songs. Often said chán. | pronoun
+กิน | v | to eat | eat | | กินข้าว "eat rice" means "have a meal". More polite: ทาน. | food action
+ข้าว | n | rice; a meal | rice; meal | จาน | Falling tone. Do not confuse with ข่าว "news" or ขาว "white". | food
+เอา | v | to take; to want (an item) | take; want | | เอา + noun is how you order: เอากาแฟ "I'll have coffee". | action
+น้ำ | n | water | water | แก้ว/ขวด | Also starts many liquid words: น้ำแข็ง "ice". | drink
+อะไร | q | what | what | | Thai question words stay where the answer would go: กินอะไร "eat what?" | question
+ชื่อ | n | name; to be called | name | | Also a verb: ผมชื่อ... "my name is ...". | people
+ดี | adj | good | good | | | describe
+มี | v | to have; there is | have; there is | | มีน้ำไหม "Is there any water?" | function
+ได้ | aux | can; to be able to; to get | can | | After a verb it means "can": ไปได้ "can go". | function
+อยาก | aux | to want to (do) | want to | | Followed by a verb: อยากกิน "want to eat". | feeling
+คน | n | person; people | person | คน | Also the classifier for people: สองคน "two people". | people
+อาหาร | n | food | food | อย่าง | | food
+ไทย | n | Thai; Thailand | Thai | | คนไทย "a Thai person"; ประเทศไทย "Thailand". | place
+เป็น | v | to be (someone or something) | be | | Links to a noun: เป็นครู "is a teacher". Adjectives need no verb: ร้อน "(it's) hot". | function
+อร่อย | adj | delicious; tasty | tasty | | | food describe
+มาก | adv | very; a lot | very | | Comes after the word it describes: ดีมาก "very good". | quantity
+นี่ | pron | this | this | | Stands alone: นี่อะไร "What is this?" After a noun use นี้. | function
+นั่น | pron | that | that | | | function
+ใคร | q | who | who | | | question
+ไหน | q | where; which | where; which | | ไปไหน "Where are you going?" is also a casual greeting. | question
+อยู่ | v | to be (at a place); to live; to stay | be at; live | | After a verb it shows an ongoing action: ทำอะไรอยู่ "What are you doing?" | function
+บ้าน | n | house; home | house | หลัง | | home
+ที่ไหน | q | where | where | | | question
+ห้องน้ำ | n | bathroom; toilet | bathroom | ห้อง | ห้อง "room" + น้ำ "water". | home
+ที่ | prep | at; in (a place) | at | | Another ที่ links a description ("that, which"); it has its own card later. | function
+กับ | prep | with; and | with; and | | ผมกับคุณ "you and I". | function
+เขา | pron | he; she; they | he; she | | Usually said káo in conversation. | pronoun
+เรา | pron | we; us | we | | Can also mean "I" in casual speech. | pronoun
+ทำ | v | to do; to make | do; make | | | action
+ทำงาน | v | to work | work | | | work
+ดู | v | to look; to watch | look; watch | | ดูทีวี "watch TV". | action
+พูด | v | to speak; to say | speak | | | communication
+ภาษา | n | language | language | ภาษา | ภาษาไทย "the Thai language". | communication
+นิดหน่อย | adv | a little | a little | | | quantity
+เข้าใจ | v | to understand | understand | | | communication
+รู้ | v | to know (a fact) | know | | For knowing a person, use รู้จัก. | communication
+ขอโทษ | intj | sorry; excuse me | sorry | | | greetings
+ไม่เป็นไร | phr | it's OK; never mind; you're welcome | it's OK | | The usual reply to thanks or an apology. | greetings
+ใช่ไหม | part | …, right? (checking question) | right? | | Asks for confirmation: คุณเป็นครูใช่ไหม "You're a teacher, right?" | particle question
+ชอบ | v | to like | like | | | feeling
+นะ | part | softening particle (…, OK?) | (softener) | | Makes a sentence warmer or more persuasive. | particle
+หนึ่ง | num | one | one | | | number
+สอง | num | two | two | | | number
+สาม | num | three | three | | | number
+กี่ | q | how many | how many | | Followed by a classifier: กี่คน "how many people?" | question number
+สี่ | num | four | four | | | number
+ห้า | num | five | five | | | number
+บาท | n | baht (Thai currency) | baht | | | money
+เท่าไหร่ | q | how much; how many | how much | | Standard spelling: เท่าไร. นี่เท่าไหร่ "How much is this?" | question money
+แพง | adj | expensive | expensive | | | shopping
+ถูก | adj | cheap | cheap | | Also means "correct". Before a verb it marks the passive (later card). | shopping
+ซื้อ | v | to buy | buy | | | shopping
+ขาย | v | to sell | sell | | Rising tone. Opposite: ซื้อ "buy". | shopping
+ร้าน | n | shop; store | shop | ร้าน | | place shopping
+นี้ | det | this (after a noun) | this | | ร้านนี้ "this shop". On its own, use นี่. | function
+วันนี้ | n | today | today | | | time
+พรุ่งนี้ | n | tomorrow | tomorrow | | | time
+เมื่อวาน | n | yesterday | yesterday | | Also เมื่อวานนี้. | time
+จะ | aux | will; going to | will | | Marks the future or an intention, before the verb. | function
+แล้ว | adv | already; now (a change) | already | | Between two actions it means "and then". | function
+ยัง | adv | still; (not) yet | still; yet | | ยังไม่ "not yet". | function
+กาแฟ | n | coffee | coffee | แก้ว | | drink
+ชา | n | tea | tea | แก้ว | | drink
+หรือ | conj | or | or | | Also a question tag: กินข้าวหรือยัง "Have you eaten yet?" | function
+ร้อน | adj | hot | hot | | | weather
+เย็น | adj | cool; cold (to the touch) | cool; cold | | Also "evening". | weather
+หิว | adj | hungry | hungry | | หิวน้ำ "thirsty". | feeling food
+ดื่ม | v | to drink | drink | | Everyday speech often uses กิน for drinks too. | drink
+นอน | v | to sleep; to lie down | sleep | | | action
+เหนื่อย | adj | tired | tired | | | feeling
+สบาย | adj | well; comfortable | well; comfortable | | สบายดีไหม "How are you?" | feeling greetings
+สบายดี | adj | fine; well | fine | | สบายดีไหม "How are you?" สบายดี "I'm fine". | greetings feeling
+ด้วย | adv | too; also; with | too | | ช่วยด้วย "Help!" | function
+ก็ | adv | also; then; so | also; then | | A very common linking word. Read as gɔ̂, with a short falling tone. | function
+แต่ | conj | but | but | | | function
+และ | conj | and | and | | Mostly written or formal; speech often uses กับ or แล้วก็. | function
+เงิน | n | money; silver | money | | | money
+ต้อง | aux | must; to have to | must | | | function
+ช่วย | v | to help; please (do) | help | | ช่วย + verb is a polite request: ช่วยพูดช้าๆ "please speak slowly". | action
+เพื่อน | n | friend | friend | คน | | people
+แม่ | n | mother | mother | คน | | family
+พ่อ | n | father | father | คน | | family
+พ่อแม่ | n | parents | parents | | | family
+ลูก | n | child (son or daughter) | child | คน | Also the classifier for fruit and balls. | family
+พี่ | n | older sibling; you (to someone older) | older sibling | คน | Also used as "you" or "I" with someone a little older. | family pronoun
+น้อง | n | younger sibling; you (to someone younger) | younger sibling | คน | | family pronoun
+ที่นี่ | pron | here | here | | | place
+ตอนนี้ | n | now | now | | | time
+เวลา | n | time | time | | | time
+อีก | adv | more; again; another | more; again | | อีกครั้ง "once more". | quantity
+ขอ | v | to ask for; may I have | ask for | | ขอ + noun: ขอน้ำ "water, please". ขอ + verb: "may I ...". | communication
+หน่อย | adv | a little; (softens a request) | a bit; please | | ขอ… หน่อย and ช่วย… หน่อย make requests polite. | particle
+รอ | v | to wait | wait | | | action
+เห็น | v | to see | see | | | action
+ฟัง | v | to listen | listen | | | communication
+บอก | v | to tell | tell | | | communication
+ถาม | v | to ask (a question) | ask | | | communication
+อ่าน | v | to read | read | | | school
+เขียน | v | to write | write | | | school
+เรียน | v | to study; to learn | study | | | school
+หนังสือ | n | book | book | เล่ม | | school
+ครู | n | teacher | teacher | คน | | people school
+โรงเรียน | n | school | school | แห่ง | | place school
+เด็ก | n | child; kid | child | คน | | people
+ผู้ชาย | n | man; male | man | คน | | people
+ผู้หญิง | n | woman; female | woman | คน | | people
+รถ | n | car; vehicle | car | คัน | Covers many vehicles: รถเมล์ "bus", รถไฟ "train". | travel
+ถนน | n | road; street | road | สาย | | place travel
+ไกล | adj | far | far | | Mid tone, glai. Do not confuse with ใกล้ "near". | direction
+ใกล้ | adj | near; close | near | | Falling tone, glâi. Opposite: ไกล "far". | direction
+หก | num | six | six | | | number
+เจ็ด | num | seven | seven | | | number
+แปด | num | eight | eight | | | number
+เก้า | num | nine | nine | | | number
+สิบ | num | ten | ten | | | number
+วัน | n | day | day | วัน | | time
+ปี | n | year | year | | | time
+เดือน | n | month | month | เดือน | | time
+ชั่วโมง | n | hour | hour | | | time
+นาที | n | minute | minute | | | time
+เช้า | n | morning | morning | | | time
+คืน | n | night | night | คืน | | time
+คืนนี้ | n | tonight | tonight | | | time
+เมื่อคืน | n | last night | last night | | | time
+กลับ | v | to return; to go back | return | | กลับบ้าน "go home". | action travel
+เข้า | v | to enter; to go in | enter | | | action
+ออก | v | to go out; to leave | go out | | | action
+ขึ้น | v | to go up; to get on | go up | | ขึ้นรถ "get in or on a vehicle". | action
+ลง | v | to go down; to get off | go down | | | action
+นั่ง | v | to sit | sit | | | action
+เดิน | v | to walk | walk | | | action
+เดินเล่น | v | to go for a walk; to stroll | stroll | | | action
+ยืน | v | to stand | stand | | | action
+รัก | v | to love | love | | | feeling
+คิด | v | to think | think | | | communication
+คิดถึง | v | to miss (someone) | miss | | | feeling
+สวย | adj | beautiful; pretty | pretty | | | describe
+ใหญ่ | adj | big | big | | | describe
+เล็ก | adj | small | small | | | describe
+ใหม่ | adj | new | new | | | describe
+เก่า | adj | old (of things) | old | | For people, use แก่. | describe
+เร็ว | adj | fast; quick | fast | | | describe
+ช้า | adj | slow | slow | | | describe
+นาน | adj | (for) a long time | long (time) | | | time
+ตอน | n | time; period; at (a time) | time; at | | ตอนเช้า "in the morning". | time
+ตอนนั้น | n | at that time; then | at that time | | | time
+เมื่อไหร่ | q | when | when | | Standard spelling: เมื่อไร. | question time
+ทำไม | q | why | why | | | question
+ยังไง | q | how | how | | Spoken form of อย่างไร. | question
+เพราะ | conj | because | because | | As an adjective it means "melodious": เสียงเพราะ. | function
+ถ้า | conj | if | if | | | function
+ก่อน | adv | before; first | before; first | | ไปก่อนนะ "I'm off (before you)". | time
+หลัง | prep | after; behind; back | after; back | | Also the classifier for houses. | time direction
+ทุก | det | every | every | | ทุกวัน "every day". | quantity
+บ้าง | adv | some; any | some | | ทำอะไรบ้าง "What (things) did you do?" | quantity
+น้อย | adj | few; little | little | | | quantity
+หลาย | det | many; several | many | | หลายคน "many people". | quantity
+ทั้ง | det | all; whole; both | all; whole | | ทั้งวัน "all day". | quantity
+คำ | n | word | word | คำ | | communication
+ใจ | n | heart; mind | heart | ดวง | Part of many feeling words: ดีใจ "glad", เสียใจ "sorry". | feeling
+ดีใจ | adj | glad; happy | glad | | | feeling
+เสียใจ | adj | sad; sorry | sad; sorry | | | feeling
+กลัว | v | to be afraid (of) | afraid | | | feeling
+สนุก | adj | fun; enjoyable | fun | | | feeling
+เล่น | v | to play | play | | | action
+เพลง | n | song | song | เพลง | | media
+ร้องเพลง | v | to sing | sing | | | media
+หนัง | n | movie; skin; leather | movie | เรื่อง | ดูหนัง "watch a movie". | media
+ทีวี | n | TV | TV | เครื่อง | | media home
+โทรศัพท์ | n | telephone | phone | เครื่อง | | communication
+โทร | v | to phone; to call | call | | Short for โทรศัพท์. | communication
+เปิด | v | to open; to turn on | open | | | action
+ปิด | v | to close; to turn off | close | | | action
+ประตู | n | door | door | บาน | | home
+ห้อง | n | room | room | ห้อง | | home
+ห้องนอน | n | bedroom | bedroom | ห้อง | | home
+ใน | prep | in; inside | in | | | direction function
+บน | prep | on; above | on | | | direction
+ใต้ | prep | under; south | under | | | direction
+ข้าง | n | side; beside | side | ข้าง | ข้างบ้าน "next door". | direction
+ข้างใน | n | inside | inside | | | direction
+ข้างนอก | n | outside | outside | | | direction
+ข้างหน้า | n | in front; ahead | in front | | | direction
+ข้างหลัง | n | behind; at the back | behind | | | direction
+ข้างบน | n | above; upstairs | above | | | direction
+ข้างล่าง | n | below; downstairs | below | | | direction
+ซ้าย | n | left | left | | | direction
+ขวา | n | right (direction) | right | | | direction
+ตรง | adj | straight; exactly | straight | | ตรงไป "go straight on". | direction
+เลี้ยว | v | to turn | turn | | | travel
+ตลาด | n | market | market | แห่ง | | place shopping
+ไก่ | n | chicken | chicken | ตัว | | food animal
+หมู | n | pig; pork | pork | ตัว | | food animal
+ปลา | n | fish | fish | ตัว | | food animal
+ไข่ | n | egg | egg | ฟอง | Low tone. Do not confuse with ไข้ "fever". | food
+ผัก | n | vegetable | vegetable | | | food
+ผลไม้ | n | fruit | fruit | ลูก | | food
+เผ็ด | adj | spicy | spicy | | | food
+หวาน | adj | sweet | sweet | | | food
+จาน | n | plate; dish | plate | ใบ | Also a classifier for plates of food: ข้าวสองจาน. | food
+แก้ว | n | glass (for drinking) | glass | ใบ | Also a classifier: กาแฟสองแก้ว "two coffees". | food
+ร้านอาหาร | n | restaurant | restaurant | ร้าน | | place food
+ร้านกาแฟ | n | café; coffee shop | café | ร้าน | | place drink
+อิ่ม | adj | full (after eating) | full | | | food
+ตัว | clf | classifier for animals, clothes, tables and chairs | (classifier: body) | | As a noun it means "body; self". | classifier
+อัน | clf | classifier for small objects | (classifier: item) | | The general classifier to use when unsure. | classifier
+หมา | n | dog | dog | ตัว | Formal or polite: สุนัข. | animal
+แมว | n | cat | cat | ตัว | | animal
+สี | n | colour | colour | สี | Colour words follow สี: สีแดง "red". | color
+แดง | adj | red | red | | | color
+ขาว | adj | white | white | | Rising tone; ข้าว "rice" is falling. | color
+ดำ | adj | black | black | | | color
+เสื้อ | n | shirt; top | shirt | ตัว | เสื้อผ้า "clothes". | clothing
+ใส่ | v | to put in; to wear | put in; wear | | | action clothing
+ใช้ | v | to use | use | | | action
+ให้ | v | to give; to let | give | | Before a verb it means "let / have someone do". | function
+จ่าย | v | to pay | pay | | | money
+ราคา | n | price | price | | | money shopping
+ลด | v | to reduce; to discount | reduce | | ลดได้ไหม "Can you give a discount?" | shopping
+เปลี่ยน | v | to change | change | | | action
+ลอง | v | to try | try | | ลองดู "give it a try". | action
+ชิม | v | to taste; to sample | taste | | | food
+ว่า | conj | that (before what is said or thought) | that | | ผมคิดว่า… "I think that …". Also a verb, "to say". | function
+คือ | v | is; namely; that is | is (=) | | Links two things that are the same; เป็น gives a role. | function
+ของ | prep | of; belonging to | of | | Also a noun, "thing(s)": ซื้อของ "go shopping". | function
+มัน | pron | it | it | | Also used casually, sometimes rudely, for people. | pronoun
+เธอ | pron | she; you (to a friend) | she; you | | In conversation it often means "you" between friends or partners. | pronoun
+พวก | n | group; (makes a plural) | group | | พวกเรา "we", พวกเขา "they". | pronoun
+พวกเรา | pron | we; us (all of us) | we | | | pronoun
+พวกเขา | pron | they; them | they | | | pronoun
+ตัวเอง | pron | oneself; yourself | oneself | | Between partners it can mean "you". | pronoun
+เอง | adv | oneself; by oneself; just | oneself | | ผมทำเอง "I'll do it myself". | function
+นั้น | det | that (after a noun) | that | | วันนั้น "that day". | function
+โน่น | pron | that over there | over there | | Far from both speaker and listener. | function
+ที่นั่น | pron | there | there | | | place
+อย่า | aux | don't (command) | don't | | อย่าไป "Don't go". | function
+กำลัง | aux | (be) doing right now | -ing | | กำลังกิน "is eating". As a noun it means "strength". | function
+เคย | aux | have ever; used to | ever | | เคยไปไหม "Have you ever been?" | function
+ควร | aux | should | should | | | function
+อาจ | aux | may; might | might | | Often อาจจะ. | function
+คง | aux | probably; must be | probably | | | function
+เลย | adv | at all; really; so | at all; really | | ไม่… เลย "not at all". At the start of a clause: "so". | function
+จริง | adj | true; real | true; real | | จริงเหรอ "Really?" | describe
+เหรอ | part | really? (surprised question) | really? | | Spoken form of หรือ as a question tag. | particle
+สิ | part | do it! (urging particle) | (urging) | | ไปสิ "Go on, go!" | particle
+ล่ะ | part | what about …?; then | (what about) | | แล้วคุณล่ะ "And you?" | particle
+จัง | adv | so; really (casual) | so | | ร้อนจัง "It's so hot!" | particle
+กว่า | adv | more than; -er | more than | | ใหญ่กว่า "bigger"; ดีกว่า "better". | quantity
+มากกว่า | adv | more than | more than | | | quantity
+ที่สุด | adv | the most; -est | most | | ดีที่สุด "the best". | quantity
+เหมือน | adj | like; the same as | like | | | describe
+เหมือนกัน | adv | too; the same | too; same | | ผมก็เหมือนกัน "Me too". | function
+กัน | adv | together; each other | together | | ไปกัน "Let's go (together)". | function
+ด้วยกัน | adv | together | together | | | function
+แล้วก็ | conj | and then; and also | and then | | | function
+เพื่อ | prep | for; in order to | for; to | | | function
+สำหรับ | prep | for | for | | | function
+จาก | prep | from | from | | | function
+ถึง | v | to arrive; to reach; until | arrive; until | | | function travel
+ตั้งแต่ | prep | since; from | since | | | time
+จน | conj | until; so … that | until | | As an adjective it means "poor". | function
+ตาม | v | to follow; according to | follow | | | function
+ระหว่าง | prep | between; during | between | | | function
+เกี่ยวกับ | prep | about; concerning | about | | | function
+อย่าง | n | kind; like; as | kind; like | อย่าง | Also counts kinds of things: สองอย่าง "two kinds". | function
+แบบ | n | style; type; like | type; like | แบบ | Also a very common filler: "like, kind of". | function
+สิ่ง | n | thing | thing | สิ่ง | | abstract
+เรื่อง | n | story; matter; subject | matter; story | เรื่อง | Also the classifier for stories and films. | abstract
+ปัญหา | n | problem | problem | | ไม่มีปัญหา "no problem". | abstract
+งาน | n | work; job; event; party | work; event | | | work
+เสียง | n | sound; voice | sound | | | communication
+ได้ยิน | v | to hear | hear | | | communication
+เจอ | v | to meet; to find | meet; find | | Casual; more formal: พบ. | action
+รู้จัก | v | to know (a person or place) | know (someone) | | | communication
+จำ | v | to remember | remember | | | communication
+ลืม | v | to forget | forget | | | communication
+เชื่อ | v | to believe | believe | | | communication
+รู้สึก | v | to feel | feel | | | feeling
+ต้องการ | v | to need; to want | need | | More formal than อยาก or อยากได้. | feeling
+หา | v | to look for | look for | | ไปหา… also means "go to see (someone)". | action
+ทำให้ | v | to make; to cause | make; cause | | ทำให้ดีใจ "make (someone) happy". | function
+เริ่ม | v | to start | start | | | action
+หยุด | v | to stop | stop | | | action
+จบ | v | to finish; to end | finish | | | action
+เสร็จ | v | to be finished; done | done | | ทำเสร็จแล้ว "It's done". | action
+พร้อม | adj | ready | ready | | | describe
+เลือก | v | to choose | choose | | | action
+ส่ง | v | to send | send | | | action
+รับ | v | to receive; to pick up | receive | | ไปรับ "go and pick (someone) up". | action
+พา | v | to take (someone); to lead | take (someone) | | พาไป "take (someone) along". | action travel
+ถือ | v | to hold; to carry | hold | | | action
+วาง | v | to put down; to place | put down | | | action
+เก็บ | v | to keep; to collect; to tidy away | keep | | | action
+หาย | v | to disappear; to get better | disappear | | หายแล้ว "(I'm) better now". | action health
+ตาย | v | to die | die | | | health
+เกิด | v | to be born; to happen | be born; happen | | | action
+อายุ | n | age | age | | อายุเท่าไหร่ "How old are you?" | people
+ชีวิต | n | life | life | | | abstract
+ตา | n | eye | eye | ข้าง | Also "maternal grandfather". | body
+หู | n | ear | ear | ข้าง | | body
+ปาก | n | mouth | mouth | | | body
+มือ | n | hand | hand | ข้าง | | body
+หัว | n | head | head | หัว | | body
+หน้า | n | face; front; next | face; front | | เดือนหน้า "next month". | body
+พี่ชาย | n | older brother | older brother | คน | | family
+พี่สาว | n | older sister | older sister | คน | | family
+น้องชาย | n | younger brother | younger brother | คน | | family
+น้องสาว | n | younger sister | younger sister | คน | | family
+ลูกชาย | n | son | son | คน | | family
+ลูกสาว | n | daughter | daughter | คน | | family
+สามี | n | husband | husband | คน | Casual: ผัว (can sound crude). | family
+ภรรยา | n | wife | wife | คน | Casual: เมีย (can sound crude). | family
+แฟน | n | boyfriend; girlfriend; partner | partner | คน | From English "fan"; also used for a spouse. | family
+ครอบครัว | n | family | family | ครอบครัว | | family
+ตื่น | v | to wake up | wake up | | | action
+อาบน้ำ | v | to take a shower or bath | shower | | อาบ "bathe" + น้ำ "water". | home
+ล้าง | v | to wash (hands, dishes, a car) | wash | | For clothes use ซัก. | home
+ทำอาหาร | v | to cook | cook | | | food home
+ครัว | n | kitchen | kitchen | | | home
+โต๊ะ | n | table; desk | table | ตัว | | home
+เก้าอี้ | n | chair | chair | ตัว | | home
+เตียง | n | bed | bed | เตียง | | home
+หน้าต่าง | n | window | window | บาน | | home
+ไฟ | n | fire; light; electricity | light; fire | ดวง | เปิดไฟ "turn on the light". | home
+แอร์ | n | air conditioner | air con | เครื่อง | From English "air". | home
+ตู้เย็น | n | fridge | fridge | ใบ/ตู้ | ตู้ "cabinet" + เย็น "cold". | home
+นม | n | milk | milk | กล่อง/ขวด | | drink
+น้ำแข็ง | n | ice | ice | ก้อน | | drink
+ขวด | n | bottle | bottle | ใบ | Also a classifier: น้ำสองขวด "two bottles of water". | food
+กุ้ง | n | shrimp; prawn | shrimp | ตัว | | food animal
+เนื้อ | n | meat; beef | meat; beef | ชิ้น | เนื้อวัว "beef". | food
+ก๋วยเตี๋ยว | n | noodle soup; rice noodles | noodles | ชาม | | food
+ชาม | n | bowl | bowl | ใบ | Also a classifier: ก๋วยเตี๋ยวสองชาม "two bowls of noodles". | food
+น้ำตาล | n | sugar; brown | sugar | | สีน้ำตาล "brown". | food color
+เค็ม | adj | salty | salty | | | food
+เปรี้ยว | adj | sour | sour | | | food
+ขนม | n | snack; sweets; dessert | snack | ชิ้น | | food
+ขนมปัง | n | bread | bread | แผ่น | | food
+กล้วย | n | banana | banana | ลูก/หวี | | food
+มะม่วง | n | mango | mango | ลูก | | food
+ส้ม | n | orange (fruit); orange (colour) | orange | ลูก | | food color
+ทอด | v | to fry | fry | | ไก่ทอด "fried chicken". | food
+ผัด | v | to stir-fry | stir-fry | | ผัดไทย "pad thai". | food
+ข้าวผัด | n | fried rice | fried rice | จาน | | food
+ผัดไทย | n | pad thai | pad thai | จาน | | food
+ต้ม | v | to boil | boil | | ต้มยำ "tom yum". | food
+ต้มยำ | n | tom yum (hot and sour soup) | tom yum | ถ้วย | | food
+สั่ง | v | to order; to command | order | | สั่งอาหาร "order food". | food
+เมนู | n | menu | menu | | | food
+บิล | n | bill; check | bill | ใบ | เช็คบิล "the bill, please". | food money
+ทอน | v | to give change | give change | | เงินทอน "change". | money
+เงินทอน | n | change (money given back) | change | | | money
+สตางค์ | n | money (casual); satang | money | | 100 satang = 1 baht; colloquially "cash". | money
+บัตร | n | card; ticket | card | ใบ | | money
+รถเมล์ | n | bus (city) | bus | คัน | | travel
+รถไฟ | n | train | train | ขบวน | | travel
+เครื่องบิน | n | airplane | plane | ลำ | | travel
+เรือ | n | boat; ship | boat | ลำ | | travel
+แท็กซี่ | n | taxi | taxi | คัน | | travel
+มอเตอร์ไซค์ | n | motorbike | motorbike | คัน | | travel
+จักรยาน | n | bicycle | bicycle | คัน | | travel
+ขับ | v | to drive | drive | | | travel
+จอด | v | to park; to stop (a vehicle) | park; stop | | จอดตรงนี้ "stop here". | travel
+ตรงนี้ | pron | right here; this spot | right here | | | place
+ตรงนั้น | pron | over there; that spot | there | | | place
+เดินทาง | v | to travel; to make a journey | travel | | | travel
+หนังสือเดินทาง | n | passport | passport | เล่ม | Everyday speech also says พาสปอร์ต. | travel
+เที่ยว | v | to go out; to visit (for fun) | go out; tour | | ไปเที่ยว "go on a trip / go out". | travel
+ทะเล | n | sea | sea | | | nature
+ภูเขา | n | mountain | mountain | ลูก | | nature
+แม่น้ำ | n | river | river | สาย | | nature
+สนามบิน | n | airport | airport | แห่ง | | place travel
+สถานี | n | station | station | สถานี | | place travel
+โรงพยาบาล | n | hospital | hospital | แห่ง | | place health
+โรงแรม | n | hotel | hotel | แห่ง | | place travel
+ธนาคาร | n | bank | bank | แห่ง | | place money
+วัด | n | temple (Buddhist) | temple | วัด | | place
+ประเทศ | n | country | country | ประเทศ | ประเทศไทย "Thailand". | place
+เมือง | n | city; town | city | เมือง | | place
+กรุงเทพ | n | Bangkok | Bangkok | | The full name is longer: กรุงเทพมหานคร. | place
+ต่างประเทศ | n | abroad; foreign countries | abroad | | | place
+ฝรั่ง | n | Westerner; guava | Westerner | คน | A neutral everyday word for white Westerners; it also means "guava". | people
+จีน | n | China; Chinese | Chinese | | | place
+ญี่ปุ่น | n | Japan; Japanese | Japanese | | | place
+อังกฤษ | n | England; English | English | | ภาษาอังกฤษ "English (language)". | place
+ฝน | n | rain | rain | | ฝนตก "it rains" (rain falls). | weather
+ตก | v | to fall; to drop | fall | | | weather action
+อากาศ | n | air; weather | weather | | | weather
+หนาว | adj | cold (weather) | cold | | | weather
+แดด | n | sunshine; sunlight | sunshine | | แดดร้อน "the sun is hot". | weather
+ลม | n | wind | wind | | | weather
+เขียว | adj | green | green | | | color
+เหลือง | adj | yellow | yellow | | | color
+ฟ้า | n | sky; light blue | sky | | สีฟ้า "light blue". | color nature
+กางเกง | n | trousers; pants | trousers | ตัว | | clothing
+รองเท้า | n | shoes | shoes | คู่ | | clothing
+คู่ | n | pair; couple | pair | คู่ | Also a classifier: รองเท้าสองคู่ "two pairs of shoes". | quantity
+หมวก | n | hat | hat | ใบ | | clothing
+กระเป๋า | n | bag; pocket | bag | ใบ | | clothing
+ผม#hair | n | hair (on the head) | hair | เส้น | The same word as ผม "I (male)"; context tells you which. | body
+ฟัน | n | tooth; teeth | tooth | ซี่ | | body
+แปรงฟัน | v | to brush one's teeth | brush teeth | | | home
+ยาสีฟัน | n | toothpaste | toothpaste | หลอด | | home
+ท้อง | n | stomach; belly | stomach | | ปวดท้อง "stomach ache". | body health
+ขา | n | leg | leg | ข้าง | | body
+แขน | n | arm | arm | ข้าง | | body
+เท้า | n | foot | foot | ข้าง | | body
+จมูก | n | nose | nose | | | body
+เจ็บ | adj | hurt; painful | hurt | | | health
+ปวด | v | to ache | ache | | ปวดหัว "headache". | health
+ป่วย | adj | sick; ill | sick | | | health
+ไข้ | n | fever | fever | | Falling tone. Do not confuse with ไข่ "egg". | health
+ยา | n | medicine | medicine | เม็ด | กินยา "take medicine". | health
+แก่ | adj | old (of people) | old | | Opposite of หนุ่ม/สาว. For things, use เก่า. | describe
+หนุ่ม | adj | young (man) | young man | คน | | people
+สาว | adj | young (woman) | young woman | คน | | people
+อ้วน | adj | fat | fat | | | describe
+ผอม | adj | thin | thin | | | describe
+สะอาด | adj | clean | clean | | | describe
+สกปรก | adj | dirty | dirty | | | describe
+ทำความสะอาด | v | to clean | clean | | | home
+ยาว | adj | long | long | | | describe
+สั้น | adj | short | short | | | describe
+หนัก | adj | heavy | heavy | | | describe
+ว่าง | adj | free; empty; available | free | | ว่างไหม "Are you free?" | describe
+ยุ่ง | adj | busy | busy | | | describe
+น่ารัก | adj | cute; lovely | cute | | | describe
+หล่อ | adj | handsome | handsome | | | describe
+เก่ง | adj | good at; skilful | good at | | | describe
+ใจดี | adj | kind | kind | | | describe
+ยาก | adj | difficult | difficult | | | describe
+ง่าย | adj | easy | easy | | | describe
+สูง | adj | tall; high | tall | | | describe
+มืด | adj | dark | dark | | | describe
+ยี่สิบ | num | twenty | twenty | | Not สองสิบ. | number
+ร้อย | num | hundred | hundred | | | number
+พัน | num | thousand | thousand | | | number
+ครึ่ง | n | half | half | | | number
+โมง | n | o'clock (daytime hours) | o'clock | | บ่ายสองโมง "2 p.m.". | time
+ทุ่ม | n | o'clock (evening, 7–11 p.m.) | o'clock (evening) | | สองทุ่ม "8 p.m.". | time
+เที่ยง | n | noon | noon | | เที่ยงคืน "midnight". | time
+บ่าย | n | afternoon | afternoon | | | time
+กลางคืน | n | night-time | night | | | time
+กลางวัน | n | daytime | daytime | | | time
+สัปดาห์ | n | week | week | | Everyday speech often uses อาทิตย์. | time
+อาทิตย์ | n | week; Sunday; sun | week | | | time
+วันจันทร์ | n | Monday | Monday | | | time
+วันอังคาร | n | Tuesday | Tuesday | | | time
+วันพุธ | n | Wednesday | Wednesday | | | time
+วันพฤหัสบดี | n | Thursday | Thursday | | Often shortened to วันพฤหัส. | time
+วันศุกร์ | n | Friday | Friday | | | time
+วันเสาร์ | n | Saturday | Saturday | | | time
+วันอาทิตย์ | n | Sunday | Sunday | | | time
+ที่แล้ว | adj | last (previous) | last | | อาทิตย์ที่แล้ว "last week". | time
+สอน | v | to teach | teach | | | school
+นักเรียน | n | student (school) | student | คน | | people school
+การบ้าน | n | homework | homework | | | school
+ห้องเรียน | n | classroom | classroom | ห้อง | | school
+มหาวิทยาลัย | n | university | university | แห่ง | | place school
+ปากกา | n | pen | pen | ด้าม | | school
+ภาพ | n | picture; image | picture | ภาพ | | media
+รูป | n | photo; picture; shape | photo | รูป/ใบ | ถ่ายรูป "take a photo". | media
+ถ่าย | v | to take (a photo, a video) | take (photo) | | | media
+ความ | n | (makes nouns of feelings and qualities) | -ness | | ความรัก "love", ความสุข "happiness". | function
+การ | n | (makes nouns of actions) | -ing | | การเรียน "studying", การเดินทาง "travel". | function
+ที่#which | conj | that; which; who (linking a description) | that; which | | คนที่ผมรัก "the person (that) I love". | function
+ซึ่ง | conj | which; who (formal) | which | | More formal than ที่. | function
+โดย | prep | by; via | by | | | function
+ท่าน | pron | you; he; she (respectful) | you (respectful) | | For monks, elders and people of high status. | pronoun
+ไว้ | v | to keep; (to do something in advance) | keep | | After a verb: เก็บไว้ "keep it". | function
+ทาง | n | way; path; direction | way | ทาง | ทางนี้ "this way". | direction
+เมื่อ | conj | when (at the time that) | when | | | time
+น่า | adv | worth doing; -able | worth; -able | | น่ากิน "looks tasty", น่าดู "worth seeing". | function
+น่าจะ | aux | should probably; is likely to | probably | | Shows a likely guess: น่าจะดี "it should be good". | function
+ครั้ง | n | time; occasion | time (occasion) | ครั้ง | สองครั้ง "twice". | time
+ต่อ | v | to continue; per; to | continue | | ทำต่อ "keep doing". | function
+ต่อไป | adv | next; from now on | next | | | time
+น่ะ | part | (casual emphasis particle) | (emphasis) | | | particle
+หรอก | part | (softens a denial) not really | (not really) | | ไม่หรอก "Not really". | particle
+แก | pron | you (very casual) | you (casual) | | Between close friends; rude to strangers. | pronoun
+พอ | adj | enough | enough | | พอแล้ว "That's enough". | quantity
+เถอะ | part | let's; (urging) | let's | | ไปเถอะ "Let's go". | particle
+เปล่า | adj | no; not; empty | no; empty | | หรือเปล่า ends a question: "… or not?"; เปล่า alone answers "no". | function
+หรือเปล่า | part | … or not? (question tag) | or not? | | ไปหรือเปล่า "Are you going or not?" | particle question
+เช่น | prep | such as; for example | such as | | | function
+หนู | n | mouse; I/you (a child or young woman) | mouse | ตัว | Also a pronoun used by children and young women. | animal pronoun
+เดี๋ยว | adv | in a moment; just a second | in a moment | | เดี๋ยวก่อน "Wait a moment". | time
+สามารถ | aux | to be able to; can | be able to | | Formal; speech uses ได้. | function
+สำคัญ | adj | important | important | | | describe
+มอง | v | to look at; to gaze | look at | | | action
+พบ | v | to meet; to find | meet | | More formal than เจอ. | action
+อย่างไร | q | how (formal) | how | | Speech: ยังไง. | question
+ผิด | adj | wrong | wrong | | | describe
+แน่นอน | adv | certainly; of course | of course | | | function
+ส่วน | n | part; as for | part | ส่วน | | function
+แค่ | adv | only; just | only | | | quantity
+แห่ง | n | place; (of) | place | | Also the classifier for places. | place
+เดียว | adj | single; only one | single | | คนเดียว "alone". | quantity
+อื่น | adj | other; else | other | | | describe
+ตกลง | v | to agree; OK | OK; agree | | ตกลงไหม "OK?" | communication
+ปล่อย | v | to let go; to release | let go | | | action
+เรียก | v | to call; to summon | call | | | communication
+แรก | adj | first | first | | ครั้งแรก "the first time". | number
+วิ่ง | v | to run | run | | | action
+จับ | v | to catch; to hold | catch | | | action
+ทราบ | v | to know (polite) | know (polite) | | Polite and formal; ทราบแล้ว "noted". | communication
+ตอบ | v | to answer | answer | | | communication
+งั้น | conj | then; in that case | then | | Spoken form of อย่างนั้น. | function
+หมด | v | to run out; to be all gone | run out | | หมดแล้ว "sold out; all gone". | quantity
+แน่ใจ | adj | sure; certain | sure | | | feeling
+ถูกต้อง | adj | correct | correct | | | describe
+สัก | adv | just; about (a small amount) | just | | สักครู่ "a moment". | quantity
+รีบ | v | to hurry | hurry | | | action
+โลก | n | world | world | ใบ | | nature
+เสีย | v | to break down; to lose; to waste | break; waste | | รถเสีย "the car broke down". | action
+ทั้งหมด | n | all; everything | all | | | quantity
+บางที | adv | sometimes; maybe | sometimes | | | time
+เท่านั้น | adv | only | only | | | quantity
+ข้อ | n | item; point; question | item | ข้อ | | abstract
+ผ่าน | v | to pass | pass | | | action
+จำเป็น | adj | necessary | necessary | | | describe
+อาจารย์ | n | teacher; lecturer | teacher | คน | For university teachers and respected teachers. | people school
+หนี | v | to run away; to escape | escape | | | action
+มนุษย์ | n | human being | human | คน | | people
+ชาย | n | male; man | male | | Mostly in compounds. | people
+บ้า | adj | crazy | crazy | | | describe
+ประมาณ | adv | about; approximately | about | | | quantity
+บาง | det | some | some | | บางคน "some people". | quantity
+ดัง | adj | loud; famous | loud | | | describe
+จึง | conj | so; therefore (formal) | so | | | function
+หมอ | n | doctor | doctor | คน | | people health
+หัวเราะ | v | to laugh | laugh | | | feeling
+คุย | v | to chat; to talk | chat | | | communication
+ยินดี | adj | glad; pleased | glad | | ยินดีที่ได้รู้จัก "Nice to meet you". | feeling greetings
+ยินดีด้วย | intj | congratulations | congratulations | | | greetings
+เล่า | v | to tell (a story) | tell | | | communication
+เรียบร้อย | adj | neat; done properly | neat; all done | | | describe
+เชิญ | v | to invite; please (go ahead) | invite; please | | เชิญครับ "Please, go ahead". | communication
+สาย | adj | late (in the morning) | late | | Also a noun: "line; wire". | time
+ระวัง | v | to be careful | be careful | | | action
+โกรธ | adj | angry | angry | | | feeling
+เบื่อ | adj | bored; fed up | bored | | | feeling
+เศร้า | adj | sad | sad | | | feeling
+ตกใจ | adj | startled; shocked | startled | | | feeling
+ห่วง | v | to worry about; to care about | worry about | | เป็นห่วง "be worried (about someone)". | feeling
+เป็นห่วง | v | to be worried (about someone) | be worried | | | feeling
+แปลก | adj | strange | strange | | | describe
+ยิ้ม | v | to smile | smile | | | feeling
+ร้องไห้ | v | to cry | cry | | | feeling
+หลับ | v | to sleep; to be asleep | fall asleep | | หลับตา "close your eyes". | action
+ฝัน | v | to dream | dream | | | action
+กอด | v | to hug | hug | | | action
+ตี | v | to hit | hit | | | action
+หนังสือพิมพ์ | n | newspaper | newspaper | ฉบับ | | media
+ข่าว | n | news | news | | Low tone. Do not confuse with ข้าว "rice". | media
+ตำรวจ | n | police; police officer | police | คน/นาย | | people
+ทหาร | n | soldier; the military | soldier | คน/นาย | | people
+บริษัท | n | company | company | แห่ง | | work
+เงินเดือน | n | salary | salary | | | work money
+ลูกค้า | n | customer | customer | คน | | work shopping
+ประชุม | v | to have a meeting | meet (formally) | | | work
+โอกาส | n | chance; opportunity | chance | | | abstract
+เหตุผล | n | reason | reason | | | abstract
+ความคิด | n | idea; thought | idea | | | abstract
+ความรัก | n | love | love | | | feeling
+ความสุข | n | happiness | happiness | | | feeling
+มีความสุข | adj | happy | happy | | Literally "have happiness". | feeling
+นาย | n | Mr.; (casual) you, guy | Mr.; guy | คน | Also used between male friends for "you". | people pronoun
+พระ | n | monk; Buddha image | monk | รูป/องค์ | Monks are counted with รูป. | people
+พระเจ้า | n | God; (exclamation) oh my God | God | | | abstract
+ผู้ | n | person who … (in compounds) | person who | | ผู้ชาย, ผู้หญิง, ผู้ใหญ่ all begin with it. | people
+ผู้ใหญ่ | n | adult; grown-up | adult | คน | | people
+ชั้น | n | floor; storey; level; class | floor; level | ชั้น | ชั้นสอง "the second floor". | home
+ดังนั้น | conj | therefore; so | therefore | | | function
+โปรด | v | please (formal, on signs) | please | | Signs: โปรดถอดรองเท้า "please remove your shoes". | communication
+พยายาม | v | to try; to make an effort | try hard | | | action
+ฆ่า | v | to kill | kill | | | action
+เยี่ยม | adj | excellent; great | excellent | | Also a verb: "to visit (someone)". | describe
+เพียง | adv | only; just (formal) | only | | | quantity
+จัด | v | to arrange; to organise | arrange | | จัดงาน "hold an event". | action
+ตั้ง | v | to set up; to put; as many as | set up | | ตั้งชื่อ "give a name". | action
+สัญญา | v | to promise | promise | | Also a noun: "promise; contract". | communication
+วันที่ | n | date (day of the month) | date | | วันที่ห้า "the fifth". | time
+ยิง | v | to shoot | shoot | | | action
+ตลอด | adv | throughout; all the time | throughout | | ตลอดวัน "all day long". | time
+ลา | v | to take leave; to say goodbye | take leave | | ลาก่อน "goodbye (for a long time)". | greetings
+เดี๋ยวนี้ | adv | right now; nowadays | right now | | | time
+แสดง | v | to show; to act; to perform | show; act | | | media
+สนใจ | v | to be interested (in) | be interested | | | feeling
+นำ | v | to lead; to bring | lead; bring | | | action
+หัวหน้า | n | boss; head; leader | boss | คน | | work
+เออ | intj | yeah; yes (casual) | yeah | | Very casual; use ครับ or ค่ะ when polite. | particle
+เสมอ | adv | always | always | | | time
+ติด | v | to stick; to be stuck; to be hooked on | stick; stuck | | รถติด "traffic is jammed". | action
+จัดการ | v | to manage; to deal with | manage | | | work
+เงียบ | adj | quiet; silent | quiet | | | describe
+รอบ | n | round; time; around | round | รอบ | รอบบ้าน "around the house". | direction
+ต่าง | adj | different; various | different | | | describe
+ใบ | n | leaf; classifier for flat things and containers | leaf; (classifier) | ใบ | Classifies cups, bags, hats, tickets: ตั๋วสองใบ. | classifier
+ชม | v | to praise; to admire; to watch | praise; watch | | | communication
+ช่าง | n | mechanic; technician | mechanic | คน | | people work
+ด้าน | n | side; aspect | side | ด้าน | | direction
+สุดท้าย | adj | last; final | last | | | time
+อ้อ | intj | oh, I see | oh, I see | | | particle
+ทิ้ง | v | to throw away; to leave behind | throw away | | | action
+ขอบใจ | intj | thanks (to a younger person or a friend) | thanks | | To elders or strangers, say ขอบคุณ. | greetings
+เหลือ | v | to be left over; to remain | be left | | | quantity
+คอย | v | to wait for; to keep (doing) | wait for | | | action
+วิธี | n | method; way | way; method | วิธี | | abstract
+คำถาม | n | question | question | ข้อ | | communication
+อันตราย | adj | dangerous; danger | dangerous | | | describe
+ยอม | v | to give in; to agree to | give in | | | action
+สงสัย | v | to wonder; to suspect | wonder | | สงสัยจะ… "I guess …". | communication
+นก | n | bird | bird | ตัว | | animal
+ลุง | n | uncle (older than your parent) | uncle | คน | Also a friendly address for an older man. | family
+เกือบ | adv | almost | almost | | | quantity
+ข้อความ | n | message; text | message | ข้อความ | | communication
+อีเมล | n | email | email | ฉบับ | | communication
+เจ้าหน้าที่ | n | official; staff member | official | คน | | work
+นอกจาก | prep | apart from; besides | apart from | | | function
+เพิ่ง | adv | just (recently) | just | | เพิ่งมา "just arrived". | time
+นึก | v | to think of; to imagine | think of | | นึกออก "remember; come up with". | communication
+ค่า | n | cost; fee; value | cost; fee | | ค่าเช่า "rent". | money
+ปลอดภัย | adj | safe | safe | | | describe
+ปืน | n | gun | gun | กระบอก | | abstract
+สร้าง | v | to build; to create | build | | | action
+เดียวกัน | adj | the same | same | | | describe
+โต | adj | big; grown-up | big; grow up | | โตขึ้น "grow up". | describe
+แปล | v | to translate; to mean | translate | | แปลว่าอะไร "What does it mean?" | communication
+กลุ่ม | n | group | group | กลุ่ม | | people
+ยิ่ง | adv | even more; the more | even more | | ยิ่ง… ยิ่ง… "the more …, the more …". | quantity
+ปกติ | adj | normal; usually | normal; usually | | | describe
+ขนาด | n | size | size | | | describe
+ยก | v | to lift | lift | | | action
+ป่า | n | forest; jungle | forest | | | nature
+สู้ | v | to fight; to struggle; to keep going | fight | | สู้ๆ "keep going! you can do it!" | action
+อธิบาย | v | to explain | explain | | | communication
+ตั้งใจ | v | to intend; to pay attention | intend; focus | | ตั้งใจเรียน "study hard". | action
+สัตว์ | n | animal | animal | ตัว | | animal
+โชคดี | adj | lucky; good luck! | lucky | | | feeling
+ตัวอย่าง | n | example; sample | example | | | abstract
+ผล | n | result; effect | result | | | abstract
+เจ้าของ | n | owner | owner | คน | | people
+ยอมรับ | v | to accept; to admit | accept; admit | | | action
+ชัดเจน | adj | clear | clear | | | describe
+พิเศษ | adj | special; extra | special | | | describe
+ช่วง | n | period; range | period | ช่วง | ช่วงนี้ "these days". | time
+รักษา | v | to treat (illness); to keep | treat; keep | | | health
+จากนั้น | conj | after that; then | after that | | | time
+เครื่อง | n | machine; device | machine | เครื่อง | Also the classifier for machines: ทีวีสองเครื่อง. | classifier
+ดูเหมือน | v | to seem; to look like | seem | | | describe
+แย่ | adj | bad; awful | awful | | แย่แล้ว "Oh no!" | describe
+หลังจาก | conj | after (doing) | after | | | time
+โง่ | adj | stupid | stupid | | | describe
+พัก | v | to rest; to stay | rest; stay | | พักที่โรงแรม "stay at a hotel". | action travel
+ระดับ | n | level | level | ระดับ | | abstract
+เลี้ยง | v | to raise; to feed; to treat (to a meal) | raise; treat | | เลี้ยงข้าว "treat someone to a meal". | action
+ล้าน | num | million | million | | | number
+นับ | v | to count | count | | | number
+บิน | v | to fly | fly | | | travel
+กล้า | adj | brave; to dare | dare | | | feeling
+หน้าที่ | n | duty; responsibility | duty | | | work
+จุด | n | point; spot | point | จุด | | abstract
+ฉลาด | adj | clever; smart | clever | | | describe
+ชนะ | v | to win | win | | | action
+แรง | n | strength; force; strong | strength | | | describe
+ทันที | adv | immediately | immediately | | | time
+เห็นด้วย | v | to agree | agree | | | communication
+เกิน | v | to exceed; too (much) | exceed | | | quantity
+เกินไป | adv | too (much) | too | | แพงเกินไป "too expensive". | quantity
+เลิก | v | to quit; to stop (a habit); to break up | quit | | เลิกงาน "finish work". | action
+ประจำ | adj | regular | regular | | | time
+ตัด | v | to cut | cut | | ตัดผม "get a haircut". | action
+ขอร้อง | v | to beg; to plead | beg | | | communication
+พอใจ | adj | satisfied | satisfied | | | feeling
+ค่อย | adv | gradually; not very | gradually | | ค่อยๆ "slowly, gently". | function
+โดยเฉพาะ | adv | especially | especially | | | function
+เลือด | n | blood | blood | | | body
+ถอย | v | to move back; to reverse | back up | | | action
+แต่งงาน | v | to get married | marry | | | family
+เกาะ | n | island | island | เกาะ | Also a verb: "to cling to". | nature
+แหละ | part | (emphasis) exactly; that's it | (exactly) | | นั่นแหละ "That's it exactly". | particle
+ป้า | n | aunt (older than your parent) | aunt | คน | Also a friendly address for an older woman. | family
+ยาย | n | grandmother (mother's mother) | grandma | คน | | family
+ปู่ | n | grandfather (father's father) | grandpa | คน | | family
+ย่า | n | grandmother (father's mother) | grandma | คน | | family
+หลาน | n | grandchild; nephew; niece | grandchild | คน | | family
+ญาติ | n | relative | relative | คน | | family
+ลูกพี่ลูกน้อง | n | cousin | cousin | คน | | family
+สำเร็จ | v | to succeed | succeed | | | work
+ดูแล | v | to take care of | take care of | | | action
+หายใจ | v | to breathe | breathe | | | body
+ชนิด | n | kind; type | kind | ชนิด | | abstract
+แทน | v | instead of; to replace | instead | | | function
+หัวใจ | n | heart (organ); the heart of | heart | ดวง | | body
+ฝาก | v | to leave with; to deposit | leave with | | ฝากเงิน "deposit money". | action
+รวม | v | to combine; to include; total | combine | | รวมกัน "altogether". | quantity
+ไม่ค่อย | adv | not very; hardly | not very | | ไม่ค่อยดี "not very good". | function
+ปัจจุบัน | n | the present; nowadays | present | | | time
+ลึก | adj | deep | deep | | | describe
+อย่างน้อย | adv | at least | at least | | | quantity
+ไหว | v | to be able to manage; to bear | manage | | ไม่ไหว "I can't take it any more". | function
+หวัง | v | to hope | hope | | | feeling
+ชาว | n | people (of a place) | people of | | ชาวไทย "Thai people". | people
+รายงาน | n | report; to report | report | ฉบับ | | work
+ตัดสินใจ | v | to decide | decide | | | action
+นอก | prep | outside; out of | outside | | | direction
+คำสั่ง | n | order; command | order | | | communication
+ไม้ | n | wood; stick | wood | อัน | | nature
+จำนวน | n | number; amount | amount | | | number
+ขวบ | n | years old (for young children) | years old | | สามขวบ "three years old". | people
+เหนือ | n | north; above | north | | ภาคเหนือ "the North". | direction
+คำตอบ | n | answer | answer | | | communication
+มากมาย | adj | lots of; a great many | lots | | | quantity
+ลุก | v | to get up (from sitting or lying) | get up | | | action
+กรุณา | v | please (formal) | please | | กรุณารอสักครู่ "Please wait a moment". | communication
+เหรียญ | n | coin; medal | coin | เหรียญ | | money
+ห้าม | v | to forbid; must not | forbid | | Signs: ห้ามสูบบุหรี่ "no smoking". | function
+แม้แต่ | adv | even | even | | | function
+แสน | num | hundred thousand | hundred thousand | | | number
+หมื่น | num | ten thousand | ten thousand | | | number
+เหมาะ | adj | suitable; fitting | suitable | | | describe
+สถานที่ | n | place; venue | place | แห่ง | | place
+ต้นไม้ | n | tree | tree | ต้น | | nature
+กลิ่น | n | smell | smell | | | describe
+เต็ม | adj | full | full | | | quantity
+ทอง | n | gold | gold | | | money
+ม้า | n | horse | horse | ตัว | High tone; มา "come" is mid. | animal
+เกลียด | v | to hate | hate | | | feeling
+ซัก | v | to wash (clothes) | wash (clothes) | | ซักผ้า "do the laundry". | home
+ร่วม | v | to join; to take part | join | | | action
+เพื่อนร่วมงาน | n | colleague | colleague | คน | | work people
+สงคราม | n | war | war | | | society
+คอ | n | neck; throat | neck | | เจ็บคอ "sore throat". | body
+ย้าย | v | to move (house, place) | move | | | action
+กลาง | n | middle; centre | middle | | | direction
+เบา | adj | light (not heavy); soft (sound) | light; soft | | | describe
+ก็ได้ | phr | OK, fine; … will do | OK, fine | | Shows acceptance: อะไรก็ได้ "anything is fine". | function
+คัน | clf | classifier for vehicles | (classifier: vehicle) | | รถสองคัน "two cars". | classifier
+เจ้านาย | n | boss; employer | boss | คน | | work
+ประเภท | n | type; category | type | ประเภท | | abstract
+อารมณ์ | n | mood; emotion | mood | | อารมณ์ดี "in a good mood". | feeling
+ชุด | n | set; outfit | set; outfit | ชุด | | clothing
+ฉบับ | clf | classifier for documents, letters and newspapers | (classifier: document) | | | classifier
+มัก | adv | usually; tend to | usually | | Often มักจะ. | time
+ดึง | v | to pull | pull | | | action
+ข้อมูล | n | information; data | information | | | communication
+รัฐบาล | n | government | government | | | society
+นิ้ว | n | finger; inch | finger | นิ้ว | | body
+ดิน | n | soil; earth | soil | | | nature
+ทำลาย | v | to destroy | destroy | | | action
+เดา | v | to guess | guess | | | communication
+แนะนำ | v | to recommend; to introduce | recommend | | แนะนำตัว "introduce oneself". | communication
+สรุป | v | to sum up; in short | sum up | | | communication
+ติดต่อ | v | to contact | contact | | | communication
+โกหก | v | to lie (tell a lie) | lie | | | communication
+ระบบ | n | system | system | ระบบ | | abstract
+กังวล | v | to worry | worry | | | feeling
+เพิ่ม | v | to add; to increase | add | | | quantity
+ตลก | adj | funny | funny | | | feeling
+ทั่วไป | adj | general; ordinary | general | | | describe
+ประกาศ | v | to announce | announce | | | communication
+ตำแหน่ง | n | position; post | position | ตำแหน่ง | | work
+พี่น้อง | n | brothers and sisters; siblings | siblings | คน | | family
+ที่อยู่ | n | address | address | | | place
+อืม | intj | hmm; mm-hm | hmm | | | particle
+แถว | n | row; area (around) | area; row | แถว | แถวนี้ "around here". | place
+เตรียม | v | to prepare | prepare | | | action
+แพ้ | v | to lose; to be allergic | lose | | แพ้กุ้ง "allergic to shrimp". | action health
+แตกต่าง | adj | different | different | | | describe
+ใจเย็น | adj | calm; patient | calm | | ใจเย็นๆ "calm down". | feeling
+หมายความ | v | to mean | mean | | หมายความว่าอะไร "What does that mean?" | communication
+ดอกไม้ | n | flower | flower | ดอก | | nature
+ห่าง | adj | far apart; distant | apart | | | direction
+อาวุธ | n | weapon | weapon | ชิ้น | | society
+แม้ว่า | conj | even though | even though | | | function
+หลักฐาน | n | evidence; proof | evidence | ชิ้น | | society
+ตื่นเต้น | adj | excited | excited | | | feeling
+ธรรมชาติ | n | nature | nature | | | nature
+เล่ม | clf | classifier for books and knives | (classifier: book) | | หนังสือสามเล่ม "three books". | classifier
+ธรรมดา | adj | ordinary; normal | ordinary | | | describe
+ดิฉัน | pron | I (formal, female speaker) | I (formal, female) | | | pronoun
+สังคม | n | society | society | | | society
+จดหมาย | n | letter (mail) | letter | ฉบับ | | communication
+เสือ | n | tiger | tiger | ตัว | | animal
+ก้าว | v | to step | step | | | action
+ทำร้าย | v | to harm; to hurt | hurt | | | action
+มั่นใจ | adj | confident | confident | | | feeling
+เหตุการณ์ | n | event; incident | event | | | society
+ตะโกน | v | to shout | shout | | | communication
+ช่วยเหลือ | v | to help; to assist | help | | | action
+แอบ | v | to secretly do; to hide | secretly | | แอบชอบ "have a secret crush". | action
+น้า | n | aunt; uncle (younger than your mother) | aunt; uncle | คน | | family
+พอดี | adj | just right; exactly | just right | | | quantity
+เคารพ | v | to respect | respect | | | feeling
+แน่น | adj | tight; crowded | tight | | | describe
+คำพูด | n | words; what someone says | words | | | communication
+เสื้อผ้า | n | clothes | clothes | ชุด | | clothing
+สวน | n | garden; park | garden | สวน | | place nature
+อนาคต | n | future | future | | | time
+เลว | adj | bad; wicked | bad | | | describe
+กระโดด | v | to jump | jump | | | action
+ผู้คน | n | people | people | | | people
+โดน | v | to be hit; to get (something bad) | get hit | | Casual passive: โดนตี "got hit". | function
+หยิบ | v | to pick up | pick up | | | action
+พื้น | n | floor | floor | | | home
+นาฬิกา | n | clock; watch; o'clock (24-hour) | clock | เรือน | | time
+น่ากลัว | adj | scary | scary | | | feeling
+ค่อนข้าง | adv | rather; quite | rather | | | quantity
+เกี่ยวข้อง | v | to be related; to be involved | be related | | | function
+คดี | n | (legal) case | case | คดี | | society
+บันทึก | v | to record; to note down | record | | | communication
+ปลาย | n | end; tip | end | | | direction
+หมู่บ้าน | n | village | village | แห่ง | | place
+ต่ำ | adj | low | low | | | describe
+ชิ้น | clf | piece | piece | | ขนมสองชิ้น "two pieces of cake". | classifier
+วิชา | n | subject (of study) | subject | วิชา | | school
+เตือน | v | to warn; to remind | warn | | | communication
+ประชาชน | n | the public; citizens | people | คน | | society
+ต่อสู้ | v | to fight | fight | | | action
+เต้น | v | to dance | dance | | | media
+ร่างกาย | n | body | body | | | body
+อดทน | v | to be patient; to endure | be patient | | | feeling
+ดัน | v | to push | push | | | action
+ดนตรี | n | music | music | | | media
+ความหมาย | n | meaning | meaning | | | communication
+ยกเว้น | prep | except | except | | | function
+ป้องกัน | v | to protect; to prevent | prevent | | | action
+เมตร | n | metre | metre | | | number
+กฎหมาย | n | law | law | | | society
+ริม | n | edge; side (of a road, river) | edge | | ริมทะเล "by the sea". | direction
+ดาว | n | star | star | ดวง | | nature
+เล็กน้อย | adj | a little; minor | slight | | | quantity
+รายการ | n | list; programme (TV) | list; programme | รายการ | | media
+แข็งแรง | adj | strong; healthy | strong | | | health
+อนุญาต | v | to allow; to permit | allow | | | communication
+สัญญาณ | n | signal | signal | | | communication
+อดีต | n | the past; former | past | | | time
+ผี | n | ghost | ghost | ตัว/ตน | | abstract
+สงบ | adj | calm; peaceful | peaceful | | | describe
+รุ่น | n | generation; model | generation; model | รุ่น | | abstract
+รบกวน | v | to disturb; to bother | bother | | ขอรบกวนหน่อย "Sorry to bother you". | communication
+หมายเลข | n | number (phone, room) | number | | | number
+พยาบาล | n | nurse | nurse | คน | | people health
+แยก | v | to separate; to split up | separate | | Also a noun: "intersection". | action
+อาศัย | v | to live (in); to rely on | live in | | | home
+ส่วนตัว | adj | personal; private | personal | | | describe
+ต้อนรับ | v | to welcome | welcome | | ยินดีต้อนรับ "Welcome". | greetings
+ทัน | v | to be in time; to catch up | be in time | | | time
+กฎ | n | rule | rule | ข้อ | | society
+สมาชิก | n | member | member | คน | | people
+นัด | v | to make an appointment | make an appointment | | | time
+คล้าย | adj | similar | similar | | | describe
+แต่ละ | det | each | each | | แต่ละคน "each person". | quantity
+แผน | n | plan | plan | แผน | | abstract
+หอม | adj | fragrant; smells good | smell nice | | | describe
+ร้าย | adj | bad; evil; fierce | bad | | | describe
+เส้น | n | line; strand; noodle | line | เส้น | | abstract
+ยืนยัน | v | to confirm | confirm | | | communication
+พัฒนา | v | to develop | develop | | | society
+จริงจัง | adj | serious | serious | | | describe
+ไว | adj | quick; fast | quick | | | describe
+ขโมย | n | thief; to steal | thief; steal | คน | | society
+ปฏิเสธ | v | to refuse; to deny | refuse | | | communication
+กระดาษ | n | paper | paper | แผ่น | | school
+สะดวก | adj | convenient | convenient | | | describe
+จอง | v | to book; to reserve | book | | | travel
+ประสบการณ์ | n | experience | experience | | | abstract
+โรค | n | disease | disease | โรค | | health
+แก้ไข | v | to fix; to correct | fix | | | action
+วัฒนธรรม | n | culture | culture | | | society
+ลอย | v | to float | float | | | action
+แต่งตัว | v | to get dressed | get dressed | | | clothing
+ตึก | n | building | building | หลัง | | place
+เยอะ | adj | a lot; many (casual) | a lot | | | quantity
+เนี่ย | part | (draws attention; "this here") | (emphasis) | | Casual. | particle
+ซ่อน | v | to hide | hide | | | action
+เกม | n | game | game | เกม | | media
+รอด | v | to survive; to escape | survive | | | action
+แปลกใจ | adj | surprised | surprised | | | feeling
+ผ้า | n | cloth; fabric | cloth | ผืน | | clothing
+ช้าง | n | elephant | elephant | ตัว | | animal
+มีด | n | knife | knife | เล่ม | | home
+คะแนน | n | score; points | score | | | school
+ที่รัก | n | darling; honey | darling | | | feeling
+ทาน | v | to eat (polite) | eat (polite) | | Politer than กิน; รับประทาน is more formal still. | food
+รับประทาน | v | to eat (formal) | eat (formal) | | | food
+อาหารเช้า | n | breakfast | breakfast | มื้อ | | food
+มื้อ | n | meal | meal | มื้อ | มื้อเย็น "dinner". | food
+จืด | adj | bland; not salty | bland | | | food
+ขม | adj | bitter | bitter | | | food
+เบียร์ | n | beer | beer | ขวด/แก้ว | | drink
+เหล้า | n | liquor; alcohol | liquor | ขวด | | drink
+เมา | adj | drunk | drunk | | | drink
+ไอศกรีม | n | ice cream | ice cream | ถ้วย/แท่ง | | food
+ข้าวเหนียว | n | sticky rice | sticky rice | | | food
+ส้มตำ | n | papaya salad | papaya salad | จาน | | food
+พริก | n | chilli | chilli | เม็ด | | food
+มะนาว | n | lime; lemon | lime | ลูก | | food
+น้ำปลา | n | fish sauce | fish sauce | | | food
+เกลือ | n | salt | salt | | | food
+ช้อน | n | spoon | spoon | คัน | | food home
+ส้อม | n | fork | fork | คัน | | food home
+ตะเกียบ | n | chopsticks | chopsticks | คู่ | | food home
+หม้อ | n | pot | pot | ใบ | | home
+ถ้วย | n | cup; small bowl | cup | ใบ | | home
+แตงโม | n | watermelon | watermelon | ลูก | | food
+มะพร้าว | n | coconut | coconut | ลูก | | food
+ทุเรียน | n | durian | durian | ลูก | | food
+อาหารทะเล | n | seafood | seafood | | | food
+ปู | n | crab | crab | ตัว | | food animal
+เป็ด | n | duck | duck | ตัว | | food animal
+หวัด | n | cold (illness) | cold | | เป็นหวัด "have a cold". | health
+ไอ | v | to cough | cough | | | health
+คลินิก | n | clinic | clinic | แห่ง | | place health
+ร้านขายยา | n | pharmacy | pharmacy | ร้าน | | place health
+สุขภาพ | n | health | health | | | health
+หมอน | n | pillow | pillow | ใบ | | home
+ผ้าห่ม | n | blanket | blanket | ผืน | | home
+สบู่ | n | soap | soap | ก้อน | | home
+ผ้าเช็ดตัว | n | towel | towel | ผืน | | home
+พัดลม | n | electric fan | fan | ตัว | | home
+ตู้ | n | cabinet; cupboard | cabinet | ตู้ | | home
+กุญแจ | n | key; lock | key | ดอก | | home
+บันได | n | stairs; ladder | stairs | | | home
+หลังคา | n | roof | roof | | | home
+คอมพิวเตอร์ | n | computer | computer | เครื่อง | | communication
+มือถือ | n | mobile phone | mobile phone | เครื่อง | | communication
+อินเทอร์เน็ต | n | internet | internet | | | communication
+พิมพ์ | v | to type; to print | type; print | | | communication
+ซอย | n | side street; lane (soi) | lane | ซอย | | place travel
+ตั๋ว | n | ticket | ticket | ใบ | | travel
+สะพาน | n | bridge | bridge | แห่ง | | place travel
+ป้าย | n | sign; (bus) stop | sign | ป้าย | ป้ายรถเมล์ "bus stop". | travel
+ห้าง | n | shopping mall; department store | mall | ห้าง/แห่ง | | place shopping
+ของฝาก | n | souvenir (gift from a trip) | souvenir | ชิ้น | | shopping
+ของขวัญ | n | present; gift | gift | ชิ้น | | shopping
+ตลาดนัด | n | weekly market; street market | market (fair) | แห่ง | | place shopping
+ยืม | v | to borrow | borrow | | | money
+เช่า | v | to rent | rent | | | money home
+คืน#return | v | to return (something); to give back | give back | | The same spelling as คืน "night". คืนเงิน "refund". | money
+แลก | v | to exchange | exchange | | แลกเงิน "change money". | money
+โอน | v | to transfer (money) | transfer | | | money
+ฟรี | adj | free (no cost) | free | | | money
+ซ่อม | v | to repair | repair | | | action
+ปลุก | v | to wake (someone) up | wake up | | | action
+สูบ | v | to smoke; to pump | smoke | | สูบบุหรี่ "smoke a cigarette". | health
+บุหรี่ | n | cigarette | cigarette | มวน | | health
+สอบ | v | to take an exam | take an exam | | | school
+ห้องสมุด | n | library | library | ห้อง | | place school
+ดินสอ | n | pencil | pencil | แท่ง | | school
+สมุด | n | notebook | notebook | เล่ม | | school
+นักศึกษา | n | university student | student | คน | | people school
+ออฟฟิศ | n | office | office | แห่ง | | work
+อาชีพ | n | occupation; career | job | อาชีพ | | work
+พนักงาน | n | employee; staff | employee | คน | | work
+แม่ค้า | n | (female) vendor | vendor | คน | Male: พ่อค้า. | work shopping
+นักร้อง | n | singer | singer | คน | | media
+ลิง | n | monkey | monkey | ตัว | | animal
+วัว | n | cow | cow | ตัว | | animal
+ควาย | n | water buffalo | buffalo | ตัว | Also an insult: "stupid". | animal
+งู | n | snake | snake | ตัว | | animal
+ยุง | n | mosquito | mosquito | ตัว | | animal
+มด | n | ant | ant | ตัว | | animal
+หมี | n | bear | bear | ตัว | | animal
+แมลง | n | insect | insect | ตัว | | animal
+หญ้า | n | grass | grass | | | nature
+ใบไม้ | n | leaf | leaf | ใบ | | nature
+พระอาทิตย์ | n | sun | sun | ดวง | | nature
+พระจันทร์ | n | moon | moon | ดวง | | nature
+ชายหาด | n | beach | beach | แห่ง | | nature
+น้ำตก | n | waterfall | waterfall | แห่ง | | nature
+หิน | n | stone; rock | stone | ก้อน | | nature
+ทราย | n | sand | sand | | | nature
+วันเกิด | n | birthday | birthday | | | time
+วันหยุด | n | holiday; day off | holiday | วัน | | time
+ปีใหม่ | n | New Year | New Year | | | time
+สงกรานต์ | n | Songkran (Thai New Year, April) | Songkran | | Famous for its water fights. | time
+เทศกาล | n | festival | festival | | | time
+ฤดู | n | season | season | ฤดู | | time
+หน้าร้อน | n | hot season; summer | hot season | | | time weather
+หน้าฝน | n | rainy season | rainy season | | | time weather
+หน้าหนาว | n | cool season; winter | cool season | | | time weather
+เมื่อก่อน | adv | before; in the past | in the past | | | time
+แต่ก่อน | adv | formerly; in the old days | formerly | | | time
+ดึก | adj | late at night | late (night) | | | time
+อุ่น | adj | warm | warm | | | weather
+เปียก | adj | wet | wet | | | describe
+แห้ง | adj | dry | dry | | | describe
+สด | adj | fresh; raw | fresh | | | food describe
+สุก | adj | ripe; cooked | ripe | | | food
+ดิบ | adj | raw; unripe | raw | | | food
+กว้าง | adj | wide | wide | | | describe
+แคบ | adj | narrow | narrow | | | describe
+หนา | adj | thick | thick | | | describe
+นุ่ม | adj | soft | soft | | | describe
+แข็ง | adj | hard; stiff | hard | | | describe
+ขี้เกียจ | adj | lazy | lazy | | | describe
+ขยัน | adj | hard-working | hard-working | | | describe
+สุภาพ | adj | polite | polite | | | describe
+เหงา | adj | lonely | lonely | | | feeling
+อาย | adj | shy; embarrassed | shy | | | feeling
+น่าเบื่อ | adj | boring | boring | | | feeling
+น่าสนใจ | adj | interesting | interesting | | | feeling
+ซน | adj | naughty | naughty | | | describe
+งง | adj | confused | confused | | | feeling
+ผิดหวัง | adj | disappointed | disappointed | | | feeling
+ภูมิใจ | adj | proud | proud | | | feeling
+อิจฉา | v | to be jealous; to envy | envy | | | feeling
+ทั้งคู่ | pron | both | both | | | quantity
+รู | n | hole | hole | รู | | abstract
+เขต | n | area; district; zone | district | เขต | | place
+บริเวณ | n | area; vicinity | area | | | place
+ซอง | n | envelope; packet | envelope | ซอง | | communication
+ควบคุม | v | to control | control | | | action
+แจ้ง | v | to inform; to report | inform | | แจ้งตำรวจ "report to the police". | communication
+ลักษณะ | n | characteristic; appearance | characteristic | | | abstract
+วง | n | circle; band (music) | circle; band | วง | | media
+ความลับ | n | secret | secret | | | abstract
+เริ่มต้น | v | to begin | begin | | | action
+กษัตริย์ | n | king | king | พระองค์ | | society
+ศาล | n | court (of law) | court | | | society
+ประวัติศาสตร์ | n | history | history | | | school
+ชาติ | n | nation; birth; life | nation | | | society
+เหลือเกิน | adv | extremely; so very | so very | | | quantity
+สายตา | n | eyesight; gaze | eyesight | | | body
+เท่ากับ | v | to equal | equal | | | number
+สิทธิ | n | right (entitlement) | right | | | society
+จนกว่า | conj | until | until | | | time
+จำกัด | v | to limit | limit | | | action
+ตามใจ | v | to do as one likes; to indulge | as you like | | ตามใจคุณ "It's up to you". | communication
+หมาย | v | to intend; to mean | intend | | | communication
+เรื่องราว | n | story; events | story | | | media
+อาการ | n | symptom; condition | symptom | | | health
+สวรรค์ | n | heaven; paradise | heaven | | | abstract
+ยุค | n | era; age | era | ยุค | | time
+ผู้นำ | n | leader | leader | คน | | people
+เต็มที่ | adv | to the full; as much as possible | to the full | | | quantity
+แก้ | v | to fix; to solve; to untie | fix; solve | | แก้ปัญหา "solve a problem". | action
+เป้าหมาย | n | goal; target | goal | | | abstract
+อด | v | to go without; to miss out | go without | | อดนอน "lose sleep". | action
+ขน | n | (body) hair; fur | fur | เส้น | | body
+กัด | v | to bite | bite | | | action
+อ่อน | adj | soft; weak; light (colour); young | soft; weak | | | describe
+แผ่น | clf | sheet (flat pieces) | (classifier: sheet) | | กระดาษสองแผ่น "two sheets of paper". | classifier
+กด | v | to press | press | | | action
+พักผ่อน | v | to relax; to rest | relax | | | action
+แสง | n | light (rays) | light | | | nature
+ไม่ว่า | conj | no matter (what/who) | no matter | | ไม่ว่าอะไร "no matter what". | function
+แตก | v | to break; to crack | break | | | action
+พื้นที่ | n | area; space | area | | | place
+ไล่ | v | to chase; to chase away | chase | | | action
+อุบัติเหตุ | n | accident | accident | ครั้ง | | health
+ตรวจ | v | to check; to examine | check | | ตรวจเลือด "blood test". | health
+ขอบ | n | edge; rim | edge | | | direction
+ทุกวันนี้ | adv | these days | these days | | | time
+ละคร | n | drama; soap opera; play | drama | เรื่อง | | media
+สนิท | adj | close (friends) | close | | เพื่อนสนิท "close friend". | people
+วินาที | n | second (of time) | second | | | time
+รับผิดชอบ | v | to be responsible | be responsible | | | work
+สถานการณ์ | n | situation | situation | | | abstract
+หน้าตา | n | looks; appearance | looks | | | body
+รางวัล | n | prize; reward | prize | รางวัล | | abstract
+ตะวันออก | n | east | east | | | direction
+ตะวันตก | n | west | west | | | direction
+ใต้#south | n | south | south | | The same word as ใต้ "under". ภาคใต้ "the South". | direction
+ขาด | v | to lack; to be torn; to be absent | lack | | | action
+ซ้ำ | adv | again; repeated | again | | | function
+พลาด | v | to miss; to make a mistake | miss | | | action
+ความจริง | n | the truth; in fact | truth | | | abstract
+เฉพาะ | adj | specific; only | specific | | | function
+วัย | n | age; stage of life | age | | วัยรุ่น "teenager". | people
+วัยรุ่น | n | teenager | teenager | คน | | people
+ศิลปะ | n | art | art | | | media
+ช่อง | n | channel; gap; slot | channel | ช่อง | | media
+ผู้จัดการ | n | manager | manager | คน | | work
+แขก | n | guest; visitor | guest | คน | | people
+ระเบิด | v | to explode; bomb | explode | ลูก | | society
+ไฟฟ้า | n | electricity | electricity | | | home
+ผิดพลาด | adj | mistaken; wrong | mistaken | | | describe
+ไหล | v | to flow | flow | | | nature
+พลัง | n | power; energy | power | | | abstract
+วิทยุ | n | radio | radio | เครื่อง | | media
+ลำบาก | adj | difficult; hard (life) | hard | | | describe
+ครบ | adj | complete; all there | complete | | | quantity
+ธุรกิจ | n | business | business | | | work
+วิทยาศาสตร์ | n | science | science | | | school
+ชาวบ้าน | n | villagers; ordinary people | villagers | คน | | people
+ศูนย์ | num | zero; centre | zero | | | number
+พืช | n | plant | plant | ชนิด | | nature
+น้ำมัน | n | oil; petrol | oil; petrol | | | travel
+หมุน | v | to spin; to turn | spin | | | action
+สับสน | adj | confused | confused | | | feeling
+ฝึก | v | to practise; to train | practise | | | school
+เศรษฐกิจ | n | economy | economy | | | society
+ได้รับ | v | to receive | receive | | | action
+สมอง | n | brain | brain | | | body
+กระต่าย | n | rabbit | rabbit | ตัว | | animal
+ติดตาม | v | to follow; to keep track of | follow | | | action
+ล้ม | v | to fall over | fall over | | | action
+นิสัย | n | habit; character | character | | นิสัยดี "a good person". | people
+ทีม | n | team | team | ทีม | | people
+ประทับใจ | adj | impressed | impressed | | | feeling
+ประโยชน์ | n | use; benefit | benefit | | มีประโยชน์ "useful". | abstract
+บ่น | v | to complain | complain | | | communication
+เผา | v | to burn | burn | | | action
+ถุง | n | bag (plastic, paper) | bag | ใบ | | shopping
+ศัตรู | n | enemy | enemy | คน | | people
+รู้ตัว | v | to realise; to be aware | realise | | | communication
+ทะเลาะ | v | to quarrel | quarrel | | | communication
+กล้อง | n | camera | camera | ตัว | | media
+สวม | v | to wear; to put on | wear | | More formal than ใส่. | clothing
+เรียนรู้ | v | to learn | learn | | | school
+เม็ด | clf | classifier for pills and seeds | (classifier: pill) | | ยาสองเม็ด "two pills". | classifier
+เจ็บปวด | adj | painful | painful | | | health
+สนับสนุน | v | to support | support | | | action
+ศาสนา | n | religion | religion | | | society
+น้ำหนัก | n | weight | weight | | | describe
+บังเอิญ | adv | by chance | by chance | | | function
+ทีหลัง | adv | later | later | | | time
+ศึกษา | v | to study (formal); education | study | | | school
+หัก | v | to break (snap); to deduct | break | | | action
+เชือก | n | rope; string | rope | เส้น | | home
+น้ำตา | n | tears | tears | | | body
+ก้อน | clf | lump; piece (soap, stone, ice) | (classifier: lump) | | | classifier
+ค้นหา | v | to search | search | | | action
+แหวน | n | ring (jewellery) | ring | วง | | clothing
+ข้าม | v | to cross | cross | | ข้ามถนน "cross the road". | travel
+ขอตัว | v | to excuse oneself | excuse oneself | | ขอตัวก่อนนะ "Excuse me, I have to go". | greetings
+สาเหตุ | n | cause | cause | | | abstract
+สักครู่ | adv | a moment | a moment | | รอสักครู่ "wait a moment". | time
+เลข | n | number; digit | number | ตัว | | number
+หาง | n | tail | tail | | | animal
+ขยะ | n | rubbish | rubbish | | | home
+รุนแรง | adj | violent; severe | severe | | | describe
+เข้มแข็ง | adj | strong (in character) | strong | | | describe
+สำนักงาน | n | office | office | แห่ง | | work
+หลอก | v | to trick; to fool | trick | | | communication
+ชี้ | v | to point | point | | | action
+น่าเสียดาย | adj | what a pity | a pity | | | feeling
+กำหนด | v | to set; to schedule | set | | | time
+ถัง | n | bucket; tank; bin | bucket | ใบ | | home
+ดุ | adj | fierce; strict; to scold | fierce | | | describe
+เบอร์ | n | number (phone, size) | number | | เบอร์โทร "phone number". | number
+ชื่อเสียง | n | fame; reputation | fame | | | society
+ความผิด | n | fault; guilt | fault | | | abstract
+สุนัข | n | dog (formal) | dog (formal) | ตัว | Formal or polite word for หมา. | animal
+เทียน | n | candle | candle | เล่ม | | home
+บัญชี | n | account (bank) | account | บัญชี | | money
+ไว้ใจ | v | to trust | trust | | | feeling
+ละเอียด | adj | detailed; fine | detailed | | | describe
+เพื่อนบ้าน | n | neighbour | neighbour | คน | | people
+เครื่องมือ | n | tool | tool | ชิ้น | | work
+เหล็ก | n | iron; steel | iron | | | nature
+บริการ | n | service; to serve | service | | | work
+จูบ | v | to kiss | kiss | | | action
+ประโยค | n | sentence | sentence | ประโยค | | communication
+กำแพง | n | wall (outside) | wall | | | home
+เพศ | n | sex; gender | gender | | | people
+สุดยอด | adj | awesome; the best | awesome | | | describe
+ไหม้ | v | to burn; to be burnt | burn | | Falling tone; ไหม question particle is rising. | action
+นักเขียน | n | writer | writer | คน | | people
+ขณะ | n | moment; while | while | | ในขณะที่ "while". | time
+เอกสาร | n | document | document | ฉบับ | | work
+สนาม | n | field; yard | field | แห่ง | | place
+ชุมชน | n | community | community | | | society
+โจร | n | robber; bandit | robber | คน | | society
+ขุด | v | to dig | dig | | | action
+ฝั่ง | n | side (of a road, river); shore | side; shore | ฝั่ง | | direction
+ขั้นตอน | n | step; process | step | ขั้นตอน | | abstract
+หลง | v | to get lost; to be infatuated | get lost | | หลงทาง "get lost". | travel
+คนไข้ | n | patient | patient | คน | | health
+ท้องฟ้า | n | sky | sky | | | nature
+รูปร่าง | n | shape; figure | shape | | | describe
+กระจก | n | mirror; glass | mirror | บาน | | home
+ตัวเลข | n | number; figure | number | ตัว | | number
+แผล | n | wound | wound | แผล | | health
+ดับ | v | to put out; to go out (light, fire) | go out | | ไฟดับ "power cut". | home
+มัด | v | to tie | tie | | | action
+แตะ | v | to touch (lightly) | touch | | | action
+ลาออก | v | to resign | resign | | | work
+หอย | n | shellfish; clam | shellfish | ตัว | | food animal
+ทดลอง | v | to experiment; to try out | try out | | | school
+หัน | v | to turn (face, head) | turn | | | action
+แข่งขัน | v | to compete | compete | | | media
+มองเห็น | v | to see; to catch sight of | see | | | action
+ฝีมือ | n | skill; handiwork | skill | | | work
+คลื่น | n | wave | wave | ลูก | | nature
+ใส | adj | clear (water, glass) | clear | | | describe
+ตัวแทน | n | representative; agent | representative | คน | | work
+คำแนะนำ | n | advice; recommendation | advice | | | communication
+ทาย | v | to guess; to predict | guess | | | communication
+ฉลอง | v | to celebrate | celebrate | | | time
+สั่น | v | to shake; to tremble | shake | | | action
+แผนที่ | n | map | map | แผ่น | | travel
+อาคาร | n | building (formal) | building | หลัง | | place
+เมื่อกี้ | adv | just now; a moment ago | just now | | | time
+หัวข้อ | n | topic; heading | topic | | | communication
+เงา | n | shadow; reflection | shadow | | | nature
+เล็บ | n | nail (finger, toe) | nail | เล็บ | | body
+ภาพยนตร์ | n | film; cinema (formal) | film | เรื่อง | Speech: หนัง. | media
+เปิดเผย | v | to reveal | reveal | | | communication
+ลบ | v | to erase; to delete; minus | delete | | | action
+คุก | n | prison | prison | | | society
+นิยม | v | to be popular; to favour | be popular | | เป็นที่นิยม "popular". | society
+รส | n | taste; flavour | flavour | | | food
+ที่นั่ง | n | seat | seat | ที่ | | travel
+โชค | n | luck | luck | | | abstract
+สังเกต | v | to notice; to observe | notice | | | action
+แกะ | n | sheep | sheep | ตัว | | animal
+ถั่ว | n | bean; nut | bean | เม็ด | | food
+ว่ายน้ำ | v | to swim | swim | | | action
+วาด | v | to draw | draw | | วาดรูป "draw a picture". | media
+เป่า | v | to blow | blow | | | action
+แวะ | v | to stop off; to drop by | drop by | | | travel
+กิโลเมตร | n | kilometre | kilometre | | Often shortened to กิโล. | number
+นับถือ | v | to respect; to believe in (a religion) | respect | | | society
+เติบโต | v | to grow (up) | grow | | | action
+ห่อ | v | to wrap; parcel | wrap | ห่อ | | action
+ปลูก | v | to plant; to grow | plant | | | nature
+ทดสอบ | v | to test | test | | | school
+ย่าง | v | to grill | grill | | ไก่ย่าง "grilled chicken". | food
+ตรงข้าม | adj | opposite | opposite | | | direction
+ปรับปรุง | v | to improve | improve | | | action
+พัง | v | to collapse; to be ruined | collapse | | | action
+จังหวัด | n | province | province | จังหวัด | | place
+โยน | v | to throw | throw | | | action
+ส่วนมาก | adv | mostly; most | mostly | | | quantity
+ตุ๊กตา | n | doll | doll | ตัว | | media
+กีฬา | n | sport | sport | ชนิด | | media
+ชวน | v | to invite; to ask (someone along) | invite | | | communication
+แบ่ง | v | to divide; to share | share | | | action
+อบอุ่น | adj | warm; cosy | warm | | | feeling
+สูญเสีย | v | to lose (someone, something) | lose | | | abstract
+ถูก#passive | aux | to be (done to); to get (hit, caught …) | (passive) | | Before a verb it marks the passive, often for bad events: ถูกขโมย "was stolen". | function
+บ่อย | adv | often | often | | | time
+บางครั้ง | adv | sometimes | sometimes | | | time
+ทีละ | adv | one … at a time | at a time | | ทีละคน "one person at a time". | quantity
+เอ็ด | num | one (at the end of 11, 21, 31 …) | one (in 11, 21) | | สิบเอ็ด "eleven", ยี่สิบเอ็ด "twenty-one". | number
+กลายเป็น | v | to become; to turn into | become | | | function
+เผื่อ | conj | in case; just in case | in case | | เผื่อฝนตก "in case it rains". | function
+อรุณสวัสดิ์ | intj | good morning (formal) | good morning | | Most people simply say สวัสดี. | greetings
+ราตรีสวัสดิ์ | intj | good night (formal) | good night | | | greetings
+ฮัลโหล | intj | hello (on the phone) | hello (phone) | | | greetings communication
+ไหว้ | v | to wai (greet with palms together) | wai | | | greetings
+แกง | n | curry; soup | curry | ถ้วย | แกงเขียวหวาน "green curry". | food
+ของหวาน | n | dessert | dessert | อย่าง | | food
+เค้ก | n | cake | cake | ชิ้น/ก้อน | | food
+ซุป | n | soup (Western-style) | soup | ถ้วย | | food
+เนย | n | butter | butter | | | food
+เห็ด | n | mushroom | mushroom | ดอก | | food
+ข้าวโพด | n | corn | corn | ฝัก | | food
+กระเทียม | n | garlic | garlic | หัว | | food
+พริกไทย | n | pepper (black or white) | pepper | | | food
+น้ำผึ้ง | n | honey | honey | | | food
+ไส้กรอก | n | sausage | sausage | ชิ้น | | food
+เครื่องดื่ม | n | drink; beverage | drink | | | drink
+รสชาติ | n | taste; flavour | taste | | | food
+ปรุง | v | to season; to cook | season | | | food
+อบ | v | to bake; to roast | bake | | | food
+เคี้ยว | v | to chew | chew | | | food
+กลืน | v | to swallow | swallow | | | food
+ไปรษณีย์ | n | post office; post | post office | แห่ง | | place communication
+โรงหนัง | n | cinema | cinema | โรง | | place media
+ร้านค้า | n | shop; store | shop | ร้าน | | place shopping
+ซูเปอร์มาร์เก็ต | n | supermarket | supermarket | แห่ง | | place shopping
+ฟาร์ม | n | farm | farm | แห่ง | | place
+ทะเลสาบ | n | lake | lake | แห่ง | | nature
+คลอง | n | canal | canal | สาย | | nature
+ถ้ำ | n | cave | cave | แห่ง | | nature
+ทุ่ง | n | field; plain | field | | ทุ่งนา "rice fields". | nature
+มหาสมุทร | n | ocean | ocean | | | nature
+เมฆ | n | cloud | cloud | ก้อน | | weather
+หมอก | n | fog; mist | fog | | | weather
+พายุ | n | storm | storm | ลูก | | weather
+หิมะ | n | snow | snow | | | weather
+น้ำท่วม | n | flood | flood | | | weather
+ราก | n | root | root | | | nature
+กิ่ง | n | branch (of a tree) | branch | กิ่ง | | nature
+ผีเสื้อ | n | butterfly | butterfly | ตัว | | animal
+ผึ้ง | n | bee | bee | ตัว | | animal
+แมงมุม | n | spider | spider | ตัว | | animal
+จระเข้ | n | crocodile | crocodile | ตัว | | animal
+เต่า | n | turtle; tortoise | turtle | ตัว | | animal
+กบ | n | frog | frog | ตัว | | animal
+แพะ | n | goat | goat | ตัว | | animal
+สัตว์เลี้ยง | n | pet | pet | ตัว | | animal
+ไหล่ | n | shoulder | shoulder | ข้าง | | body
+เข่า | n | knee | knee | ข้าง | | body
+แก้ม | n | cheek | cheek | ข้าง | | body
+ผิว | n | skin | skin | | | body
+กระดูก | n | bone | bone | ชิ้น | | body
+ลิ้น | n | tongue | tongue | | | body
+ปอด | n | lung | lung | ข้าง | | body
+หนวด | n | moustache | moustache | | | body
+เหงื่อ | n | sweat | sweat | | | body
+กระโปรง | n | skirt | skirt | ตัว | | clothing
+แว่นตา | n | glasses | glasses | อัน | | clothing
+ร่ม | n | umbrella; shade | umbrella | คัน | | clothing weather
+ผนัง | n | wall (inside) | wall | | | home
+ม่าน | n | curtain | curtain | ผืน | | home
+ระเบียง | n | balcony | balcony | | | home
+ที่นอน | n | mattress | mattress | หลัง | | home
+ตะกร้า | n | basket | basket | ใบ | | home
+ถาด | n | tray | tray | ใบ | | home
+กรรไกร | n | scissors | scissors | เล่ม | | home
+ไฟฉาย | n | torch; flashlight | torch | กระบอก | | home
+ปุ่ม | n | button | button | ปุ่ม | | home
+ก๊อก | n | tap | tap | | | home
+ผืน | clf | classifier for cloths, towels, rugs, land | (classifier: sheet) | | ผ้าห่มสองผืน "two blankets". | classifier
+กล่อง | n | box | box | ใบ/กล่อง | Also a classifier: นมสองกล่อง "two cartons of milk". | home
+ดอก | clf | classifier for flowers and keys | (classifier: flower) | | | classifier
+ต้น | clf | classifier for trees and plants; beginning | (classifier: tree) | | ต้นเดือน "the start of the month". | classifier
+นักท่องเที่ยว | n | tourist | tourist | คน | | travel people
+ท่องเที่ยว | v | to travel (for pleasure) | travel | | | travel
+ที่พัก | n | accommodation | accommodation | แห่ง | | travel
+ผู้โดยสาร | n | passenger | passenger | คน | | travel
+คนขับ | n | driver | driver | คน | | travel people
+เที่ยวบิน | n | flight | flight | เที่ยว | | travel
+จราจร | n | traffic | traffic | | | travel
+ทางเข้า | n | entrance | entrance | ทาง | | place
+ทางออก | n | exit; way out | exit | ทาง | | place
+เส้นทาง | n | route | route | เส้นทาง | | travel
+ขี่ | v | to ride (a bike, a horse) | ride | | | travel
+อีสาน | n | the Northeast (Isan) | Isan | | | place
+ลาว | n | Laos; Lao | Lao | | | place
+พม่า | n | Myanmar; Burmese | Burmese | | | place
+เกาหลี | n | Korea; Korean | Korean | | | place
+อเมริกา | n | America | America | | | place
+เมืองหลวง | n | capital city | capital | เมือง | | place
+นักข่าว | n | reporter; journalist | reporter | คน | | people work
+นักแสดง | n | actor; actress | actor | คน | | people media
+นักกีฬา | n | athlete | athlete | คน | | people media
+ทนาย | n | lawyer | lawyer | คน | | people work
+นักธุรกิจ | n | businessperson | businessperson | คน | | people work
+นักการเมือง | n | politician | politician | คน | | people society
+การเมือง | n | politics | politics | | | society
+คนงาน | n | worker; labourer | worker | คน | | work
+ลูกจ้าง | n | employee | employee | คน | | work
+นายจ้าง | n | employer | employer | คน | | work
+ชาวนา | n | rice farmer | farmer | คน | | work
+ภาษี | n | tax | tax | | | money
+กำไร | n | profit | profit | | | money
+หนี้ | n | debt | debt | | | money
+ดอกเบี้ย | n | interest (money) | interest | | | money
+รายได้ | n | income | income | | | money
+เงินสด | n | cash | cash | | | money
+ประหยัด | v | to save; to economise | save | | | money
+ออม | v | to save (money) | save | | ออมเงิน "save money". | money
+ลงทุน | v | to invest | invest | | | money
+ยกเลิก | v | to cancel | cancel | | | action
+เลื่อน | v | to postpone; to slide | postpone | | | time
+สมัคร | v | to apply; to sign up | apply | | | work
+ลงชื่อ | v | to sign; to sign up | sign | | | communication
+แจก | v | to hand out | hand out | | | action
+บริจาค | v | to donate | donate | | | society
+ยื่น | v | to hand (over); to submit | hand over | | | action
+ผลัก | v | to push | push | | | action
+เหยียบ | v | to step on | step on | | | action
+ปีน | v | to climb | climb | | | action
+คลาน | v | to crawl | crawl | | | action
+จม | v | to sink | sink | | | action
+ดม | v | to smell (something) | sniff | | | action
+เตะ | v | to kick | kick | | | action
+ตบ | v | to slap; to pat | slap | | | action
+เคาะ | v | to knock | knock | | | action
+ผูก | v | to tie | tie | | | action
+พับ | v | to fold | fold | | | action
+เย็บ | v | to sew | sew | | | action
+กวาด | v | to sweep | sweep | | | home
+เช็ด | v | to wipe | wipe | | | home
+นวด | v | to massage | massage | | | health
+ฉีด | v | to inject; to spray | inject | | ฉีดยา "have an injection". | health
+ผ่าตัด | v | to operate (surgery) | operate | | | health
+ผู้ป่วย | n | patient (formal) | patient | คน | | health
+เป็นลม | v | to faint | faint | | | health
+เครียด | adj | stressed | stressed | | | feeling
+หงุดหงิด | adj | irritable; grumpy | irritable | | | feeling
+รำคาญ | v | to be annoyed | annoyed | | | feeling
+โมโห | adj | angry; furious | furious | | | feeling
+เขิน | adj | shy; embarrassed (flustered) | embarrassed | | | feeling
+ร่าเริง | adj | cheerful | cheerful | | | feeling
+สดชื่น | adj | refreshed; fresh | refreshed | | | feeling
+จริงใจ | adj | sincere | sincere | | | feeling
+ใจร้าย | adj | mean; cruel | mean | | | feeling
+ใจร้อน | adj | impatient; hot-headed | impatient | | | feeling
+เห็นใจ | v | to sympathise | sympathise | | | feeling
+ให้อภัย | v | to forgive | forgive | | | feeling
+เชื่อฟัง | v | to obey | obey | | | communication
+เถียง | v | to argue | argue | | | communication
+แกล้ง | v | to tease; to pretend | tease | | | communication
+ล้อเล่น | v | to joke; to kid | joke | | | communication
+โกง | v | to cheat | cheat | | | society
+หมั้น | v | to get engaged | get engaged | | | family
+หย่า | v | to divorce | divorce | | | family
+เจ้าสาว | n | bride | bride | คน | | family
+ฝาแฝด | n | twins | twins | คู่ | | family
+ลูกหลาน | n | descendants; children and grandchildren | descendants | | | family
+ทารก | n | baby | baby | คน | | family
+โสด | adj | single (unmarried) | single | | | family
+คนรัก | n | lover; loved one | loved one | คน | | family
+ทำบุญ | v | to make merit | make merit | | Giving to monks or charity for spiritual merit. | society
+สวดมนต์ | v | to pray; to chant | pray | | | society
+กราบ | v | to bow down (prostrate) | prostrate | | | society
+เจดีย์ | n | stupa; pagoda | stupa | องค์ | | place
+ศาลา | n | pavilion; sala | pavilion | หลัง | | place
+พิพิธภัณฑ์ | n | museum | museum | แห่ง | | place
+นิทาน | n | tale; story (for children) | tale | เรื่อง | | media
+นิยาย | n | novel; fiction | novel | เรื่อง | | media
+นิตยสาร | n | magazine | magazine | ฉบับ | | media
+การ์ตูน | n | cartoon; comic | cartoon | เรื่อง | | media
+ฟุตบอล | n | football; soccer | football | | | media
+ไพ่ | n | playing cards | cards | ใบ | | media
+ว่าว | n | kite | kite | ตัว | | media
+ของเล่น | n | toy | toy | ชิ้น | | media
+ปาร์ตี้ | n | party | party | | | media
+เปียโน | n | piano | piano | หลัง | | media
+ภาพวาด | n | painting; drawing | painting | ภาพ | | media
+คณิตศาสตร์ | n | mathematics | maths | | | school
+ความรู้ | n | knowledge | knowledge | | | school
+ประถม | adj | primary (school level) | primary | | | school
+ตาราง | n | table; timetable | table; timetable | | | school
+เว็บ | n | website | website | | | communication
+โปรแกรม | n | program; programme | program | | | communication
+รหัส | n | code; password | code | | | communication
+น้ำเสียง | n | tone of voice | tone of voice | | | communication
+นามสกุล | n | surname | surname | | | people
+รูปถ่าย | n | photograph | photograph | ใบ | | media
+เทา | adj | grey | grey | | | color
+ชมพู | adj | pink | pink | | | color
+น้ำเงิน | adj | dark blue | dark blue | | | color
+กลม | adj | round | round | | | describe
+เตี้ย | adj | short (height) | short | | | describe
+รวย | adj | rich | rich | | | describe
+ยากจน | adj | poor | poor | | | describe
+เหม็น | adj | smelly | smelly | | | describe
+สว่าง | adj | bright | bright | | | describe
+ทันสมัย | adj | modern | modern | | | describe
+ฉุกเฉิน | adj | emergency | emergency | | | health
+ลึกลับ | adj | mysterious | mysterious | | | describe
+คุ้มค่า | adj | worth it | worth it | | | money
+หลากหลาย | adj | various; diverse | various | | | describe
+ล่าสุด | adj | latest | latest | | | time
+ล่วงหน้า | adv | in advance | in advance | | | time
+สุดสัปดาห์ | n | weekend | weekend | | | time
+คริสต์มาส | n | Christmas | Christmas | | | time
+อุณหภูมิ | n | temperature | temperature | | | weather
+คุณภาพ | n | quality | quality | | | describe
+เงื่อนไข | n | condition (terms) | condition | ข้อ | | abstract
+อุปกรณ์ | n | equipment | equipment | ชิ้น | | work
+สิ่งของ | n | things; belongings | things | ชิ้น | | abstract
+มารยาท | n | manners | manners | | | society
+สิ่งแวดล้อม | n | environment | environment | | | nature
+ประชากร | n | population | population | | | society
+ยาเสพติด | n | drugs (narcotics) | drugs | | | society
+บาป | n | sin | sin | | | society
+น้ำใจ | n | kindness; generosity | kindness | | มีน้ำใจ "kind, generous". | feeling
+กิจกรรม | n | activity | activity | | | abstract
+ข้อเสนอ | n | offer; proposal | offer | ข้อ | | communication
+ทักษะ | n | skill | skill | | | work
+โชคร้าย | adj | unlucky; bad luck | unlucky | | | feeling
+เสียหาย | adj | damaged | damaged | | | describe
+ลำไย | n | longan | longan | ลูก | | food
+สับปะรด | n | pineapple | pineapple | ลูก | | food
+มะละกอ | n | papaya | papaya | ลูก | | food
+แอปเปิ้ล | n | apple | apple | ลูก | | food
+หัวหอม | n | onion | onion | หัว | | food
+แครอท | n | carrot | carrot | หัว | | food
+มันฝรั่ง | n | potato | potato | หัว | | food
+แป้ง | n | flour; powder | flour | | | food
+ซอส | n | sauce | sauce | | | food
+น้ำส้ม | n | orange juice | orange juice | แก้ว | | drink
+น้ำดื่ม | n | drinking water | drinking water | ขวด | | drink
+รถตู้ | n | minibus; van | van | คัน | | travel
+รถบรรทุก | n | truck | truck | คัน | | travel
+ไฟแดง | n | red light (traffic light) | red light | | | travel
+ปั๊มน้ำมัน | n | petrol station | petrol station | แห่ง | | travel
+กิโล | n | kilo (kilogram or kilometre) | kilo | | Short for กิโลกรัม or กิโลเมตร. | number
+ลิตร | n | litre | litre | | | number
+โหล | n | dozen | dozen | | | number
+เปอร์เซ็นต์ | n | percent | percent | | | number
+คูณ | v | to multiply | multiply | | | number
+บวก | v | to add; plus | plus | | | number
+เน้น | v | to emphasise | emphasise | | | communication
+เปรียบเทียบ | v | to compare | compare | | | communication
+ทัก | v | to greet; to say hi | greet | | | greetings
+เจ๋ง | adj | cool; awesome (slang) | cool | | | describe

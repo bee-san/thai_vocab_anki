@@ -1,0 +1,7 @@
+# Tokens that examples may use without introducing them.
+# Columns: token | gloss | Paiboon | RTGS | kind
+# Spaces (_), ๆ, ?, ! and , are always allowed and need no entry.
+สมชาย | Somchai (a man's name) | sǒm-chaai | somchai | name
+มานี | Manee (a woman's name) | maa-nii | mani | name
+สมศรี | Somsri (a woman's name) | sǒm-sǐi | somsi | name
+วิชัย | Wichai (a man's name) | wí-chai | wichai | name
