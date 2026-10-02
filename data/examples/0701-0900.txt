@@ -3,200 +3,200 @@
 ญาติ | ญาติ ของ ผม อยู่ ที่ กรุงเทพ ครับ | My relatives live in Bangkok. | |
 ลูกพี่ลูกน้อง | เขา เป็น ลูกพี่ลูกน้อง ของ ฉัน ค่ะ | He's my cousin. | |
 สำเร็จ | ถ้า พยายาม _ ก็ จะ สำเร็จ ครับ | If you try hard, you'll succeed. | |
-ดูแล | แม่ ดูแล ลูก ทุก วัน ค่ะ | Mum takes care of the kids every day. | |
+ดูแล | ดูแล ตัวเอง นะ | Take care of yourself. | |
 หายใจ | ผม หายใจ ไม่ ออก ครับ | I can't breathe. | หายใจไม่ออก "can't breathe". |
-ชนิด | ร้าน นี้ มี ขนม หลาย ชนิด ค่ะ | This shop has many kinds of snacks. | ชนิด is also its own classifier. |
+ชนิด | คุณ ชอบ ผลไม้ ชนิด ไหน | What kind of fruit do you like? | ชนิด is also its own classifier: ผลไม้ชนิดไหน "which kind of fruit". |
 แทน | วันนี้ ผม ทำงาน แทน เพื่อน ครับ | Today I'm working in my friend's place. | |
 หัวใจ | หมอ ดู หัวใจ ของ ผม ครับ | The doctor checked my heart. | |
 ฝาก | ผม ไป ฝาก เงิน ที่ ธนาคาร ครับ | I'm going to deposit money at the bank. | ฝากเงิน "deposit money". |
 รวม | รวม กัน เท่าไหร่ คะ | How much is it altogether? | รวมกัน "altogether". |
-ไม่ค่อย | วันนี้ ผม ไม่ค่อย สบาย ครับ | I'm not feeling very well today. | |
+ไม่ค่อย | ไม่ _ ฉัน ไม่ค่อย ยุ่ง | No, I'm not that busy. | |
 ปัจจุบัน | ปัจจุบัน เขา อยู่ ที่ ต่างประเทศ ค่ะ | At present she lives abroad. | |
-ลึก | น้ำ ตรงนี้ ลึก มาก ครับ | The water here is very deep. | |
-อย่างน้อย | รอ อย่างน้อย สิบ นาที นะ คะ | Wait at least ten minutes, OK? | |
-ไหว | ผม เดิน ต่อ ไม่ ไหว แล้ว ครับ | I can't walk any further. | ไม่ไหว "can't manage any more". |
-หวัง | ผม หวัง ว่า คุณ จะ สบายดี ครับ | I hope you're well. | |
+ลึก | น้ำ ลึก ไหม | Is the water deep? | |
+อย่างน้อย | คุณ มี อย่างน้อย สาม ทาง เลือก | You have at least three options. | ทางเลือก "option, choice". |
+ไหว | ฉัน เดิน ไม่ ไหว แล้ว | I can't walk any more. | ไม่ไหว "can't manage any more". |
+หวัง | ผม หวัง ว่า เขา จะ มา | I hope he comes. | |
 ชาว | ชาว ไทย ชอบ กิน เผ็ด ค่ะ | Thai people like spicy food. | |
-รายงาน | ผม ต้อง ส่ง รายงาน พรุ่งนี้ ครับ | I have to hand in the report tomorrow. | |
-ตัดสินใจ | ฉัน ตัดสินใจ แล้ว ค่ะ | I've decided. | |
-นอก | หมา อยู่ นอก บ้าน ครับ | The dog is outside the house. | |
+รายงาน | คุณ ได้ อ่าน รายงาน นี้ หรือ ยัง | Have you read this report yet? | |
+ตัดสินใจ | คุณ ตัดสินใจ แล้ว หรือ ยัง | Have you decided yet? | |
+นอก | ลูก ผม อยู่ นอก บ้าน | My child is outside the house. | |
 คำสั่ง | นี่ คือ คำสั่ง ของ หัวหน้า ครับ | This is the boss's order. | |
-ไม้ | โต๊ะ นี้ ทำ จาก ไม้ ค่ะ | This table is made of wood. | |
+ไม้ | โต๊ะ ตัว นี้ ทำ จาก ไม้ | This table is made of wood. | ตัว is the classifier for tables and chairs. |
 จำนวน | จำนวน นักเรียน ลด ลง ทุก ปี ค่ะ | The number of students goes down every year. | ลดลง "decrease". |
-ขวบ | ลูกสาว ผม อายุ สาม ขวบ ครับ | My daughter is three years old. | ขวบ is used for young children; ปี for adults. |
+ขวบ | ลูกชาย คุณ อายุ กี่ ขวบ | How old is your son? | ขวบ is used for young children; ปี for adults. |
 เหนือ | บ้าน เขา อยู่ ทาง เหนือ ของ เมือง ค่ะ | His house is in the north of the city. | |
-คำตอบ | ผม ไม่ รู้ คำตอบ ครับ | I don't know the answer. | |
-มากมาย | ที่นี่ มี ร้านอาหาร มากมาย ค่ะ | There are lots of restaurants here. | |
-ลุก | ลุก ขึ้น เถอะ _ สาย แล้ว นะ | Get up, it's late. | ลุกขึ้น "get up". |
-กรุณา | กรุณา ปิด โทรศัพท์ ครับ | Please turn off your phone. | Formal, as on signs and announcements. |
+คำตอบ | ไม่ มี ใคร รู้ คำตอบ | Nobody knows the answer. | |
+มากมาย | มี โรงแรม มากมาย ใน เมือง นี้ | There are lots of hotels in this town. | |
+ลุก | เขา กำลัง ลุก ขึ้น จาก เตียง | He's getting up from the bed. | ลุกขึ้น "get up". |
+กรุณา | กรุณา พูด ให้ ดัง ขึ้น | Please speak louder. | Formal, as on signs and announcements. |
 เหรียญ | ผม มี เหรียญ สิบ บาท สอง เหรียญ ครับ | I have two ten-baht coins. | เหรียญ is also its own classifier. |
-ห้าม | ห้าม จอด รถ ตรงนี้ ครับ | No parking here. | |
-แม้แต่ | เขา ไม่ บอก ใคร เลย _ แม้แต่ แม่ ของ เขา | He didn't tell anyone, not even his mother. | |
+ห้าม | ห้าม ถ่าย รูป | No photos. | ห้าม + verb: "do not …", as on signs. |
+แม้แต่ | อย่า แม้แต่ จะ คิด | Don't even think about it. | |
 แสน | บ้าน นี้ ราคา ห้า แสน บาท ค่ะ | This house costs five hundred thousand baht. | |
 หมื่น | เงินเดือน ของ ผม สอง หมื่น บาท ครับ | My salary is twenty thousand baht. | |
-เหมาะ | เสื้อ นี้ เหมาะ กับ คุณ มาก ค่ะ | This shirt really suits you. | เหมาะกับ "suits; is right for". |
+เหมาะ | หนัง เรื่อง นี้ ไม่ เหมาะ สำหรับ เด็ก | This film isn't suitable for children. | เหมาะสำหรับ / เหมาะกับ "suitable for". |
 สถานที่ | สถานที่ นี้ สวย มาก ครับ | This place is very beautiful. | |
-ต้นไม้ | มี ต้นไม้ ใหญ่ อยู่ หน้า บ้าน ค่ะ | There's a big tree in front of the house. | |
-กลิ่น | กลิ่น อะไร คะ | What's that smell? | |
+ต้นไม้ | ข้างหน้า บ้าน มี ต้นไม้ ใหญ่ | There's a big tree in front of the house. | |
+กลิ่น | ผม ชอบ กลิ่น กาแฟ ใน ตอน เช้า | I love the smell of coffee in the morning. | |
 เต็ม | ร้าน เต็ม แล้ว ครับ | The restaurant is full. | |
-ทอง | ทอง แพง ขึ้น อีก แล้ว ครับ | Gold has gone up again. | |
-ม้า | เด็ก ๆ ชอบ ดู ม้า ค่ะ | The children like watching the horses. | |
-เกลียด | ผม เกลียด อากาศ ร้อน ครับ | I hate hot weather. | |
-ซัก | วันนี้ ฉัน ต้อง ซัก เสื้อ ค่ะ | I have to wash my shirts today. | |
-ร่วม | คุณ จะ ร่วม งาน นี้ ไหม คะ | Will you take part in this event? | |
-เพื่อนร่วมงาน | เพื่อนร่วมงาน ของ ผม ใจดี ทุก คน ครับ | All my colleagues are kind. | |
-สงคราม | ปู่ เล่า เรื่อง สงคราม ให้ ฟัง ค่ะ | Grandpa told us about the war. | |
+ทอง | ราคา ทอง กำลัง ขึ้น | The price of gold is going up. | |
+ม้า | ม้า ตัว ใหญ่ กว่า ลา | A horse is bigger than a donkey. | |
+เกลียด | ฉัน เกลียด รถ ติด | I hate traffic jams. | รถติด "traffic jam". |
+ซัก | ช่วย ซัก กางเกง ตัว นี้ ให้ หน่อย ได้ ไหม ครับ | Could you wash these trousers for me? | |
+ร่วม | เรา จะ ยินดี เมื่อ คุณ เข้า ร่วม กับ เรา | We'll be glad when you join us. | เข้าร่วม "join; take part". |
+เพื่อนร่วมงาน | ผม มี เพื่อนร่วมงาน หลาย คน | I have many colleagues. | |
+สงคราม | สงคราม จบ แล้ว | The war is over. | |
 คอ | ผม เจ็บ คอ มา สอง วัน แล้ว ครับ | I've had a sore throat for two days. | เจ็บคอ "sore throat". |
-ย้าย | เรา จะ ย้าย บ้าน ปี นี้ ค่ะ | We're moving house this year. | ย้ายบ้าน "move house". |
-กลาง | โต๊ะ อยู่ กลาง ห้อง ครับ | The table is in the middle of the room. | |
+ย้าย | คุณ ย้าย มา ที่นี่ เมื่อไหร่ | When did you move here? | ย้ายมา "move (to) here". |
+กลาง | ผม ขอ นอน ตรง กลาง ได้ ไหม ครับ | Can I sleep in the middle? | ตรงกลาง "in the middle". |
 เบา | กระเป๋า นี้ เบา มาก ค่ะ | This bag is very light. | |
-ก็ได้ | กิน อะไร ก็ได้ ครับ | I'll eat anything. | อะไรก็ได้ "anything is fine". |
-คัน | บ้าน เขา มี รถ สอง คัน ค่ะ | His family has two cars. | |
-เจ้านาย | เจ้านาย ของ ผม ใจดี มาก ครับ | My boss is very kind. | |
+ก็ได้ | ซื้อ อะไร ก็ได้ ที่#which คุณ ต้องการ | Buy whatever you want. | อะไรก็ได้ "anything, whatever". |
+คัน | คุณ มี รถ กี่ คัน | How many cars do you have? | |
+เจ้านาย | ตอนนี้ ฉัน เป็น เจ้านาย ของ คุณ | I'm your boss now. | |
 ประเภท | หนัง ประเภท นี้ ผม ไม่ ชอบ ครับ | I don't like this type of film. | |
 อารมณ์ | วันนี้ เขา อารมณ์ ดี ค่ะ | She's in a good mood today. | อารมณ์ดี "in a good mood". |
-ชุด | ฉัน ซื้อ ชุด ใหม่ สำหรับ งาน ค่ะ | I bought a new outfit for the event. | |
-ฉบับ | ขอ หนังสือพิมพ์ หนึ่ง ฉบับ ครับ | One newspaper, please. | |
-มัก | เขา มัก จะ มา สาย ค่ะ | He tends to arrive late. | |
+ชุด | ชุด ของ คุณ สวย มาก | Your outfit is lovely. | |
+ฉบับ | รายงาน หลาย ฉบับ หาย ไป | Several reports have gone missing. | |
+มัก | ผม มัก จะ อาบน้ำ ตอน กลางคืน | I usually shower at night. | มักจะ "usually". |
 ดึง | ประตู นี้ ต้อง ดึง ครับ | You have to pull this door. | |
-ข้อมูล | ข้อมูล นี้ ถูกต้อง ไหม คะ | Is this information correct? | |
-รัฐบาล | รัฐบาล จะ สร้าง ถนน ใหม่ ครับ | The government will build a new road. | |
+ข้อมูล | ข้อมูล นี้ ถูกต้อง ไหม | Is this information correct? | |
+รัฐบาล | พวกเขา ทำงาน ให้ รัฐบาล | They work for the government. | |
 นิ้ว | มือ มี ห้า นิ้ว ค่ะ | A hand has five fingers. | นิ้ว is also "inch". |
 ดิน | ดิน ตรงนี้ ดี สำหรับ ต้นไม้ ค่ะ | The soil here is good for trees. | |
 ทำลาย | สงคราม ทำลาย เมือง ทั้ง เมือง ค่ะ | The war destroyed the whole city. | |
 เดา | ลอง เดา สิ คะ | Have a guess! | |
-แนะนำ | คุณ แนะนำ ร้าน ไหน คะ | Which restaurant do you recommend? | |
+แนะนำ | คุณ มี อะไร แนะนำ ไหม ครับ | What would you recommend? | |
 สรุป | สรุป ว่า เรา ไป ไหม ครับ | So, in short, are we going or not? | |
-ติดต่อ | ผม จะ ติดต่อ คุณ พรุ่งนี้ ครับ | I'll contact you tomorrow. | |
-โกหก | อย่า โกหก แม่ นะ | Don't lie to your mother. | |
+ติดต่อ | ฉัน จะ ติดต่อ เขา ได้ อย่างไร | How can I contact him? | |
+โกหก | อย่า โกหก ฉัน | Don't lie to me. | |
 ระบบ | ระบบ นี้ ใช้ ง่าย ค่ะ | This system is easy to use. | |
-กังวล | อย่า กังวล เลย ครับ | Don't worry. | |
-เพิ่ม | ขอ เพิ่ม น้ำแข็ง หน่อย ค่ะ | Could I have some more ice, please? | |
-ตลก | เรื่อง นี้ ตลก มาก ครับ | This story is really funny. | |
+กังวล | ไม่ ต้อง กังวล | Don't worry. | |
+เพิ่ม | เพิ่ม น้ำตาล ลง ใน กาแฟ | Add more sugar to the coffee. | |
+ตลก | ปู่ เป็น คน ตลก | Grandpa is a funny guy. | |
 ทั่วไป | คน ทั่วไป ไม่ รู้ เรื่อง นี้ ค่ะ | Ordinary people don't know about this. | |
 ประกาศ | บริษัท ประกาศ ข่าว นี้ เมื่อวาน ครับ | The company announced this news yesterday. | |
 ตำแหน่ง | เขา ได้ ตำแหน่ง ใหม่ ค่ะ | He got a new position. | |
-พี่น้อง | คุณ มี พี่น้อง กี่ คน ครับ | How many brothers and sisters do you have? | |
-ที่อยู่ | ขอ ที่อยู่ ของ คุณ หน่อย ค่ะ | Could I have your address? | |
+พี่น้อง | เขา ไม่ มี พี่น้อง | He has no brothers or sisters. | |
+ที่อยู่ | กรุณา บอก ที่อยู่ ของ คุณ ได้ ไหม | Could you tell me your address, please? | |
 อืม | อืม _ ก็ ดี นะ | Hmm, that's nice. | |
-แถว | แถว นี้ มี ร้านกาแฟ ไหม คะ | Is there a café around here? | แถวนี้ "around here". |
-เตรียม | แม่ กำลัง เตรียม อาหาร ค่ะ | Mum is preparing the food. | |
+แถว | แถว นี้ มี ร้านอาหาร ไหม คะ | Is there a restaurant around here? | แถวนี้ "around here". |
+เตรียม | แม่ กำลัง เตรียม อาหาร เย็น | Mum is getting dinner ready. | |
 แพ้ | วันนี้ เรา แพ้ อีก แล้ว ครับ | We lost again today. | แพ้ also means "allergic to": แพ้กุ้ง. |
-แตกต่าง | สอง เมือง นี้ แตกต่าง กัน มาก ค่ะ | These two cities are very different. | |
+แตกต่าง | ความคิด คุณ แตกต่าง จาก ผม | Your ideas are different from mine. | แตกต่างจาก "different from". |
 ใจเย็น | ใจเย็น ๆ นะ ครับ | Calm down. | |
 หมายความ | หมายความ ว่า อะไร คะ | What does that mean? | |
-ดอกไม้ | เขา ให้ ดอกไม้ ฉัน ค่ะ | He gave me flowers. | |
+ดอกไม้ | เธอ ชอบ ดอกไม้ สี เหลือง | She likes yellow flowers. | |
 ห่าง | บ้าน ผม อยู่ ห่าง จาก สถานี ไม่ มาก ครับ | My house isn't far from the station. | ห่างจาก "far from". |
-อาวุธ | ตำรวจ เจอ อาวุธ ใน รถ ค่ะ | The police found weapons in the car. | |
+อาวุธ | ผู้ชาย คน นั้น มี อาวุธ หรือเปล่า | Does that man have a weapon? | |
 แม้ว่า | แม้ว่า จะ เหนื่อย _ ผม ก็ ยัง ทำงาน ครับ | Even though I'm tired, I'm still working. | |
 หลักฐาน | ตำรวจ ไม่ มี หลักฐาน ค่ะ | The police have no evidence. | |
-ตื่นเต้น | เด็ก ๆ ตื่นเต้น มาก ครับ | The kids are very excited. | |
+ตื่นเต้น | ฉัน รู้สึก ตื่นเต้น มาก | I feel so excited. | |
 ธรรมชาติ | ที่นี่ ธรรมชาติ สวย มาก ค่ะ | The nature here is beautiful. | |
-เล่ม | ผม ซื้อ หนังสือ สอง เล่ม ครับ | I bought two books. | |
-ธรรมดา | วันนี้ เป็น วัน ธรรมดา ค่ะ | Today is just an ordinary day. | |
-ดิฉัน | ดิฉัน ชื่อ มานี ค่ะ | My name is Manee. | ดิฉัน is a formal "I" for women. |
+เล่ม | เขา มี หนังสือ กี่ เล่ม | How many books does he have? | |
+ธรรมดา | ธรรมดา คุณ มา โรงเรียน ยังไง | How do you normally get to school? | At the start of a sentence ธรรมดา means "normally, usually". |
+ดิฉัน | ดิฉัน สบายดี ค่ะ ขอบคุณ | I'm fine, thank you. | ดิฉัน is a formal "I" for women. |
 สังคม | สังคม ไทย เปลี่ยน ไป มาก ครับ | Thai society has changed a lot. | |
-จดหมาย | ฉัน เขียน จดหมาย ถึง แม่ ค่ะ | I wrote a letter to my mother. | |
-เสือ | ใน ป่า นี้ มี เสือ ครับ | There are tigers in this forest. | |
+จดหมาย | มี จดหมาย ถึง คุณ | There's a letter for you. | |
+เสือ | ฉัน เกิด ปี เสือ | I was born in the year of the Tiger. | ปีเสือ: the year of the Tiger in the twelve-year animal cycle. |
 ก้าว | ก้าว ไป ข้างหน้า อีก หนึ่ง ก้าว ค่ะ | Take one more step forward. | ก้าว is also the classifier for steps. |
-ทำร้าย | อย่า ทำร้าย สัตว์ นะ ครับ | Don't hurt animals. | |
+ทำร้าย | อย่า ทำร้าย ใคร | Don't hurt anyone. | |
 มั่นใจ | ผม มั่นใจ ว่า เขา จะ มา ครับ | I'm confident he'll come. | |
-เหตุการณ์ | เหตุการณ์ นี้ เกิด เมื่อ ปี ที่แล้ว ค่ะ | This incident happened last year. | |
-ตะโกน | อย่า ตะโกน _ ลูก หลับ อยู่ | Don't shout, the baby is asleep. | |
+เหตุการณ์ | คุณ เห็น เหตุการณ์ หรือเปล่า | Did you see what happened? | |
+ตะโกน | หยุด ตะโกน | Stop shouting! | |
 ช่วยเหลือ | พวกเรา ต้อง ช่วยเหลือ กัน ครับ | We have to help each other. | |
 แอบ | เขา แอบ กิน ขนม ของ น้อง ค่ะ | He secretly ate his little sister's snacks. | |
 น้า | น้า ชอบ ทำอาหาร ให้ หลาน กิน ค่ะ | My aunt likes cooking for her nieces and nephews. | หลาน covers both grandchildren and nieces and nephews. |
 พอดี | รองเท้า คู่ นี้ พอดี เลย ครับ | This pair of shoes fits just right. | |
-เคารพ | เด็ก ต้อง เคารพ ผู้ใหญ่ ค่ะ | Children must respect their elders. | |
-แน่น | รถเมล์ แน่น มาก ครับ | The bus is really packed. | |
-คำพูด | ผม จำ คำพูด ของ พ่อ ได้ เสมอ ครับ | I always remember what my father said. | |
-เสื้อผ้า | ฉัน ซื้อ เสื้อผ้า ใหม่ ค่ะ | I bought new clothes. | |
-สวน | เด็ก ๆ เล่น ใน สวน ครับ | The kids are playing in the park. | |
-อนาคต | ใน อนาคต ผม อยาก มี บ้าน เอง ครับ | In the future I want a house of my own. | |
+เคารพ | คุณ ควร เคารพ พ่อแม่ คุณ | You should respect your parents. | |
+แน่น | รถไฟ มา ตรง เวลา แต่ คน แน่น มาก | The train was on time, but really packed. | คนแน่น "packed with people". |
+คำพูด | คำพูด ของ คุณ ทำให้ เธอ โกรธ | What you said made her angry. | |
+เสื้อผ้า | เธอ ต้อง ซัก เสื้อผ้า | She has to wash the clothes. | |
+สวน | มี สวน อยู่ หลัง บ้าน | There's a garden behind the house. | |
+อนาคต | ฉัน ฝัน ถึง อนาคต | I dreamed about the future. | ฝันถึง "dream about". |
 เลว | เขา เป็น คน เลว ค่ะ | He's a bad person. | |
-กระโดด | แมว กระโดด ขึ้น โต๊ะ ครับ | The cat jumped onto the table. | |
+กระโดด | ม้า กำลัง จะ กระโดด | The horse is about to jump. | |
 ผู้คน | ผู้คน มากมาย มา ที่ วัด ค่ะ | Lots of people come to the temple. | |
 โดน | น้อง โดน แม่ ตี ครับ | My little brother got hit by Mum. | Casual passive: โดนตี "got hit". |
-หยิบ | หยิบ ปากกา ให้ หน่อย ค่ะ | Could you grab me a pen? | |
-พื้น | พื้น ยัง ไม่ สะอาด ครับ | The floor isn't clean yet. | |
+หยิบ | กรุณา หยิบ ปากกา ให้ ผม ได้ ไหม ครับ | Could you pick up the pen for me, please? | |
+พื้น | พื้น ห้อง สกปรก | The floor of the room is dirty. | |
 นาฬิกา | นาฬิกา ของ ผม หาย ครับ | My watch is missing. | |
 น่ากลัว | หนัง เรื่อง นี้ น่ากลัว มาก ค่ะ | This movie is really scary. | |
-ค่อนข้าง | ร้าน นี้ ค่อนข้าง แพง ครับ | This shop is rather expensive. | |
+ค่อนข้าง | ผม ค่อนข้าง แน่ใจ | I'm fairly sure. | |
 เกี่ยวข้อง | เรื่อง นี้ ไม่ เกี่ยวข้อง กับ ผม ครับ | This has nothing to do with me. | |
 คดี | ตำรวจ กำลัง ดู คดี นี้ ค่ะ | The police are looking into this case. | |
 บันทึก | ผม บันทึก ทุก อย่าง ไว้ แล้ว ครับ | I've noted everything down. | |
 ปลาย | บ้าน เขา อยู่ ปลาย ถนน ค่ะ | Her house is at the end of the road. | |
-หมู่บ้าน | หมู่บ้าน นี้ เงียบ มาก ครับ | This village is very quiet. | |
+หมู่บ้าน | คุณ เห็น หมู่บ้าน ตรงนั้น ไหม ครับ | Do you see the village over there? | |
 ต่ำ | เงินเดือน ของ เขา ต่ำ มาก ค่ะ | His salary is very low. | |
-ชิ้น | ขอ ขนม สอง ชิ้น ครับ | Two pieces of cake, please. | |
+ชิ้น | คุณ จะ เอา กี่ ชิ้น | How many pieces would you like? | |
 วิชา | คุณ ชอบ วิชา อะไร คะ | What subject do you like? | |
-เตือน | ผม เตือน คุณ แล้ว นะ ครับ | I did warn you. | |
+เตือน | ผม มา เพื่อ เตือน คุณ | I came to warn you. | |
 ประชาชน | รัฐบาล ต้อง ฟัง ประชาชน ค่ะ | The government must listen to the people. | |
 ต่อสู้ | เรา จะ ต่อสู้ ต่อไป ครับ | We'll keep fighting. | |
-เต้น | เธอ เต้น เก่ง มาก ค่ะ | She dances really well. | |
+เต้น | คุณ อยาก เต้น ไหม ครับ | Would you like to dance? | |
 ร่างกาย | ร่างกาย ต้องการ น้ำ ทุก วัน ค่ะ | The body needs water every day. | |
-อดทน | อดทน อีก นิดหน่อย นะ ครับ | Be patient a little longer. | |
+อดทน | ฉัน อยาก ให้ คุณ อดทน | I want you to be patient. | |
 ดัน | ดัน ประตู แรง ๆ ค่ะ | Push the door hard. | |
-ดนตรี | ผม ชอบ ฟัง ดนตรี ไทย ครับ | I like listening to Thai music. | |
-ความหมาย | คำ นี้ มี ความหมาย ว่า อะไร คะ | What does this word mean? | |
-ยกเว้น | ทุก คน มา _ ยกเว้น สมชาย | Everyone came except Somchai. | |
+ดนตรี | คุณ ชอบ ดนตรี ไหม ครับ | Do you like music? | |
+ความหมาย | ผม ไม่ เข้าใจ ความหมาย | I don't understand the meaning. | |
+ยกเว้น | ฉัน ทำงาน ทุก วัน ยกเว้น วันอาทิตย์ | I work every day except Sunday. | |
 ป้องกัน | ใส่ หมวก เพื่อ ป้องกัน แดด ครับ | Wear a hat to protect yourself from the sun. | |
 เมตร | ถนน นี้ ยาว ร้อย เมตร ค่ะ | This road is a hundred metres long. | |
-กฎหมาย | ทุก คน ต้อง ทำ ตาม กฎหมาย ครับ | Everyone must obey the law. | ทำตาม "follow; comply with". |
-ริม | เรา นั่ง กิน ข้าว ริม ทะเล ค่ะ | We ate by the sea. | ริมทะเล "by the sea". |
-ดาว | คืนนี้ มี ดาว มากมาย ครับ | There are lots of stars tonight. | |
+กฎหมาย | คุณ คิด ว่า มัน ผิด กฎหมาย ไหม | Do you think it's illegal? | ผิดกฎหมาย "against the law, illegal". |
+ริม | มี โต๊ะ ริม หน้าต่าง ไหม | Is there a table by the window? | ริมหน้าต่าง "by the window". |
+ดาว | คืนนี้ ไม่ มี ดาว | There are no stars tonight. | |
 เล็กน้อย | มี ปัญหา เล็กน้อย ค่ะ | There's a minor problem. | |
 รายการ | คุณ ชอบ ดู รายการ อะไร ครับ | What programmes do you like watching? | |
-แข็งแรง | ปู่ ยัง แข็งแรง มาก ค่ะ | Grandpa is still very strong. | |
+แข็งแรง | คุณ ย่า ของ เรา แข็งแรง ดี | Our grandmother is in good health. | แข็งแรงดี "in good health". |
 อนุญาต | พ่อ ไม่ อนุญาต ให้ ผม ไป ครับ | Dad won't let me go. | |
 สัญญาณ | ที่นี่ ไม่ มี สัญญาณ โทรศัพท์ ค่ะ | There's no phone signal here. | |
-อดีต | ใน อดีต ที่นี่ เป็น ป่า ครับ | In the past this was a forest. | |
-ผี | คุณ กลัว ผี ไหม คะ | Are you afraid of ghosts? | |
-สงบ | หมู่บ้าน นี้ สงบ มาก ครับ | This village is very peaceful. | |
+อดีต | ฉัน ไม่ สนใจ อดีต ของ คุณ | I don't care about your past. | |
+ผี | คุณ เชื่อ เรื่อง ผี ไหม | Do you believe in ghosts? | |
+สงบ | ตอนนี้ ทุก อย่าง เงียบ สงบ | Everything is quiet and peaceful now. | เงียบสงบ "quiet and peaceful". |
 รุ่น | โทรศัพท์ รุ่น นี้ ใหม่ ที่สุด ค่ะ | This phone model is the newest. | |
-รบกวน | ขอ รบกวน หน่อย ครับ | Sorry to bother you. | ขอรบกวนหน่อย is the polite way to get someone's attention. |
-หมายเลข | หมายเลข ห้อง ของ คุณ คือ อะไร คะ | What's your room number? | |
-พยาบาล | พี่สาว ผม เป็น พยาบาล ครับ | My older sister is a nurse. | |
+รบกวน | ฉัน ไม่ อยาก รบกวน คุณ | I don't want to bother you. | ขอรบกวนหน่อย is the polite way to get someone's attention. |
+หมายเลข | หมายเลข ห้อง ของ คุณ คือ อะไร | What's your room number? | |
+พยาบาล | แม่ เป็น พยาบาล | My mother is a nurse. | |
 แยก | เรา แยก กัน ที่ สถานี ค่ะ | We split up at the station. | |
-อาศัย | ผม อาศัย อยู่ ที่ กรุงเทพ ครับ | I live in Bangkok. | อาศัยอยู่ "live (in)". |
+อาศัย | ฉัน อาศัย อยู่ กับ น้องสาว | I live with my younger sister. | อาศัยอยู่ "live (in, with)". |
 ส่วนตัว | นี่ เป็น เรื่อง ส่วนตัว ค่ะ | This is a private matter. | |
-ต้อนรับ | ยินดี ต้อนรับ ครับ | Welcome! | ยินดีต้อนรับ is the standard "Welcome". |
+ต้อนรับ | ยินดี ต้อนรับ | Welcome! | ยินดีต้อนรับ is the standard "Welcome". |
 ทัน | ผม ไป ไม่ ทัน รถไฟ ครับ | I didn't make the train. | ไม่ทัน "not in time". |
-กฎ | โรงเรียน มี กฎ หลาย ข้อ ค่ะ | The school has many rules. | |
-สมาชิก | คุณ เป็น สมาชิก หรือเปล่า ครับ | Are you a member? | |
-นัด | ผม นัด หมอ ตอน บ่าย ครับ | I made a doctor's appointment for the afternoon. | |
-คล้าย | น้องสาว หน้า คล้าย แม่ มาก ค่ะ | My little sister looks a lot like Mum. | |
-แต่ละ | แต่ละ คน คิด ไม่ เหมือนกัน ครับ | Each person thinks differently. | |
-แผน | พรุ่งนี้ คุณ มี แผน อะไร คะ | What are your plans for tomorrow? | |
+กฎ | เรา จำเป็น ต้อง ทำ ตาม กฎ | We have to follow the rules. | ทำตามกฎ "follow the rules". |
+สมาชิก | ฉัน เป็น สมาชิก ของ ที่นี่ | I'm a member here. | |
+นัด | พรุ่งนี้ ผม มี นัด | I have an appointment tomorrow. | มีนัด "have an appointment". |
+คล้าย | หน้า ของ เขา คล้าย พ่อ ของ ฉัน | His face looks like my father's. | |
+แต่ละ | ใน แต่ละ วัน คุณ ทำ อะไร บ้าง | What do you do each day? | |
+แผน | แผน ของ คุณ คือ อะไร | What's your plan? | |
 หอม | ดอกไม้ นี้ หอม มาก ครับ | This flower smells lovely. | |
-ร้าย | หมา ตัว นี้ ร้าย _ ระวัง นะ | This dog is fierce, be careful. | |
+ร้าย | ฉัน ฝัน ร้าย | I had a bad dream. | ฝันร้าย "bad dream, nightmare". |
 เส้น | ขอ ก๋วยเตี๋ยว เส้น เล็ก ค่ะ | Thin rice noodles, please. | เส้นเล็ก is the thin rice noodle. |
 ยืนยัน | ขอ ยืนยัน เวลา อีก ครั้ง ครับ | Let me confirm the time once more. | |
 พัฒนา | เมือง นี้ พัฒนา เร็ว มาก ค่ะ | This city is developing very fast. | |
 จริงจัง | เขา จริงจัง กับ งาน มาก ครับ | He's very serious about his work. | |
 ไว | เด็ก คน นี้ เรียน ไว ค่ะ | This child learns fast. | |
-ขโมย | ขโมย เข้า บ้าน เมื่อคืน ครับ | A thief broke into the house last night. | |
-ปฏิเสธ | เขา ปฏิเสธ ทุก อย่าง ค่ะ | He denied everything. | |
-กระดาษ | ขอ กระดาษ หน่อย ครับ | Could I have some paper? | |
+ขโมย | ผู้ชาย คน นั้น เป็น ขโมย | That man is a thief. | |
+ปฏิเสธ | เธอ ปฏิเสธ เขา | She turned him down. | |
+กระดาษ | คุณ มี กระดาษ ไหม ครับ | Do you have any paper? | |
 สะดวก | พรุ่งนี้ คุณ สะดวก ไหม คะ | Is tomorrow convenient for you? | |
-จอง | ผม จอง โต๊ะ ไว้ สอง คน ครับ | I've booked a table for two. | |
-ประสบการณ์ | เขา มี ประสบการณ์ มาก ค่ะ | She has a lot of experience. | |
+จอง | คุณ จอง ห้อง แล้ว หรือ ยัง | Have you booked a room yet? | |
+ประสบการณ์ | คุณ มี ประสบการณ์ การ ทำงาน ไหม | Do you have any work experience? | ประสบการณ์การทำงาน "work experience". |
 โรค | ปู่ เป็น โรค หัวใจ ครับ | Grandpa has heart disease. | เป็นโรค "have a disease". |
-แก้ไข | ช่าง แก้ไข ปัญหา ได้ แล้ว ค่ะ | The mechanic has fixed the problem. | |
-วัฒนธรรม | ผม สนใจ วัฒนธรรม ไทย ครับ | I'm interested in Thai culture. | |
-ลอย | เรือ ลอย อยู่ บน น้ำ ค่ะ | The boat is floating on the water. | |
-แต่งตัว | รอ หน่อย _ ผม ยัง แต่งตัว ไม่ เสร็จ | Hang on, I'm not dressed yet. | |
-ตึก | บริษัท อยู่ ใน ตึก สูง นั้น ค่ะ | The company is in that tall building. | |
-เยอะ | วันนี้ งาน เยอะ มาก ครับ | There's loads of work today. | |
+แก้ไข | เรา แก้ไข มัน ได้ | We can fix it. | |
+วัฒนธรรม | เรา ต้อง รักษา วัฒนธรรม ไทย | We must preserve Thai culture. | รักษา here means "preserve, keep". |
+ลอย | มี ปลา ตาย ลอย อยู่ ใน แม่น้ำ | There's a dead fish floating in the river. | |
+แต่งตัว | ทำไม คุณ ไม่ แต่งตัว | Why aren't you dressed? | |
+ตึก | ตึก นั้น เก่า มาก | That building is very old. | |
+เยอะ | ผม มี หนังสือ เยอะ | I have loads of books. | |
 เนี่ย | อะไร เนี่ย | What's this?! | Casual; เนี่ย adds surprise or emphasis. |
 ซ่อน | เด็ก ๆ ซ่อน อยู่ ใต้ เตียง ครับ | The kids are hiding under the bed. | |
-เกม | ลูก เล่น เกม ทั้ง วัน ค่ะ | My kid plays games all day. | |
-รอด | ทุก คน รอด ครับ | Everyone survived. | |
-แปลกใจ | ฉัน แปลกใจ มาก ค่ะ | I'm very surprised. | |
-ผ้า | ผ้า นี้ สวย มาก ครับ | This fabric is lovely. | |
+เกม | เกม นี้ เล่น ง่าย และ สนุก | This game is easy and fun to play. | |
+รอด | เรา ไม่ คิด ว่า เขา จะ รอด | We don't think he'll survive. | |
+แปลกใจ | ฉัน ไม่ แปลกใจ ที่#which ได้ยิน ข่าว นี้ | I'm not surprised to hear this news. | |
+ผ้า | ฉัน ต้องการ ซัก ผ้า | I need to do the laundry. | ซักผ้า "do the laundry". |
 ช้าง | ช้าง ตัว นี้ ใหญ่ มาก ค่ะ | This elephant is huge. | |
-มีด | มีด อยู่ ใน ครัว ครับ | The knives are in the kitchen. | |
+มีด | คุณ มี มีด สำหรับ ตัด นี่ ไหม | Do you have a knife to cut this with? | |
 คะแนน | ผม ได้ คะแนน ดี ครับ | I got a good score. | |
 ที่รัก | ที่รัก _ กลับ บ้าน กี่ โมง | Honey, what time are you coming home? | |
-ทาน | ทาน ข้าว หรือ ยัง คะ | Have you eaten yet? | ทาน is politer than กิน. |
-รับประทาน | เชิญ รับประทาน ได้ เลย ครับ | Please go ahead and eat. | Formal, as a host or waiter would say. |
+ทาน | คุณ ทาน อะไร มา คะ | What did you eat? | ทาน is politer than กิน. |
+รับประทาน | คุณ อยาก รับประทาน อะไร ครับ | What would you like to eat? | Formal, as a waiter would say. |

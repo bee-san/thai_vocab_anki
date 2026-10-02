@@ -12,291 +12,291 @@
 ไหม | ไป ไหม ครับ | Shall we go? | With no subject it can mean "you" or "we". |
 คุณ | คุณ ไป ไหม ครับ | Are you going? | |
 คะ | คุณ มา ไหม คะ | Are you coming? | |
-ฉัน | ฉัน ไม่ ไป ค่ะ | I'm not going. | |
+ฉัน | ฉัน ไป | I'm going. | ฉัน is the usual "I" for a woman, and casual for anyone. |
 กิน | กิน ไหม คะ | Would you like some? | Literally "Eat?" — a common way to offer food. |
-ข้าว | กิน ข้าว ไหม ครับ | Shall we eat? | กินข้าว "eat rice" means "have a meal". |
-เอา | เอา ไหม คะ | Do you want it? | |
+ข้าว | ไป กิน ข้าว ไหม ครับ | Shall we go and eat? | กินข้าว "eat rice" means "have a meal". |
+เอา | ไม่ เอา ค่ะ | No thanks, I don't want it. | ไม่เอา is the everyday way to decline something. |
 น้ำ | เอา น้ำ ไหม ครับ | Would you like some water? | |
 อะไร | กิน อะไร คะ | What will you have? | |
-ชื่อ | คุณ ชื่อ อะไร คะ | What's your name? | |
-ดี | ดี ไหม คะ | Is it good? | |
-มี | มี น้ำ ไหม ครับ | Is there any water? | |
-ได้ | ไป ได้ ไหม คะ | Can I go? | |
-อยาก | ผม อยาก กิน ข้าว ครับ | I want to eat. | |
+ชื่อ | คุณ ชื่อ อะไร ครับ | What's your name? |  |
+ดี | ดี ไหม ครับ | Is it good? |  |
+มี | ไม่ มี น้ำ | There's no water. |  |
+ได้ | ได้ ครับ | Sure, that's fine. | ได้ครับ is the usual "yes, you can" or "OK". |
+อยาก | คุณ อยาก กิน อะไร ไหม | Would you like something to eat? |  |
 คน | มี คน ไหม ครับ | Is anyone there? | |
-อาหาร | อาหาร ดี ไหม คะ | Is the food good? | |
+อาหาร | อาหาร ดี ไหม | Is the food good? |  |
 ไทย | ผม อยาก กิน อาหาร ไทย ครับ | I want to eat Thai food. | |
 เป็น | คุณ เป็น คน ไทย ไหม คะ | Are you Thai? | Literally "Are you a Thai person?" |
-อร่อย | อร่อย ไหม คะ | Is it tasty? | |
-มาก | อร่อย มาก ครับ | It's very tasty. | |
-นี่ | นี่ อะไร คะ | What is this? | |
+อร่อย | อาหาร อร่อย ครับ | The food is delicious. |  |
+มาก | ขอบคุณ มาก ครับ | Thank you very much. |  |
+นี่ | นี่ อะไร ครับ | What is this? |  |
 นั่น | นั่น อะไร ครับ | What is that? | |
-ใคร | นั่น ใคร คะ | Who is that? | |
-ไหน | คุณ ไป ไหน คะ | Where are you going? | Also a friendly greeting, like "Off somewhere?" |
+ใคร | นั่น ใคร | Who is that? |  |
+ไหน | ไป ไหน ครับ | Where are you going? | Also a friendly greeting, like "Off somewhere?" |
 อยู่ | คุณ อยู่ ไหน ครับ | Where are you? | |
-บ้าน | ผม อยู่ บ้าน ครับ | I'm at home. | |
-ที่ไหน | บ้าน คุณ อยู่ ที่ไหน คะ | Where is your house? | |
+บ้าน | ผม อยู่ บ้าน | I'm at home. |  |
+ที่ไหน | บ้าน คุณ อยู่ ที่ไหน | Where is your house? |  |
 ห้องน้ำ | ห้องน้ำ อยู่ ที่ไหน ครับ | Where is the bathroom? | |
 ที่ | ฉัน กิน ข้าว ที่ บ้าน ค่ะ | I eat at home. | |
-กับ | ผม ไป กับ คุณ ครับ | I'll go with you. | |
-เขา | เขา เป็น คน ไทย ค่ะ | He's Thai. | เขา can be "he" or "she". |
-เรา | เรา ไป กิน ข้าว ไหม คะ | Shall we go and eat? | |
-ทำ | คุณ ทำ อะไร คะ | What are you doing? | |
+กับ | ฉัน ไป กับ คุณ ได้ ไหม | Can I go with you? |  |
+เขา | เขา เป็น คน ดี | He's a good person. | เขา can be "he" or "she". |
+เรา | เรา อยู่ ที่ไหน | Where are we? |  |
+ทำ | คุณ ทำ อะไร | What are you doing? |  |
 ทำงาน | คุณ ทำงาน ที่ไหน ครับ | Where do you work? | |
-ดู | ดู นี่ ครับ | Look at this. | |
-พูด | คุณ พูด ไทย ได้ ไหม คะ | Can you speak Thai? | พูดไทย is a casual way to say "speak Thai". |
-ภาษา | ผม พูด ภาษา ไทย ได้ ครับ | I can speak Thai. | |
-นิดหน่อย | ผม พูด ไทย ได้ นิดหน่อย ครับ | I can speak a little Thai. | |
-เข้าใจ | คุณ เข้าใจ ไหม คะ | Do you understand? | |
-รู้ | ผม ไม่ รู้ ครับ | I don't know. | |
-ขอโทษ | ขอโทษ ครับ _ ผม ไม่ เข้าใจ | Sorry, I don't understand. | |
-ไม่เป็นไร | ไม่เป็นไร ค่ะ | That's OK. | |
-ใช่ไหม | คุณ เป็น คน ไทย ใช่ไหม คะ | You're Thai, right? | |
-ชอบ | คุณ ชอบ อาหาร ไทย ไหม คะ | Do you like Thai food? | |
-นะ | ขอบคุณ นะ ครับ | Thanks! | นะ makes it warmer. |
+ดู | มา ดู | Come and look. |  |
+พูด | ฉัน พูด ไทย ได้ | I can speak Thai. | พูดไทย is a casual way to say "speak Thai". |
+ภาษา | คุณ พูด ภาษา ไทย ได้ ไหม | Can you speak Thai? |  |
+นิดหน่อย | พูด ไทย ได้ นิดหน่อย | I can speak a little Thai. |  |
+เข้าใจ | คุณ เข้าใจ ไหม | Do you understand? |  |
+รู้ | ฉัน ไม่ รู้ | I don't know. |  |
+ขอโทษ | ขอโทษ คุณ ชื่อ อะไร ครับ | Sorry, what's your name? | ขอโทษ also opens a question politely, like "excuse me". |
+ไม่เป็นไร | ไม่เป็นไร ครับ | That's OK. |  |
+ใช่ไหม | คุณ รู้ ชื่อ เขา ใช่ไหม | You know his name, right? |  |
+ชอบ | คุณ ชอบ อาหาร ไทย ไหม | Do you like Thai food? |  |
+นะ | คุณ ชื่อ อะไร นะ ครับ | What was your name again? | นะ softens the question, as when asking again. |
 หนึ่ง | หนึ่ง คน ครับ | One person. | For example, asking for a table for one. |
 สอง | สอง คน ค่ะ | Two people. | |
-สาม | เรา มี สาม คน ครับ | There are three of us. | |
-กี่ | กี่ คน คะ | How many people? | |
+สาม | สาม คน ครับ | Three people. | For example, telling a restaurant how many you are. |
+กี่ | ไป กี่ คน ครับ | How many people are going? |  |
 สี่ | บ้าน ผม มี สี่ คน ครับ | There are four people in my family. | Literally "My house has four people". |
-ห้า | ห้า คน ไป ได้ ไหม คะ | Can five people go? | |
+ห้า | ห้า คน ครับ | Five people. |  |
 บาท | ห้า บาท ค่ะ | Five baht. | |
-เท่าไหร่ | นี่ เท่าไหร่ คะ | How much is this? | |
+เท่าไหร่ | เท่าไหร่ ครับ | How much is it? |  |
 แพง | แพง มาก ครับ | It's very expensive. | |
 ถูก | นี่ ถูก มาก ค่ะ | This is very cheap. | |
-ซื้อ | ผม อยาก ซื้อ นี่ ครับ | I want to buy this. | |
-ขาย | คุณ ขาย อะไร คะ | What do you sell? | |
+ซื้อ | คุณ ซื้อ อะไร มา | What did you buy? | มา after the verb shows you have come back from doing it. |
+ขาย | คุณ ขาย อะไร ครับ | What do you sell? |  |
 ร้าน | ร้าน อยู่ ที่ไหน ครับ | Where is the shop? | |
 นี้ | ร้าน นี้ อร่อย มาก ค่ะ | The food at this place is very good. | Literally "This shop is very tasty". |
-วันนี้ | วันนี้ ผม ไม่ ทำงาน ครับ | I'm not working today. | |
-พรุ่งนี้ | พรุ่งนี้ คุณ ไป ไหน คะ | Where are you going tomorrow? | |
+วันนี้ | วันนี้ ผม ไม่ ทำงาน | I'm not working today. |  |
+พรุ่งนี้ | ขอโทษ ครับ พรุ่งนี้ ไม่ ได้ ครับ | Sorry, tomorrow doesn't work for me. | ไม่ได้ here means "it's not possible". |
 เมื่อวาน | เมื่อวาน ผม ไป ทำงาน ครับ | Yesterday I went to work. | Thai verbs do not change for the past; time words show it. |
-จะ | พรุ่งนี้ ผม จะ ไป ทำงาน ครับ | Tomorrow I'll go to work. | |
-แล้ว | ผม กิน ข้าว แล้ว ครับ | I've already eaten. | |
-ยัง | ผม ยัง ไม่ กิน ข้าว ครับ | I haven't eaten yet. | |
-กาแฟ | เอา กาแฟ ไหม คะ | Would you like coffee? | |
-ชา | ผม ไม่ ชอบ ชา ครับ | I don't like tea. | |
-หรือ | ชา หรือ กาแฟ คะ | Tea or coffee? | |
-ร้อน | วันนี้ ร้อน มาก ค่ะ | It's very hot today. | |
+จะ | พรุ่งนี้ คุณ จะ ทำ อะไร | What will you do tomorrow? |  |
+แล้ว | ผม กิน ข้าว แล้ว | I've already eaten. |  |
+ยัง | ผม พูด ภาษา ไทย ยัง ไม่ ได้ | I can't speak Thai yet. |  |
+กาแฟ | คุณ เอา กาแฟ ไหม | Would you like coffee? |  |
+ชา | ฉัน ไม่ ชอบ ชา | I don't like tea. |  |
+หรือ | คุณ ชอบ ชา หรือ กาแฟ | Do you like tea or coffee? |  |
+ร้อน | วันนี้ ร้อน ไหม | Is it hot today? |  |
 เย็น | ผม อยาก ได้ น้ำ เย็น ครับ | I'd like some cold water. | อยากได้ "would like to have". |
-หิว | ผม หิว แล้ว ครับ | I'm hungry now. | |
-ดื่ม | คุณ จะ ดื่ม อะไร คะ | What will you drink? | |
-นอน | ผม จะ ไป นอน แล้ว ครับ | I'm going to bed now. | |
-เหนื่อย | วันนี้ ฉัน เหนื่อย มาก ค่ะ | I'm very tired today. | |
-สบาย | บ้าน นี้ สบาย มาก ครับ | This house is very comfortable. | |
-สบายดี | สบายดี ไหม คะ | How are you? | |
-ด้วย | ผม ไป ด้วย ครับ | I'm coming too. | |
+หิว | คุณ หิว ไหม ครับ | Are you hungry? |  |
+ดื่ม | คุณ อยาก ดื่ม อะไร ครับ | What would you like to drink? |  |
+นอน | ฉัน อยาก นอน แล้ว | I want to go to bed now. |  |
+เหนื่อย | คุณ เหนื่อย ไหม | Are you tired? |  |
+สบาย | ผม ไม่ สบาย ครับ | I'm not feeling well. | ไม่สบาย "not well" is the usual way to say you are ill. |
+สบายดี | สบายดี ครับ ขอบคุณ | I'm fine, thank you. | The usual answer to สบายดีไหม "How are you?" |
+ด้วย | ฉัน ด้วย | Me too. |  |
 ก็ | ฉัน ก็ ไป ค่ะ | I'm going too. | |
-แต่ | อร่อย แต่ แพง ค่ะ | It's tasty but expensive. | |
-และ | ผม ชอบ ชา และ กาแฟ ครับ | I like tea and coffee. | |
-เงิน | ผม ไม่ มี เงิน ครับ | I don't have any money. | |
-ต้อง | ผม ต้อง ไป ทำงาน ครับ | I have to go to work. | |
-ช่วย | ช่วย ผม ด้วย ครับ | Please help me! | |
+แต่ | ผม มา แล้ว แต่ เขา ยัง ไม่ มา | I'm here already, but he hasn't come yet. |  |
+และ | ฉัน ดื่ม ชา และ กาแฟ | I drink tea and coffee. |  |
+เงิน | คุณ มี เงิน ไหม ครับ | Do you have any money? |  |
+ต้อง | ฉัน ต้อง ไป แล้ว นะ | I have to go now. |  |
+ช่วย | ช่วย ฉัน ด้วย | Help me! |  |
 เพื่อน | เขา เป็น เพื่อน ผม ครับ | He's my friend. | "My friend" is เพื่อนผม: the owner comes after. |
-แม่ | แม่ ผม เป็น คน ไทย ครับ | My mother is Thai. | |
+แม่ | ฉัน และ แม่ ไป ดื่ม กาแฟ | Mum and I are going for a coffee. |  |
 พ่อ | พ่อ ฉัน ทำงาน ที่ ร้าน ค่ะ | My father works at a shop. | |
-พ่อแม่ | พ่อแม่ คุณ อยู่ ที่ไหน คะ | Where do your parents live? | |
-ลูก | คุณ มี ลูก ไหม คะ | Do you have children? | |
-พี่ | พี่ ไป ไหน คะ | Where are you going? (to someone older) | พี่ here means "you". |
+พ่อแม่ | คุณ ยัง อยู่ กับ พ่อแม่ คุณ ใช่ไหม | You still live with your parents, right? |  |
+ลูก | เขา มี ลูก หนึ่ง คน | He has one child. | คน counts people, including children. |
+พี่ | แล้ว พี่ ชื่อ อะไร คะ | And what's your name? (to someone older) | พี่ here means "you". |
 น้อง | น้อง ชื่อ อะไร ครับ | What's your name? (to someone younger) | น้อง here means "you". |
-ที่นี่ | ผม ทำงาน ที่นี่ ครับ | I work here. | |
-ตอนนี้ | ตอนนี้ คุณ อยู่ ที่ไหน คะ | Where are you now? | |
-เวลา | ผม ไม่ มี เวลา ครับ | I don't have time. | |
-อีก | เอา อีก ไหม คะ | Would you like some more? | |
-ขอ | ขอ กาแฟ ครับ | A coffee, please. | |
-หน่อย | ขอ น้ำ หน่อย ค่ะ | Could I have some water, please? | |
-รอ | รอ ผม ด้วย ครับ | Wait for me! | |
-เห็น | คุณ เห็น แม่ ฉัน ไหม คะ | Have you seen my mother? | |
+ที่นี่ | คุณ ชอบ ที่นี่ ไหม ครับ | Do you like it here? |  |
+ตอนนี้ | ตอนนี้ คุณ อยู่ ที่ไหน | Where are you now? |  |
+เวลา | ผม ไม่ มี เวลา | I don't have time. |  |
+อีก | พรุ่งนี้ ผม ไป ทำงาน อีก | Tomorrow I'm going to work again. |  |
+ขอ | ผม ขอ ชา | I'd like a tea, please. |  |
+หน่อย | ขอ ดู หน่อย ได้ ไหม ครับ | May I have a look? |  |
+รอ | รอ ฉัน ด้วย | Wait for me! |  |
+เห็น | คุณ เห็น นั่น ไหม | Do you see that? |  |
 ฟัง | ฟัง ผม หน่อย ครับ | Please listen to me. | |
-บอก | บอก ผม หน่อย ครับ | Please tell me. | |
-ถาม | ฉัน ขอ ถาม หน่อย ค่ะ | May I ask something? | |
-อ่าน | คุณ อ่าน ไทย ได้ ไหม คะ | Can you read Thai? | |
-เขียน | ผม เขียน ภาษา ไทย ไม่ ได้ ครับ | I can't write Thai. | ไม่ได้ after a verb means "cannot". |
-เรียน | ผม เรียน ภาษา ไทย ครับ | I'm studying Thai. | |
-หนังสือ | คุณ ชอบ อ่าน หนังสือ ไหม คะ | Do you like reading books? | |
-ครู | แม่ ผม เป็น ครู ครับ | My mother is a teacher. | |
-โรงเรียน | ลูก ฉัน ไป โรงเรียน แล้ว ค่ะ | My child has gone to school. | |
+บอก | ผม บอก คุณ แล้ว | I already told you. |  |
+ถาม | ถาม หน่อย ได้ ไหม คะ | Can I ask you something? |  |
+อ่าน | คุณ ชอบ อ่าน อะไร ครับ | What do you like to read? |  |
+เขียน | ฉัน อ่าน และ เขียน ภาษา ไทย ได้ | I can read and write Thai. |  |
+เรียน | ผม เรียน ภาษา ไทย | I'm studying Thai. |  |
+หนังสือ | ผม อยาก อ่าน หนังสือ | I want to read a book. |  |
+ครู | ฉัน เป็น ครู | I'm a teacher. |  |
+โรงเรียน | โรงเรียน อยู่ ที่ไหน | Where is the school? |  |
 เด็ก | มี เด็ก กี่ คน คะ | How many children are there? | |
 ผู้ชาย | ห้องน้ำ ผู้ชาย อยู่ ที่ไหน ครับ | Where is the men's toilet? | |
 ผู้หญิง | ห้องน้ำ ผู้หญิง อยู่ ที่นี่ ค่ะ | The women's toilet is here. | |
-รถ | คุณ มี รถ ไหม คะ | Do you have a car? | |
+รถ | ฉัน ไม่ มี รถ | I don't have a car. |  |
 ถนน | บ้าน ผม อยู่ ที่ ถนน นี้ ครับ | My house is on this road. | |
-ไกล | บ้าน คุณ ไกล ไหม คะ | Is your house far? | |
-ใกล้ | ร้าน อยู่ ใกล้ บ้าน ผม ครับ | The shop is near my house. | |
+ไกล | บ้าน คุณ อยู่ ไกล ไหม | Is your house far? |  |
+ใกล้ | ร้าน หนังสือ อยู่ ใกล้ โรงเรียน | The bookshop is near the school. | ร้านหนังสือ "book shop". |
 หก | ผม มี เพื่อน หก คน ครับ | I have six friends. | |
 เจ็ด | เรา มี เจ็ด คน ค่ะ | There are seven of us. | |
 แปด | แปด บาท ครับ | Eight baht. | |
 เก้า | ผม มี เงิน เก้า บาท ครับ | I have nine baht. | |
 สิบ | นี่ สิบ บาท ค่ะ | This is ten baht. | |
-วัน | ผม ทำงาน ห้า วัน ครับ | I work five days. | |
-ปี | ผม อยู่ ไทย สอง ปี แล้ว ครับ | I've been in Thailand for two years. | |
-เดือน | เขา มา ได้ หนึ่ง เดือน แล้ว ค่ะ | He's been here for a month. | |
-ชั่วโมง | ผม รอ คุณ สอง ชั่วโมง แล้ว ครับ | I've been waiting for you for two hours. | |
-นาที | รอ ห้า นาที นะ คะ | Wait five minutes, OK? | |
+วัน | ฉัน จะ อยู่ ที่นี่ สิบ วัน | I'll be here for ten days. |  |
+ปี | ฉัน ทำงาน ที่นี่ มา แปด ปี แล้ว | I've worked here for eight years. |  |
+เดือน | คุณ เรียน ภาษา ไทย มา กี่ เดือน แล้ว | How many months have you been studying Thai? |  |
+ชั่วโมง | ผม อยู่ ที่นี่ มา สาม ชั่วโมง แล้ว | I've been here for three hours. |  |
+นาที | คุณ รอ สิบ นาที ได้ ไหม | Can you wait ten minutes? |  |
 เช้า | พรุ่งนี้ เช้า ผม จะ ไป ทำงาน ครับ | Tomorrow morning I'll go to work. | |
 คืน | ผม อยู่ ที่นี่ สาม คืน ครับ | I'm staying here for three nights. | |
-คืนนี้ | คืนนี้ คุณ จะ ไป ไหน คะ | Where are you going tonight? | |
-เมื่อคืน | เมื่อคืน ฉัน นอน ไม่ ได้ ค่ะ | I couldn't sleep last night. | |
-กลับ | ผม จะ กลับ บ้าน แล้ว ครับ | I'm going home now. | |
-เข้า | เข้า มา ได้ ค่ะ | You can come in. | |
-ออก | เขา ออก ไป แล้ว ครับ | He has gone out. | |
+คืนนี้ | คืนนี้ คุณ ทำงาน ไหม | Are you working tonight? |  |
+เมื่อคืน | เมื่อคืน คุณ ไป ที่ไหน | Where did you go last night? |  |
+กลับ | เขา ยัง ไม่ กลับ บ้าน | He hasn't gone home yet. |  |
+เข้า | ฉัน ขอ เข้า ไป ได้ ไหม | May I come in? |  |
+ออก | คุณ เห็น เขา ออก ไป ไหม | Did you see him go out? |  |
 ขึ้น | ขึ้น รถ ได้ แล้ว ค่ะ | You can get in the car now. | |
-ลง | ผม ลง ที่นี่ ครับ | I'll get off here. | |
-นั่ง | นั่ง ที่นี่ ได้ ไหม คะ | Can I sit here? | |
-เดิน | เรา เดิน ไป ได้ ไหม ครับ | Can we walk there? | |
-เดินเล่น | ไป เดินเล่น ไหม คะ | Shall we go for a walk? | |
+ลง | คุณ ต้อง ลง รถ ที่นี่ ครับ | You have to get off here. | ลงรถ "get off the vehicle". |
+นั่ง | ฉัน นั่ง ที่นี่ ได้ ไหม | Can I sit here? |  |
+เดิน | เขา จะ เดิน ไป โรงเรียน | He'll walk to school. |  |
+เดินเล่น | คุณ อยาก ไป เดินเล่น ไหม | Would you like to go for a walk? |  |
 ยืน | ผม ยืน รอ คุณ อยู่ ครับ | I'm standing here waiting for you. | |
-รัก | ผม รัก คุณ ครับ | I love you. | |
-คิด | คุณ คิด อะไร อยู่ คะ | What are you thinking about? | |
-คิดถึง | ฉัน คิดถึง คุณ มาก ค่ะ | I miss you so much. | |
-สวย | บ้าน คุณ สวย มาก ค่ะ | Your house is very beautiful. | |
-ใหญ่ | บ้าน นี้ ใหญ่ มาก ครับ | This house is very big. | |
+รัก | ฉัน รัก คุณ | I love you. |  |
+คิด | คุณ คิด อะไร อยู่ | What are you thinking about? |  |
+คิดถึง | คุณ คิดถึง ฉัน ไหม | Do you miss me? |  |
+สวย | วันนี้ คุณ ดู สวย มาก | You look very pretty today. |  |
+ใหญ่ | โรงเรียน นี้ ใหญ่ มาก | This school is very big. |  |
 เล็ก | ห้องน้ำ เล็ก มาก ค่ะ | The bathroom is very small. | |
 ใหม่ | รถ ใหม่ สวย มาก ครับ | The new car is really nice. | |
 เก่า | บ้าน ผม เก่า มาก ครับ | My house is very old. | |
-เร็ว | เขา พูด เร็ว มาก ค่ะ | He speaks very fast. | |
+เร็ว | เขา พูด เร็ว มาก | He speaks very fast. |  |
 ช้า | พูด ช้า ๆ หน่อย ได้ ไหม คะ | Could you speak a bit more slowly? | ช้าๆ "slowly": ๆ repeats the word. |
-นาน | รอ นาน ไหม คะ | Did you wait long? | |
-ตอน | ตอน เช้า ผม ดื่ม กาแฟ ครับ | In the morning I drink coffee. | |
+นาน | คุณ รอ นาน หรือ ยัง | Have you been waiting long? |  |
+ตอน | เมื่อวาน ตอน เย็น คุณ อยู่ ที่ไหน | Where were you yesterday evening? | ตอนเย็น "in the evening". |
 ตอนนั้น | ตอนนั้น ผม อยู่ ที่ บ้าน ครับ | At that time I was at home. | |
-เมื่อไหร่ | คุณ จะ กลับ เมื่อไหร่ คะ | When will you go back? | |
-ทำไม | ทำไม คุณ ไม่ มา คะ | Why didn't you come? | |
-ยังไง | ไป โรงเรียน ยังไง ครับ | How do you get to school? | |
-เพราะ | ผม ไม่ ไป เพราะ เหนื่อย มาก ครับ | I'm not going because I'm very tired. | |
-ถ้า | ถ้า คุณ ไป ผม ก็ ไป ครับ | If you go, I'll go too. | |
-ก่อน | ผม ไป ก่อน นะ ครับ | I'm off now. | Literally "I'll go first". |
-หลัง | หลัง กิน ข้าว ผม จะ นอน ครับ | After eating, I'm going to sleep. | |
-ทุก | ผม ดื่ม กาแฟ ทุก วัน ครับ | I drink coffee every day. | |
-บ้าง | วันนี้ คุณ ทำ อะไร บ้าง คะ | What did you do today? | บ้าง asks for a list of things. |
+เมื่อไหร่ | คุณ จะ กลับ เมื่อไหร่ | When will you go back? |  |
+ทำไม | ทำไม คุณ ไม่ มา ครับ | Why didn't you come? |  |
+ยังไง | รู้ ได้ ยังไง | How do you know? |  |
+เพราะ | ผม ไม่ ได้ มา เพราะ ผม ไม่ สบาย | I didn't come because I wasn't well. |  |
+ถ้า | ถ้า คุณ ช่วย ฉัน _ ฉัน จะ ช่วย คุณ | If you help me, I'll help you. |  |
+ก่อน | เขา ดื่ม ชา ก่อน นอน | He drinks tea before going to bed. |  |
+หลัง | ฉัน รอ คุณ อยู่ หลัง โรงเรียน | I'm waiting for you behind the school. | หลัง also means "after": หลังกินข้าว "after eating". |
+ทุก | เขา ดื่ม กาแฟ ทุก เช้า | He drinks coffee every morning. |  |
+บ้าง | เขา พูด ภาษา อะไร บ้าง | What languages does he speak? | บ้าง asks for a list of things. |
 น้อย | ฉัน กิน น้อย มาก ค่ะ | I eat very little. | |
-หลาย | ผม มี เพื่อน ไทย หลาย คน ครับ | I have many Thai friends. | |
-ทั้ง | เขา ทำงาน ทั้ง วัน ค่ะ | He works all day. | |
-คำ | คำ นี้ อ่าน ยังไง คะ | How do you read this word? | |
+หลาย | เขา มี เพื่อน หลาย คน | He has many friends. |  |
+ทั้ง | เรา ไม่ ได้ นอน ทั้ง คืน | We didn't sleep all night. |  |
+คำ | ผม ไม่ เข้าใจ คำ นี้ | I don't understand this word. |  |
 ใจ | ผม ไม่ รู้ ใจ คุณ ครับ | I don't know what's in your heart. | |
 ดีใจ | ฉัน ดีใจ มาก ค่ะ | I'm so glad. | |
 เสียใจ | ผม เสียใจ ด้วย ครับ | I'm so sorry (for you). | Said to show sympathy. |
 กลัว | ไม่ ต้อง กลัว นะ | Don't be afraid. | ไม่ต้อง "you don't need to". |
-สนุก | วันนี้ สนุก มาก ครับ | Today was a lot of fun. | |
-เล่น | ลูก ฉัน ชอบ เล่น กับ เพื่อน ค่ะ | My child likes playing with friends. | |
-เพลง | คุณ ชอบ เพลง ไทย ไหม คะ | Do you like Thai songs? | |
-ร้องเพลง | เขา ร้องเพลง เพราะ มาก ค่ะ | She sings beautifully. | เพราะ here means "melodious". |
-หนัง | คืนนี้ เรา ไป ดู หนัง ไหม คะ | Shall we go and see a movie tonight? | |
-ทีวี | พ่อ ดู ทีวี อยู่ ครับ | Dad is watching TV. | |
-โทรศัพท์ | คุณ มี โทรศัพท์ ไหม คะ | Do you have a phone? | |
-โทร | ผม จะ โทร ไป พรุ่งนี้ ครับ | I'll call tomorrow. | |
-เปิด | ร้าน เปิด ไหม คะ | Is the shop open? | |
-ปิด | ร้าน ปิด แล้ว ครับ | The shop is closed now. | |
-ประตู | ช่วย ปิด ประตู หน่อย ค่ะ | Please close the door. | |
-ห้อง | ห้อง นี้ ใหญ่ มาก ครับ | This room is very big. | |
-ห้องนอน | บ้าน นี้ มี ห้องนอน สาม ห้อง ค่ะ | This house has three bedrooms. | ห้อง is also the classifier for rooms. |
-ใน | มี อะไร ใน ห้อง คะ | What's in the room? | |
+สนุก | คุณ สนุก ไหม | Did you have fun? |  |
+เล่น | ฉัน อยาก เล่น กับ เพื่อน | I want to play with my friends. |  |
+เพลง | ฉัน ชอบ ฟัง เพลง | I like listening to music. |  |
+ร้องเพลง | คุณ ชอบ ร้องเพลง ไหม ครับ | Do you like singing? |  |
+หนัง | เมื่อวาน ผม ไป ดู หนัง | Yesterday I went to see a movie. |  |
+ทีวี | คุณ อยาก ดู ทีวี ไหม | Do you want to watch TV? |  |
+โทรศัพท์ | โทรศัพท์ อยู่ ที่ไหน | Where is the phone? |  |
+โทร | มี ใคร โทร มา ไหม | Did anyone call? |  |
+เปิด | เปิด หรือ ยัง | Is it open yet? |  |
+ปิด | เรา ต้อง ไป ก่อน ร้าน ปิด | We have to go before the shop closes. |  |
+ประตู | คุณ ช่วย ปิด ประตู หน่อย ได้ ไหม | Could you close the door, please? |  |
+ห้อง | ผม ขอ ดู ห้อง ได้ ไหม ครับ | Can I see the room, please? |  |
+ห้องนอน | บ้าน นี้ มี กี่ ห้องนอน | How many bedrooms does this house have? |  |
+ใน | ใน ห้อง ไม่ มี ทีวี | There's no TV in the room. |  |
 บน | เขา อยู่ บน รถ ครับ | He's on the bus. | บนรถ "on (board) the vehicle". |
-ใต้ | มี อะไร อยู่ ใต้ รถ คะ | What's under the car? | |
-ข้าง | ร้าน อยู่ ข้าง บ้าน ผม ครับ | The shop is next to my house. | |
-ข้างใน | ข้างใน มี คน ไหม คะ | Is there anyone inside? | |
-ข้างนอก | ข้างนอก ร้อน มาก ครับ | It's very hot outside. | |
-ข้างหน้า | รถ ผม อยู่ ข้างหน้า ครับ | My car is in front. | |
-ข้างหลัง | ห้องน้ำ อยู่ ข้างหลัง ค่ะ | The bathroom is at the back. | |
-ข้างบน | ห้องนอน อยู่ ข้างบน ครับ | The bedroom is upstairs. | |
-ข้างล่าง | พ่อ รอ อยู่ ข้างล่าง ค่ะ | Dad is waiting downstairs. | |
+ใต้ | ใต้ หนังสือ มี อะไร | What's under the book? |  |
+ข้าง | ฉัน ขอ นั่ง ข้าง คุณ ได้ ไหม | May I sit next to you? |  |
+ข้างใน | เข้า มา ข้างใน | Come inside. |  |
+ข้างนอก | ข้างนอก ร้อน มาก | It's very hot outside. |  |
+ข้างหน้า | รถ อยู่ ข้างหน้า | The car is in front. |  |
+ข้างหลัง | ไม่ มี ใคร นั่ง ข้างหลัง | Nobody is sitting in the back. |  |
+ข้างบน | ข้างบน ไม่ มี คน | There's no one upstairs. |  |
+ข้างล่าง | เขา ลง ไป ข้างล่าง | He went downstairs. |  |
 ซ้าย | ห้องน้ำ อยู่ ข้าง ซ้าย ค่ะ | The bathroom is on the left. | |
 ขวา | ร้าน อยู่ ข้าง ขวา ครับ | The shop is on the right. | |
 ตรง | เดิน ตรง ไป ครับ | Walk straight on. | |
-เลี้ยว | เลี้ยว ขวา ที่นี่ ครับ | Turn right here. | |
-ตลาด | แม่ ไป ตลาด แล้ว ค่ะ | Mum has gone to the market. | |
-ไก่ | ผม อยาก กิน ไก่ ครับ | I want to eat chicken. | |
-หมู | ไม่ กิน หมู ค่ะ | I don't eat pork. | The subject "I" is left out, as is common. |
-ปลา | ปลา ร้าน นี้ อร่อย มาก ครับ | The fish at this restaurant is very good. | |
-ไข่ | เอา ไข่ ไหม คะ | Would you like an egg? | |
-ผัก | เด็ก ไม่ ชอบ กิน ผัก ครับ | Children don't like eating vegetables. | |
-ผลไม้ | ฉัน ชอบ ผลไม้ ไทย มาก ค่ะ | I really like Thai fruit. | |
-เผ็ด | ขอ ไม่ เผ็ด นะ ครับ | Not spicy, please. | |
+เลี้ยว | เรา ต้อง เลี้ยว ขวา | We have to turn right. |  |
+ตลาด | บ้าน เขา อยู่ ใกล้ ตลาด | His house is near the market. |  |
+ไก่ | ฉัน ไม่ ชอบ ไก่ | I don't like chicken. |  |
+หมู | ฉัน ไม่ กิน หมู | I don't eat pork. |  |
+ปลา | คุณ ชอบ ปลา ไหม ครับ | Do you like fish? |  |
+ไข่ | ฉัน ชอบ กิน ไข่ | I like eating eggs. |  |
+ผัก | คุณ มี ผัก อะไร บ้าง ครับ | What vegetables do you have? |  |
+ผลไม้ | ฉัน ชอบ ผัก และ ผลไม้ | I like vegetables and fruit. |  |
+เผ็ด | คุณ กิน เผ็ด ได้ ไหม | Can you eat spicy food? |  |
 หวาน | กาแฟ นี้ หวาน มาก ค่ะ | This coffee is very sweet. | |
 จาน | ขอ ข้าว อีก หนึ่ง จาน ครับ | One more plate of rice, please. | |
-แก้ว | ขอ น้ำ สอง แก้ว ค่ะ | Two glasses of water, please. | |
-ร้านอาหาร | ร้านอาหาร นี้ อร่อย มาก ครับ | This restaurant is very good. | |
-ร้านกาแฟ | ร้านกาแฟ อยู่ ใกล้ ที่นี่ ไหม คะ | Is there a café near here? | |
+แก้ว | ผม ดื่ม น้ำ สอง แก้ว | I drink two glasses of water. | แก้ว counts drinks served in a glass. |
+ร้านอาหาร | มี ร้านอาหาร ใกล้ ที่นี่ ไหม ครับ | Is there a restaurant near here? |  |
+ร้านกาแฟ | คุณ อยาก ไป ร้านกาแฟ ไหม | Do you want to go to a café? |  |
 อิ่ม | ผม อิ่ม แล้ว ครับ | I'm full. | |
 ตัว | ผม มี ปลา สอง ตัว ครับ | I have two fish. | ตัว counts the fish. |
-อัน | ขอ อัน นี้ ค่ะ | This one, please. | |
+อัน | ฉัน เอา อัน นี้ | I'll take this one. |  |
 หมา | บ้าน คุณ มี หมา ไหม คะ | Do you have a dog at home? | |
-แมว | ฉัน มี แมว สอง ตัว ค่ะ | I have two cats. | |
-สี | คุณ ชอบ สี อะไร คะ | What colour do you like? | |
+แมว | คุณ ชอบ หมา หรือ แมว | Do you like dogs or cats? |  |
+สี | คุณ อยาก ได้ สี อะไร | What colour would you like? |  |
 แดง | ผม ชอบ สี แดง ครับ | I like red. | |
-ขาว | ฉัน มี แมว สี ขาว ค่ะ | I have a white cat. | |
+ขาว | ฉัน จะ ซื้อ รถ สี ขาว | I'm going to buy a white car. |  |
 ดำ | หมา ตัว นี้ สี ดำ ครับ | This dog is black. | |
-เสื้อ | เสื้อ ตัว นี้ สวย มาก ค่ะ | This shirt is very pretty. | |
+เสื้อ | ฉัน ชอบ เสื้อ ตัว นี้ มาก | I really like this shirt. | ตัว is the classifier for clothes. |
 ใส่ | วันนี้ ผม ใส่ เสื้อ สี ขาว ครับ | Today I'm wearing a white shirt. | |
-ใช้ | ใช้ ห้องน้ำ ได้ ไหม คะ | May I use the bathroom? | |
-ให้ | ผม ให้ เงิน แม่ ครับ | I give money to my mum. | |
-จ่าย | ใคร จะ จ่าย คะ | Who's going to pay? | |
-ราคา | ราคา เท่าไหร่ ครับ | What's the price? | |
-ลด | ลด ได้ ไหม คะ | Can you give me a discount? | |
-เปลี่ยน | ขอ เปลี่ยน เสื้อ ได้ ไหม คะ | Can I exchange the shirt? | |
-ลอง | ลอง ใส่ ได้ ไหม ครับ | Can I try it on? | |
+ใช้ | ขอ ใช้ โทรศัพท์ คุณ หน่อย ได้ ไหม | Can I use your phone? |  |
+ให้ | ให้ เวลา เรา สาม นาที | Give us three minutes. |  |
+จ่าย | ฉัน ต้อง จ่าย เท่าไหร่ | How much do I have to pay? |  |
+ราคา | เสื้อ ตัว นี้ ราคา เท่าไหร่ | How much is this shirt? |  |
+ลด | ลด ได้ ไหม | Can you give me a discount? |  |
+เปลี่ยน | ฉัน เปลี่ยน ใจ แล้ว | I've changed my mind. | เปลี่ยนใจ "change heart" means to change one's mind. |
+ลอง | ขอ ลอง หน่อย ได้ ไหม | Can I try it? |  |
 ชิม | ลอง ชิม หน่อย ไหม คะ | Would you like to try a taste? | |
-ว่า | ผม คิด ว่า ร้าน นี้ อร่อย ครับ | I think this restaurant is good. | |
-คือ | นี่ คือ บ้าน ผม ครับ | This is my house. | |
-ของ | นี่ เป็น หนังสือ ของ ฉัน ค่ะ | This is my book. | |
-มัน | มัน อร่อย มาก ครับ | It's very tasty. | |
-เธอ | เธอ สวย มาก ครับ | She's very pretty. | |
-พวก | พวก เด็ก ๆ ไป โรงเรียน แล้ว ค่ะ | The kids have gone to school. | |
-พวกเรา | พวกเรา เป็น คน ไทย ครับ | We are Thai. | |
-พวกเขา | พวกเขา ไป ตลาด แล้ว ค่ะ | They've gone to the market. | |
-ตัวเอง | เขา รัก ตัวเอง มาก ค่ะ | He loves himself a lot. | |
+ว่า | ฉัน รู้ ว่า เขา อยู่ ที่ไหน | I know where he is. |  |
+คือ | นี่ คือ อาหาร ไทย ใช่ไหม | This is Thai food, right? |  |
+ของ | กาแฟ ของ คุณ ร้อน ไหม | Is your coffee hot? |  |
+มัน | คุณ ซื้อ มัน ที่ไหน | Where did you buy it? |  |
+เธอ | วันนี้ เธอ ไม่ มา ทำงาน | She didn't come to work today. |  |
+พวก | พวก คุณ จะ ไป ที่ไหน | Where are you all going? | พวกคุณ "you (plural)". |
+พวกเรา | พวกเรา หิว | We're hungry. |  |
+พวกเขา | พวกเขา มี ลูก สาม คน | They have three children. |  |
+ตัวเอง | ฉัน เรียน ภาษา ไทย ด้วย ตัวเอง | I'm learning Thai on my own. | ด้วยตัวเอง "by oneself". |
 เอง | ผม ทำ เอง ครับ | I'll do it myself. | |
-นั้น | ร้าน นั้น แพง มาก ค่ะ | That shop is very expensive. | |
+นั้น | คน นั้น คือ ใคร | Who is that person? |  |
 โน่น | บ้าน ผม อยู่ โน่น ครับ | My house is over there. | |
-ที่นั่น | ที่นั่น ร้อน ไหม คะ | Is it hot there? | |
-อย่า | อย่า ไป นะ คะ | Don't go! | |
-กำลัง | ผม กำลัง กิน ข้าว ครับ | I'm eating. | |
-เคย | คุณ เคย ไป ที่นั่น ไหม คะ | Have you ever been there? | |
-ควร | คุณ ควร กลับ บ้าน แล้ว ครับ | You should go home now. | |
-อาจ | พรุ่งนี้ ผม อาจ จะ ไป ครับ | I might go tomorrow. | อาจจะ is the usual spoken form. |
+ที่นั่น | คุณ จะ ไป ที่นั่น ไหม | Are you going there? |  |
+อย่า | อย่า ปิด ประตู ครับ | Don't close the door. |  |
+กำลัง | เขา กำลัง ทำ อะไร | What is he doing? |  |
+เคย | คุณ เคย ไป ไทย ไหม | Have you ever been to Thailand? |  |
+ควร | ฉัน ควร ทำ อะไร | What should I do? |  |
+อาจ | เขา อาจ จะ มา ที่นี่ | He might come here. | อาจจะ is the usual spoken form. |
 คง | เขา คง ไม่ มา แล้ว ค่ะ | He's probably not coming now. | |
-เลย | ผม ไม่ เข้าใจ เลย ครับ | I don't understand at all. | |
-จริง | จริง ไหม คะ | Is it true? | |
-เหรอ | จริง เหรอ ครับ | Really? | |
-สิ | กิน สิ ครับ | Go ahead, eat! | |
-ล่ะ | แล้ว คุณ ล่ะ คะ | And you? | |
-จัง | วันนี้ ร้อน จัง ค่ะ | It's so hot today! | |
-กว่า | บ้าน นี้ ใหญ่ กว่า ครับ | This house is bigger. | |
-มากกว่า | ฉัน ชอบ ชา มากกว่า กาแฟ ค่ะ | I like tea more than coffee. | |
-ที่สุด | ร้าน นี้ อร่อย ที่สุด ครับ | This place has the best food. | |
-เหมือน | ลูก เหมือน แม่ มาก ค่ะ | The child looks a lot like the mother. | |
+เลย | มัน ไม่ อร่อย เลย | It's not tasty at all. |  |
+จริง | นั่น ไม่ จริง เลย | That's not true at all. |  |
+เหรอ | จริง เหรอ | Really? |  |
+สิ | มา นั่ง กับ เรา สิ | Come and sit with us. |  |
+ล่ะ | แล้ว คุณ ล่ะ ครับ | And you? |  |
+จัง | ทำไม มัน นาน จัง | Why is it taking so long? |  |
+กว่า | พรุ่งนี้ จะ ร้อน กว่า วันนี้ | Tomorrow will be hotter than today. |  |
+มากกว่า | ฉัน ชอบ แมว มากกว่า หมา | I like cats more than dogs. |  |
+ที่สุด | คุณ อยาก ไป ที่ไหน มาก ที่สุด | Where would you most like to go? |  |
+เหมือน | ฉัน เอา เหมือน คุณ | I'll have the same as you. |  |
 เหมือนกัน | ผม ก็ เหมือนกัน ครับ | Me too. | |
-กัน | ไป กิน ข้าว กัน ไหม คะ | Shall we go and eat together? | |
-ด้วยกัน | เรา ไป ด้วยกัน นะ ครับ | Let's go together. | |
+กัน | คุณ อยาก ไป เดินเล่น กัน ไหม | Do you want to go for a walk together? |  |
+ด้วยกัน | คุณ อยาก เรียน ด้วยกัน ไหม | Do you want to study together? |  |
 แล้วก็ | ผม กิน ข้าว แล้วก็ นอน ครับ | I ate and then went to sleep. | |
 เพื่อ | ผม มา ไทย เพื่อ เรียน ภาษา ไทย ครับ | I came to Thailand to study Thai. | |
-สำหรับ | นี่ สำหรับ คุณ ค่ะ | This is for you. | |
-จาก | คุณ มา จาก ไหน คะ | Where are you from? | |
-ถึง | ผม ถึง บ้าน แล้ว ครับ | I've arrived home. | |
-ตั้งแต่ | ผม รอ ตั้งแต่ เช้า ครับ | I've been waiting since the morning. | |
+สำหรับ | เงิน นี่ สำหรับ ใคร | Who is this money for? |  |
+จาก | คุณ มา จาก ที่ไหน ครับ | Where are you from? |  |
+ถึง | เรา จะ ถึง เมื่อไหร่ ครับ | When will we arrive? |  |
+ตั้งแต่ | เรา เป็น เพื่อน กัน มา ตั้งแต่ เด็ก | We've been friends since we were children. |  |
 จน | รอ จน เขา มา นะ | Wait until he comes, OK? | |
-ตาม | เดิน ตาม ผม มา ครับ | Follow me. | |
+ตาม | ตาม ฉัน มา | Follow me. |  |
 ระหว่าง | ร้าน อยู่ ระหว่าง บ้าน กับ โรงเรียน ค่ะ | The shop is between the house and the school. | |
-เกี่ยวกับ | หนังสือ นี้ เกี่ยวกับ อะไร คะ | What is this book about? | |
-อย่าง | ผม ชอบ อาหาร ไทย ทุก อย่าง ครับ | I like every kind of Thai food. | |
-แบบ | คุณ ชอบ แบบ ไหน คะ | Which style do you like? | |
-สิ่ง | สิ่ง นี้ คือ อะไร คะ | What is this thing? | |
-เรื่อง | หนัง เรื่อง นี้ สนุก มาก ครับ | This movie is a lot of fun. | เรื่อง is the classifier for films and stories. |
-ปัญหา | ไม่ มี ปัญหา ครับ | No problem. | |
-งาน | วันนี้ มี งาน มาก ค่ะ | There's a lot of work today. | |
-เสียง | เสียง อะไร คะ | What's that sound? | |
-ได้ยิน | คุณ ได้ยิน ไหม คะ | Can you hear it? | |
-เจอ | เจอ กัน พรุ่งนี้ นะ ครับ | See you tomorrow. | |
-รู้จัก | คุณ รู้จัก เขา ไหม คะ | Do you know him? | |
-จำ | คุณ จำ ผม ได้ ไหม ครับ | Do you remember me? | |
-ลืม | ฉัน ลืม ชื่อ เขา แล้ว ค่ะ | I've forgotten his name. | |
-เชื่อ | ผม ไม่ เชื่อ คุณ ครับ | I don't believe you. | |
-รู้สึก | วันนี้ คุณ รู้สึก ยังไง คะ | How do you feel today? | |
-ต้องการ | คุณ ต้องการ อะไร ครับ | What do you need? | |
-หา | คุณ หา อะไร อยู่ คะ | What are you looking for? | |
-ทำให้ | เพลง นี้ ทำให้ ฉัน คิดถึง บ้าน ค่ะ | This song makes me miss home. | |
-เริ่ม | หนัง เริ่ม แล้ว ครับ | The movie has started. | |
-หยุด | รถ หยุด แล้ว ค่ะ | The car has stopped. | |
-จบ | เรื่อง นี้ จบ ยังไง คะ | How does this story end? | |
-เสร็จ | งาน เสร็จ แล้ว ครับ | The work is done. | |
-พร้อม | คุณ พร้อม หรือ ยัง คะ | Are you ready yet? | |
-เลือก | คุณ เลือก อัน ไหน คะ | Which one do you choose? | |
+เกี่ยวกับ | คุณ รู้ อะไร เกี่ยวกับ เขา บ้าง | What do you know about him? |  |
+อย่าง | ฉัน ไม่ คิด อย่าง นั้น | I don't think so. | อย่างนั้น "like that, so". |
+แบบ | คุณ ชอบ อาหาร แบบ ไหน | What kind of food do you like? |  |
+สิ่ง | ขอบคุณ สำหรับ ทุก สิ่ง ทุก อย่าง ค่ะ | Thank you for everything. | ทุกสิ่งทุกอย่าง "everything". |
+เรื่อง | ใคร บอก คุณ เรื่อง นั้น | Who told you about that? | เรื่อง is also the classifier for stories and films. |
+ปัญหา | ไม่ มี ปัญหา | No problem. |  |
+งาน | คุณ ชอบ งาน ของ คุณ ไหม | Do you like your job? |  |
+เสียง | นั่น คือ เสียง อะไร | What's that sound? |  |
+ได้ยิน | คุณ ได้ยิน ฉัน ไหม | Can you hear me? |  |
+เจอ | คุณ เจอ เขา ที่ไหน | Where did you meet him? |  |
+รู้จัก | คุณ รู้จัก เขา ไหม ครับ | Do you know him? |  |
+จำ | คุณ จำ ฉัน ได้ ไหม | Do you remember me? |  |
+ลืม | ผม ลืม ชื่อ เขา ไป แล้ว | I've forgotten his name. |  |
+เชื่อ | ผม เชื่อ ว่า เขา จะ มา | I believe he'll come. |  |
+รู้สึก | ฉัน รู้สึก ไม่ สบาย | I don't feel well. |  |
+ต้องการ | คุณ ต้องการ อะไร ไหม | Do you need anything? |  |
+หา | ฉัน ต้องการ หา งาน ทำ | I'm looking for a job. | หางานทำ "look for work to do". |
+ทำให้ | เขา ทำให้ คุณ เสียใจ เหรอ | Did he make you sad? |  |
+เริ่ม | คุณ เริ่ม เรียน ภาษา ไทย ตั้งแต่ เมื่อไหร่ | When did you start learning Thai? |  |
+หยุด | เพลง หยุด แล้ว | The music has stopped. |  |
+จบ | เรื่อง นี้ จะ จบ เมื่อไหร่ | When will this end? |  |
+เสร็จ | คุณ ทำงาน เสร็จ หรือ ยัง | Have you finished work yet? |  |
+พร้อม | คุณ พร้อม จะ ไป หรือ ยัง | Are you ready to go? |  |
+เลือก | คุณ เลือก ร้านอาหาร ได้ หรือ ยัง | Have you chosen a restaurant yet? |  |
