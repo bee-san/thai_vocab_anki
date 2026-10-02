@@ -16,7 +16,15 @@ Task: build "Thai From Zero · 1.5K", a 1,500-note beginner Thai vocabulary Anki
 | 7. genanki builder, templates, preset, pilot + full apkg, previews, guides | done (deck.py, th15k/templates.py, scripts/make_docs.py) |
 | 8. Validation + 50-note spot-check | done: validate.py 38/38, native Anki 26.9.3, browser checks, pytest 46, spot-check + independent audit (docs/SPOT_CHECK.md) |
 | 9. Docs (SOURCES.md, licenses/, WORDS.md, DESIGN, VALIDATION), push | done |
-| 10. Release v1.0.0 with .apkg | see below |
+| 10. Release v1.0.0 with .apkg | done 2026-10-02: https://github.com/bee-san/thai_vocab_anki/releases/tag/v1.0.0 (tag on b2647cd; assets re-downloaded and verified against SHA256SUMS) |
+
+## Release v1.0.0 assets
+
+| Asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Thai_From_Zero_1.5K.apkg | 38,991,193 | d328c0c9312786b5f5aa6cadd1ba7d89808707cc0862dabb34173f5b889d8b49 |
+| Thai_From_Zero_1.5K_Pilot.apkg | 1,356,244 | eae0de36dfc0f2a3e170693d902a9c609905aa3813d85740e3b0800efb9d1b07 |
+| Thai_From_Zero_1.5K_Guide_and_Preview.zip | 33,468,702 | 13592b839b1646d60a22921716745d41c38f90a4af986bbb5ae57cd0577b5145 |
 
 ## Environment
 
