@@ -4,4 +4,4 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 build/
-!build/.gitkeep
+media/*.mp3

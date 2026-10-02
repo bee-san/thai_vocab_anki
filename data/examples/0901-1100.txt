@@ -1,0 +1,201 @@
+# Examples for positions 901-1100.
+อาหารเช้า | คุณ กิน อาหารเช้า แล้ว หรือ ยัง คะ | Have you had breakfast yet? | |
+มื้อ | วันนี้ ผม กิน สาม มื้อ ครับ | I had three meals today. | มื้อ is also the classifier for meals. |
+จืด | ต้มยำ ชาม นี้ จืด ไป หน่อย ค่ะ | This bowl of tom yum is a bit bland. | |
+ขม | กาแฟ นี้ ขม มาก ครับ | This coffee is very bitter. | |
+เบียร์ | ขอ เบียร์ สอง ขวด ครับ | Two bottles of beer, please. | |
+เหล้า | พ่อ ผม ไม่ ดื่ม เหล้า ครับ | My dad doesn't drink alcohol. | |
+เมา | เมื่อคืน เขา เมา มาก ค่ะ | He was very drunk last night. | |
+ไอศกรีม | เด็ก ๆ ชอบ กิน ไอศกรีม ค่ะ | Kids love eating ice cream. | |
+ข้าวเหนียว | ข้าวเหนียว มะม่วง อร่อย มาก ครับ | Mango sticky rice is delicious. | ข้าวเหนียวมะม่วง is a famous Thai dessert. |
+ส้มตำ | ส้มตำ จาน นี้ เผ็ด มาก ค่ะ | This plate of papaya salad is very spicy. | |
+พริก | ไม่ ใส่ พริก นะ คะ | No chilli, please. | |
+มะนาว | ขอ มะนาว อีก หนึ่ง ลูก ค่ะ | One more lime, please. | ลูก is also the classifier for round fruit. |
+น้ำปลา | ใส่ น้ำปลา นิดหน่อย ครับ | Add a little fish sauce. | |
+เกลือ | เกลือ อยู่ ที่ไหน คะ | Where's the salt? | |
+ช้อน | ขอ ช้อน อีก คัน ครับ | Another spoon, please. | คัน is also the classifier for spoons and forks. |
+ส้อม | คน ไทย กิน ข้าว ด้วย ช้อน กับ ส้อม ค่ะ | Thais eat with a spoon and fork. | ด้วย here means "with (a tool)". |
+ตะเกียบ | ผม ใช้ ตะเกียบ ไม่ เก่ง ครับ | I'm not good with chopsticks. | |
+หม้อ | หม้อ ใบ นี้ ร้อน มาก _ ระวัง นะ | This pot is very hot, careful! | ใบ is the classifier for pots and other containers. |
+ถ้วย | ขอ ข้าว อีก หนึ่ง ถ้วย ค่ะ | Another bowl of rice, please. | |
+แตงโม | แตงโม ลูก นี้ หวาน มาก ค่ะ | This watermelon is very sweet. | |
+มะพร้าว | ผม ชอบ ดื่ม น้ำ มะพร้าว ครับ | I like drinking coconut water. | |
+ทุเรียน | คุณ เคย กิน ทุเรียน ไหม คะ | Have you ever eaten durian? | |
+อาหารทะเล | ที่นี่ อาหารทะเล อร่อย มาก ครับ | The seafood here is great. | |
+ปู | ปู ตัว นี้ ใหญ่ จัง ค่ะ | This crab is so big! | |
+เป็ด | คุณ ชอบ กิน เป็ด ไหม ครับ | Do you like duck? | |
+หวัด | ฉัน เป็น หวัด ค่ะ | I have a cold. | เป็นหวัด "have a cold". |
+ไอ | ลูก ไอ ทั้ง คืน เลย ค่ะ | My child coughed all night. | |
+คลินิก | คลินิก อยู่ ใกล้ ตลาด ครับ | The clinic is near the market. | |
+ร้านขายยา | แถว นี้ มี ร้านขายยา ไหม คะ | Is there a pharmacy around here? | |
+สุขภาพ | ตอนนี้ สุขภาพ ของ พ่อ ดี มาก ครับ | Dad's health is very good now. | |
+หมอน | ผม นอน หมอน สอง ใบ ครับ | I sleep with two pillows. | |
+ผ้าห่ม | หนาว จัง _ ขอ ผ้าห่ม หน่อย ค่ะ | It's so cold—could I have a blanket? | |
+สบู่ | สบู่ หมด แล้ว ครับ | We're out of soap. | |
+ผ้าเช็ดตัว | ผ้าเช็ดตัว อยู่ ใน ห้องน้ำ ค่ะ | The towels are in the bathroom. | |
+พัดลม | ร้อน จัง _ เปิด พัดลม หน่อย ครับ | It's so hot—turn on the fan, please. | |
+ตู้ | เสื้อ อยู่ ใน ตู้ ค่ะ | The shirts are in the cupboard. | |
+กุญแจ | ผม หา กุญแจ รถ ไม่ เจอ ครับ | I can't find my car key. | หา…ไม่เจอ "look for but can't find". |
+บันได | เดิน ขึ้น บันได ไป ชั้น สอง ครับ | Walk up the stairs to the second floor. | |
+หลังคา | หลังคา บ้าน เก่า มาก แล้ว ครับ | The roof of the house is very old now. | |
+คอมพิวเตอร์ | คอมพิวเตอร์ ของ ผม เสีย ครับ | My computer is broken. | |
+มือถือ | ฉัน ลืม มือถือ ไว้ ที่ บ้าน ค่ะ | I left my phone at home. | |
+อินเทอร์เน็ต | ที่นี่ มี อินเทอร์เน็ต ไหม ครับ | Is there internet here? | |
+พิมพ์ | เขา พิมพ์ เร็ว มาก ค่ะ | She types very fast. | |
+ซอย | บ้าน ผม อยู่ ใน ซอย นี้ ครับ | My house is in this soi. | A ซอย is a small street off a main road; it is part of every address. |
+ตั๋ว | ขอ ตั๋ว รถไฟ ไป กรุงเทพ สอง ใบ ค่ะ | Two train tickets to Bangkok, please. | |
+สะพาน | เดิน ผ่าน สะพาน แล้ว เลี้ยว ซ้าย ครับ | Walk over the bridge, then turn left. | |
+ป้าย | ป้าย นั้น เขียน ว่า อะไร คะ | What does that sign say? | |
+ห้าง | วันเสาร์ เรา ไป ห้าง กัน ไหม คะ | Shall we go to the mall on Saturday? | |
+ของฝาก | ผม ซื้อ ของฝาก มา ให้ แม่ ครับ | I bought a souvenir for my mum. | |
+ของขวัญ | นี่ ของขวัญ สำหรับ คุณ ค่ะ | This is a present for you. | |
+ตลาดนัด | ทุก วันอาทิตย์ แม่ ไป ตลาดนัด ค่ะ | Every Sunday Mum goes to the weekend market. | |
+ยืม | ขอ ยืม ปากกา หน่อย ได้ ไหม คะ | Could I borrow a pen? | |
+เช่า | ผม เช่า ห้อง ใกล้ มหาวิทยาลัย ครับ | I rent a room near the university. | |
+คืน#return | พรุ่งนี้ ผม จะ คืน#return หนังสือ ให้ ครับ | I'll return the book tomorrow. | |
+แลก | ผม อยาก แลก เงิน ครับ | I'd like to change money. | |
+โอน | ฉัน โอน เงิน ให้ แม่ ทุก เดือน ค่ะ | I transfer money to my mother every month. | |
+ฟรี | น้ำ ที่นี่ ฟรี ครับ | The water here is free. | |
+ซ่อม | ช่าง กำลัง ซ่อม แอร์ อยู่ ค่ะ | The repairman is fixing the air con. | |
+ปลุก | พรุ่งนี้ ปลุก ผม ตอน หก โมง เช้า นะ ครับ | Wake me up at six tomorrow morning. | |
+สูบ | พ่อ เลิก สูบ แล้ว ครับ | Dad has quit smoking. | Short for สูบบุหรี่ "smoke cigarettes". |
+บุหรี่ | ห้าม สูบ บุหรี่ ใน ห้อง ครับ | No smoking in the room. | |
+สอบ | พรุ่งนี้ นักเรียน สอบ ค่ะ | The students have an exam tomorrow. | |
+ห้องสมุด | ผม ชอบ อ่าน หนังสือ ที่ ห้องสมุด ครับ | I like reading at the library. | |
+ดินสอ | เขียน ด้วย ดินสอ ก่อน นะ คะ | Write in pencil first. | |
+สมุด | สมุด เล่ม นี้ ของ ใคร คะ | Whose notebook is this? | |
+นักศึกษา | น้องสาว ผม เป็น นักศึกษา ครับ | My younger sister is a university student. | |
+ออฟฟิศ | วันนี้ ผม ไม่ ไป ออฟฟิศ ครับ | I'm not going to the office today. | |
+อาชีพ | คุณ ทำ อาชีพ อะไร คะ | What do you do for a living? | |
+พนักงาน | บริษัท นี้ มี พนักงาน ร้อย คน ครับ | This company has a hundred employees. | |
+แม่ค้า | แม่ค้า ลด ราคา ให้ ค่ะ | The vendor gave me a discount. | |
+นักร้อง | เธอ อยาก เป็น นักร้อง ค่ะ | She wants to be a singer. | |
+ลิง | ที่ วัด นี้ มี ลิง เยอะ มาก ครับ | There are lots of monkeys at this temple. | |
+วัว | ลุง เลี้ยง วัว สิบ ตัว ครับ | My uncle keeps ten cows. | |
+ควาย | ควาย ตัว นั้น ใหญ่ มาก ค่ะ | That buffalo is really big. | |
+งู | ระวัง _ มี งู ครับ | Careful, there's a snake! | |
+ยุง | ที่นี่ ยุง เยอะ จัง ค่ะ | There are so many mosquitoes here. | |
+มด | มี มด ใน น้ำตาล ค่ะ | There are ants in the sugar. | |
+หมี | ใน ป่า นี้ มี หมี ไหม ครับ | Are there bears in this forest? | |
+แมลง | ผม กลัว แมลง ครับ | I'm scared of insects. | |
+หญ้า | วัว กิน หญ้า อยู่ ค่ะ | The cows are eating grass. | |
+ใบไม้ | ใบไม้ เปลี่ยน สี แล้ว ค่ะ | The leaves have changed colour. | |
+พระอาทิตย์ | เรา ตื่น มา ดู พระอาทิตย์ ขึ้น ครับ | We got up to watch the sunrise. | พระอาทิตย์ขึ้น "sunrise", พระอาทิตย์ตก "sunset". |
+พระจันทร์ | คืนนี้ พระจันทร์ สวย จัง ค่ะ | The moon is so beautiful tonight. | |
+ชายหาด | เด็ก ๆ เล่น อยู่ ที่ ชายหาด ครับ | The kids are playing on the beach. | |
+น้ำตก | เรา จะ ไป เที่ยว น้ำตก กัน พรุ่งนี้ ค่ะ | We're going to visit the waterfall tomorrow. | |
+หิน | อย่า นั่ง บน หิน นั้น นะ _ ร้อน มาก | Don't sit on that rock, it's very hot. | |
+ทราย | ทราย ที่ ชายหาด นี้ ขาว มาก ครับ | The sand on this beach is very white. | |
+วันเกิด | พรุ่งนี้ วันเกิด แม่ ค่ะ | Tomorrow is Mum's birthday. | |
+วันหยุด | วันหยุด คุณ ทำ อะไร บ้าง ครับ | What do you do on your days off? | |
+ปีใหม่ | ปีใหม่ นี้ คุณ จะ ไป ไหน คะ | Where are you going this New Year? | |
+สงกรานต์ | สงกรานต์ ปี นี้ ผม จะ กลับ บ้าน ครับ | This Songkran I'm going back home. | |
+เทศกาล | เทศกาล นี้ มี คน มา เยอะ มาก ครับ | Lots of people come to this festival. | |
+ฤดู | คุณ ชอบ ฤดู ไหน ที่สุด คะ | Which season do you like best? | |
+หน้าร้อน | หน้าร้อน เรา ชอบ ไป ทะเล ครับ | In the hot season we like going to the sea. | |
+หน้าฝน | หน้าฝน ต้อง ระวัง ยุง นะ คะ | In the rainy season you have to watch out for mosquitoes. | |
+หน้าหนาว | หน้าหนาว เรา ไป ภูเขา กัน ไหม คะ | Shall we go to the mountains in the cool season? | |
+เมื่อก่อน | เมื่อก่อน ผม อยู่ กรุงเทพ ครับ | I used to live in Bangkok. | |
+แต่ก่อน | แต่ก่อน แถว นี้ เป็น ป่า ค่ะ | This area used to be forest. | |
+ดึก | เมื่อคืน ผม นอน ดึก มาก ครับ | I went to bed very late last night. | |
+อุ่น | ขอ น้ำ อุ่น หนึ่ง แก้ว ค่ะ | A glass of warm water, please. | |
+เปียก | ฝน ตก _ เสื้อ ผม เปียก หมด เลย ครับ | It rained and my shirt got soaked. | |
+แห้ง | เสื้อผ้า ยัง ไม่ แห้ง ค่ะ | The clothes aren't dry yet. | |
+สด | ปลา ที่ ตลาด นี้ สด มาก ครับ | The fish at this market is very fresh. | |
+สุก | มะม่วง ลูก นี้ สุก แล้ว ค่ะ | This mango is ripe. | |
+ดิบ | ผม ไม่ กิน ปลา ดิบ ครับ | I don't eat raw fish. | |
+กว้าง | ถนน นี้ กว้าง มาก ค่ะ | This road is very wide. | |
+แคบ | ซอย นี้ แคบ _ รถ เข้า ไม่ ได้ ครับ | This lane is narrow; cars can't get in. | |
+หนา | หนังสือ เล่ม นี้ หนา มาก ค่ะ | This book is very thick. | |
+นุ่ม | เตียง นี้ นุ่ม จัง ครับ | This bed is so soft. | |
+แข็ง | ขนมปัง แข็ง แล้ว ค่ะ | The bread has gone hard. | |
+ขี้เกียจ | วันนี้ ผม ขี้เกียจ ทำงาน ครับ | I don't feel like working today. | ขี้เกียจ + verb: "can't be bothered to". |
+ขยัน | น้องชาย ผม ขยัน มาก ครับ | My younger brother is very hard-working. | |
+สุภาพ | เด็ก คน นี้ สุภาพ มาก ค่ะ | This child is very polite. | |
+เหงา | คืนนี้ ฉัน เหงา จัง ค่ะ | I feel so lonely tonight. | |
+อาย | เขา อาย _ ไม่ กล้า พูด ค่ะ | She's shy and doesn't dare to speak. | |
+น่าเบื่อ | หนัง เรื่อง นี้ น่าเบื่อ มาก ครับ | This movie is really boring. | |
+น่าสนใจ | เรื่อง นี้ น่าสนใจ มาก ค่ะ | This is very interesting. | |
+ซน | ลูกชาย ผม ซน มาก ครับ | My son is very naughty. | |
+งง | ผม งง _ ไม่ เข้าใจ เลย ครับ | I'm confused; I don't understand at all. | |
+ผิดหวัง | อย่า ทำให้ แม่ ผิดหวัง นะ | Don't let Mum down. | |
+ภูมิใจ | พ่อแม่ ภูมิใจ ใน ลูก มาก ค่ะ | The parents are very proud of their child. | ภูมิใจใน "proud of". |
+อิจฉา | ฉัน อิจฉา เธอ จัง _ ได้ ไป ญี่ปุ่น | I'm so jealous of you, you get to go to Japan. | |
+ทั้งคู่ | ทั้งคู่ เป็น หมอ ครับ | They're both doctors. | |
+รู | กางเกง ผม มี รู ครับ | My trousers have a hole. | |
+เขต | คุณ อยู่ เขต ไหน คะ | Which district do you live in? | Bangkok is divided into fifty เขต. |
+บริเวณ | บริเวณ นี้ ห้าม สูบ บุหรี่ ครับ | No smoking in this area. | |
+ซอง | จดหมาย อยู่ ใน ซอง สี ขาว ค่ะ | The letter is in the white envelope. | |
+ควบคุม | เขา ควบคุม อารมณ์ ไม่ ได้ ค่ะ | He couldn't control his temper. | |
+แจ้ง | รถ หาย ต้อง แจ้ง ตำรวจ ครับ | If your car is stolen, you have to report it to the police. | |
+ลักษณะ | ขโมย มี ลักษณะ อย่างไร ครับ | What did the thief look like? | |
+วง | เขา เป็น นักร้อง ของ วง นี้ ค่ะ | She's the singer of this band. | |
+ความลับ | นี่ เป็น ความลับ นะ _ อย่า บอก ใคร | This is a secret, don't tell anyone. | |
+เริ่มต้น | เรา เริ่มต้น ใหม่ กัน ไหม คะ | Shall we start over? | |
+กษัตริย์ | เมื่อก่อน ประเทศ นี้ มี กษัตริย์ ครับ | This country used to have a king. | |
+ศาล | พรุ่งนี้ เขา ต้อง ไป ศาล ค่ะ | He has to go to court tomorrow. | |
+ประวัติศาสตร์ | ผม ชอบ อ่าน หนังสือ ประวัติศาสตร์ ครับ | I like reading history books. | |
+ชาติ | ทุก ชาติ มี วัฒนธรรม ของ ตัวเอง ค่ะ | Every nation has its own culture. | |
+เหลือเกิน | วันนี้ ร้อน เหลือเกิน ครับ | It's unbearably hot today. | |
+สายตา | สายตา ของ ยาย ไม่ ดี แล้ว ค่ะ | Grandma's eyesight isn't good anymore. | |
+เท่ากับ | สอง กับ สาม เท่ากับ ห้า ครับ | Two plus three equals five. | Literally "two with three". |
+สิทธิ | ประชาชน มี สิทธิ เลือก รัฐบาล ค่ะ | The people have the right to choose the government. | |
+จนกว่า | รอ ตรงนี้ จนกว่า ฝน จะ หยุด นะ | Wait here until the rain stops. | |
+จำกัด | เวลา มี จำกัด ครับ | Time is limited. | |
+ตามใจ | ตามใจ คุณ เลย ค่ะ | It's up to you. | |
+หมาย | คุณ หมาย ถึง อะไร คะ | What do you mean? | หมายถึง "mean, refer to". |
+เรื่องราว | เล่า เรื่องราว ของ คุณ ให้ ฟัง หน่อย ครับ | Tell me your story. | |
+อาการ | อาการ เป็น อย่างไร บ้าง คะ | How are your symptoms? | |
+สวรรค์ | ที่นี่ เหมือน สวรรค์ เลย ค่ะ | This place is like paradise. | |
+ยุค | ยุค นี้ เด็ก ๆ ใช้ มือถือ กัน หมด ครับ | These days kids all use mobile phones. | |
+ผู้นำ | เขา เป็น ผู้นำ ที่#which ดี ค่ะ | He's a good leader. | |
+เต็มที่ | ผม จะ พยายาม เต็มที่ ครับ | I'll try my best. | |
+แก้ | เรา ต้อง แก้ ปัญหา นี้ ด้วยกัน ค่ะ | We have to solve this problem together. | |
+เป้าหมาย | เป้าหมาย ของ คุณ คือ อะไร คะ | What is your goal? | |
+อด | เมื่อคืน ผม อด นอน ครับ | I didn't get any sleep last night. | อดนอน "go without sleep". |
+ขน | หมา ตัว นี้ ขน ยาว มาก ค่ะ | This dog has very long fur. | |
+กัด | ระวัง นะ _ หมา ตัว นี้ กัด ครับ | Careful, this dog bites. | |
+อ่อน | เสื้อ ตัว นี้ สี เขียว อ่อน ค่ะ | This shirt is light green. | |
+แผ่น | ขอ กระดาษ สอง แผ่น ค่ะ | Two sheets of paper, please. | |
+กด | กด ตรงนี้ แล้ว รอ ครับ | Press here and wait. | |
+พักผ่อน | วันหยุด นี้ ผม จะ พักผ่อน ที่ บ้าน ครับ | This holiday I'm going to relax at home. | |
+แสง | ห้อง นี้ แสง น้อย ไป ค่ะ | This room doesn't have enough light. | |
+ไม่ว่า | ไม่ว่า คุณ จะ ไป ไหน _ ผม จะ ไป ด้วย ครับ | Wherever you go, I'll go too. | |
+แตก | แก้ว แตก แล้ว _ ระวัง นะ คะ | The glass broke—careful! | |
+พื้นที่ | บริเวณ นี้ เป็น พื้นที่ ส่วนตัว ครับ | This is a private area. | |
+ไล่ | แม่ ไล่ แมว ออก จาก ครัว ค่ะ | Mum chased the cat out of the kitchen. | |
+อุบัติเหตุ | เมื่อวาน มี อุบัติเหตุ บน ถนน นี้ ครับ | There was an accident on this road yesterday. | |
+ตรวจ | หมอ ตรวจ เลือด ให้ ฉัน ค่ะ | The doctor did a blood test for me. | |
+ขอบ | แก้ว อยู่ ที่ ขอบ โต๊ะ _ ระวัง นะ ครับ | The glass is on the edge of the table—careful. | |
+ทุกวันนี้ | ทุกวันนี้ ของ แพง ขึ้น มาก ค่ะ | These days things have got much more expensive. | ของ here means "things". |
+ละคร | แม่ ดู ละคร ทุก คืน ค่ะ | Mum watches soap operas every night. | |
+สนิท | เรา เป็น เพื่อน สนิท กัน ครับ | We're close friends. | |
+วินาที | รอ อีก สิบ วินาที นะ คะ | Wait another ten seconds. | |
+รับผิดชอบ | ผม จะ รับผิดชอบ เอง ครับ | I'll take responsibility myself. | |
+สถานการณ์ | สถานการณ์ ตอนนี้ เป็น อย่างไร บ้าง ครับ | What's the situation now? | |
+หน้าตา | เขา หน้าตา ดี มาก ค่ะ | He's very good-looking. | หน้าตาดี "good-looking". |
+รางวัล | เขา ได้ รางวัล จาก โรงเรียน ค่ะ | She got a prize from the school. | |
+ตะวันออก | พระอาทิตย์ ขึ้น ทาง ตะวันออก ครับ | The sun rises in the east. | |
+ตะวันตก | บ้าน เขา อยู่ ทาง ตะวันตก ของ เมือง ครับ | His house is on the west side of town. | |
+ใต้#south | พ่อ ผม เป็น คน ใต้#south ครับ | My dad is a southerner. | คนใต้ "a southerner". |
+ขาด | วันนี้ นักเรียน ขาด สอง คน ค่ะ | Two students are absent today. | |
+ซ้ำ | ผม อ่าน หนังสือ เล่ม นี้ ซ้ำ หลาย ครั้ง ครับ | I've read this book many times over. | |
+พลาด | อย่า พลาด โอกาส นี้ นะ ครับ | Don't miss this chance. | |
+ความจริง | บอก ความจริง มา เถอะ | Tell me the truth. | |
+เฉพาะ | ห้องน้ำ นี้ เฉพาะ ลูกค้า เท่านั้น ค่ะ | This bathroom is for customers only. | |
+วัย | เขา อยู่ ใน วัย ทำงาน ครับ | He's of working age. | |
+วัยรุ่น | ลูกชาย ผม เป็น วัยรุ่น แล้ว ครับ | My son is a teenager now. | |
+ศิลปะ | น้องสาว เรียน ศิลปะ ที่ มหาวิทยาลัย ค่ะ | My younger sister studies art at university. | |
+ช่อง | เปลี่ยน ช่อง หน่อย _ ข่าว น่าเบื่อ | Change the channel, the news is boring. | |
+ผู้จัดการ | ขอ พูด กับ ผู้จัดการ ได้ ไหม คะ | May I speak to the manager? | |
+แขก | คืนนี้ มี แขก มา กิน ข้าว ที่ บ้าน ครับ | Tonight we have guests coming for dinner. | |
+ระเบิด | รถ คัน นั้น ระเบิด ครับ | That car exploded. | |
+ไฟฟ้า | ค่า ไฟฟ้า เดือน นี้ แพง มาก ครับ | The electricity bill is very high this month. | ค่าไฟฟ้า "electricity charge". |
+ผิดพลาด | ข้อมูล นี้ ผิดพลาด ค่ะ | This information is wrong. | |
+ไหล | น้ำ ไม่ ไหล _ อาบน้ำ ไม่ ได้ ค่ะ | The water isn't running; I can't shower. | |
+พลัง | วันนี้ ผม ไม่ มี พลัง เลย ครับ | I have no energy at all today. | |
+วิทยุ | ปู่ ฟัง วิทยุ ทุก เช้า ครับ | Grandpa listens to the radio every morning. | |
+ลำบาก | ชีวิต ตอนนั้น ลำบาก มาก ค่ะ | Life back then was very hard. | |
+ครบ | นับ แล้ว _ เงิน ครบ ครับ | I've counted; the money is all there. | |
+ธุรกิจ | พ่อ ทำ ธุรกิจ ของ ตัวเอง ครับ | Dad runs his own business. | |
+วิทยาศาสตร์ | ลูกสาว ชอบ วิชา วิทยาศาสตร์ ค่ะ | My daughter likes science. | |
