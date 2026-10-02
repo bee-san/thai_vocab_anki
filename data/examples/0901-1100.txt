@@ -24,7 +24,7 @@
 อาหารทะเล | คุณ ชอบ อาหารทะเล ไหม | Do you like seafood? |  |
 ปู | ปู ตัว นี้ ใหญ่ จัง ค่ะ | This crab is so big! | |
 เป็ด | คุณ ชอบ กิน เป็ด ไหม ครับ | Do you like duck? | |
-หวัด | ฉัน เป็น หวัด | I have a cold. | เป็นหวัด "have a cold". |
+หวัด | ฉัน เป็น หวัด | I have a cold. |  | 
 ไอ | ผม ไอ มา ตั้งแต่ เช้า นี้ | I've been coughing since this morning. |  |
 คลินิก | คลินิก อยู่ ใกล้ ตลาด ครับ | The clinic is near the market. | |
 ร้านขายยา | แถว นี้ มี ร้านขายยา ไหม ครับ | Is there a pharmacy around here? |  |
@@ -45,7 +45,7 @@
 ซอย | บ้าน ฉัน อยู่ ใน ซอย ข้าง ตลาด | My house is in the soi next to the market. | A ซอย is a small street off a main road; it is part of every address. |
 ตั๋ว | คุณ มี ตั๋ว แล้ว หรือ ยัง | Do you have a ticket yet? |  |
 สะพาน | คุณ เห็น สะพาน ตรงนั้น ไหม ครับ | Do you see the bridge over there? |  |
-ป้าย | ป้าย รถเมล์ อยู่ ที่ไหน ครับ | Where is the bus stop? | ป้ายรถเมล์ "bus stop", literally "bus sign". |
+ป้าย | ป้าย รถเมล์ อยู่ ที่ไหน ครับ | Where is the bus stop? | Literally "bus sign". | 
 ห้าง | เรา ไป ห้าง กัน ไหม | Shall we go to the mall? |  |
 ของฝาก | ผม ซื้อ ของฝาก มา ให้ แม่ ครับ | I bought a souvenir for my mum. | |
 ของขวัญ | ฉัน มี ของขวัญ ให้ คุณ | I have a present for you. |  |
@@ -58,7 +58,7 @@
 ฟรี | ฟรี หรือเปล่า | Is it free? |  |
 ซ่อม | เขา ต้อง ซ่อม รถ | He has to repair the car. |  |
 ปลุก | คุณ ช่วย ปลุก ผม ตอน เจ็ด โมง ได้ ไหม ครับ | Could you wake me up at seven? |  |
-สูบ | แต่ ตอนนี้ ผม ไม่ สูบ แล้ว | But I don't smoke anymore. | Short for สูบบุหรี่ "smoke cigarettes". |
+สูบ | แต่ ตอนนี้ ผม ไม่ สูบ แล้ว | But I don't smoke anymore. | Here สูบ alone means "smoke (cigarettes)". | 
 บุหรี่ | คุณ สูบ บุหรี่ ไหม ครับ | Do you smoke? |  |
 สอบ | คุณ สอบ ผ่าน หรือเปล่า | Did you pass the exam? | สอบผ่าน "pass an exam", สอบตก "fail an exam". |
 ห้องสมุด | ผม กำลัง อ่าน หนังสือ ใน ห้องสมุด | I'm reading a book in the library. |  |
@@ -169,7 +169,7 @@
 ขอบ | แก้ว อยู่ ที่ ขอบ โต๊ะ _ ระวัง นะ ครับ | The glass is on the edge of the table—careful. | |
 ทุกวันนี้ | ทุกวันนี้ ของ แพง ขึ้น มาก ค่ะ | These days things have got much more expensive. | ของ here means "things". |
 ละคร | ยัง มี ตั๋ว ละคร เหลือ อีก ไหม ครับ | Are there any tickets left for the play? |  |
-สนิท | คุณ มี เพื่อน สนิท ไหม | Do you have a close friend? | เพื่อนสนิท "close friend". |
+สนิท | คุณ มี เพื่อน สนิท ไหม | Do you have a close friend? |  | 
 วินาที | หนึ่ง นาที มี หก สิบ วินาที | One minute has sixty seconds. |  |
 รับผิดชอบ | ผม จะ รับผิดชอบ เอง ครับ | I'll take responsibility myself. | |
 สถานการณ์ | สถานการณ์ ตอนนี้ เป็น อย่างไร บ้าง ครับ | What's the situation now? | |

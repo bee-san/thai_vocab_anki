@@ -1,15 +1,15 @@
 # Examples for positions 501-700.
-สามารถ | สามารถ ถ่าย รูป ได้ ไหม ครับ | Can I take photos? | สามารถ is formal; in speech ได้ alone is enough. |
+สามารถ | สามารถ ถ่าย รูป ได้ ไหม ครับ | Can I take photos? |  | 
 สำคัญ | ฉัน มี เรื่อง สำคัญ จะ บอก คุณ | I have something important to tell you. |  |
 มอง | เขา มอง ฉัน ทำไม | Why is he looking at me? |  |
 พบ | เรา จะ พบ กัน ที่ไหน | Where shall we meet? |  |
-อย่างไร | คุณ จะ จ่าย เงิน อย่างไร คะ | How would you like to pay? | Formal; in speech ยังไง is usual. |
+อย่างไร | คุณ จะ จ่าย เงิน อย่างไร คะ | How would you like to pay? |  | 
 ผิด | ผม ทำ อะไร ผิด หรือเปล่า | Did I do something wrong? |  |
 แน่นอน | ได้ แน่นอน ครับ | Of course you can. |  |
 ส่วน | ร้านอาหาร ส่วน ใหญ่ ปิด วันอาทิตย์ | Most restaurants are closed on Sundays. | ส่วนใหญ่ "most, the majority", literally "the large part". |
 แค่ | เรา แค่ ต้อง รอ หน่อย | We just have to wait a bit. |  |
-แห่ง | วัด แห่ง นี้ เก่า มาก ค่ะ | This temple is very old. | แห่ง is the classifier for places. |
-เดียว | เขา มี ลูก คน เดียว | He has only one child. | คนเดียว "only one (person)"; it also means "alone". |
+แห่ง | วัด แห่ง นี้ เก่า มาก ค่ะ | This temple is very old. |  | 
+เดียว | เขา มี ลูก คน เดียว | He has only one child. | Here คนเดียว means "only one (person)". | 
 อื่น | คุณ มี สี อื่น ไหม คะ | Do you have any other colours? |  |
 ตกลง | ตกลง ครับ _ พรุ่งนี้ เจอ กัน | OK, see you tomorrow. | |
 ปล่อย | ปล่อย ฉัน ไป | Let me go. |  |
@@ -17,7 +17,7 @@
 แรก | ครั้ง นี้ ไม่ ใช่ ครั้ง แรก | This isn't the first time. |  |
 วิ่ง | ฉัน วิ่ง เร็ว กว่า เขา | I run faster than he does. |  |
 จับ | จับ มัน ไว้ | Hold on to it! |  |
-ทราบ | ไม่ ทราบ ครับ | I don't know. | Polite and formal; casually people say ไม่รู้. |
+ทราบ | ไม่ ทราบ ครับ | I don't know. | Casually people say ไม่รู้. | 
 ตอบ | ทำไม คุณ ไม่ ตอบ | Why didn't you answer? |  |
 งั้น | งั้น เรา ไป กัน เถอะ | Then let's go. | |
 หมด | นม ของ เรา หมด แล้ว | We've run out of milk. |  |
@@ -66,7 +66,7 @@
 กอด | พวกเขา กอด กัน | They hugged each other. |  |
 ตี | อย่า ตี หมา นะ | Don't hit the dog. | |
 หนังสือพิมพ์ | เขา กำลัง อ่าน หนังสือพิมพ์ | He's reading the newspaper. |  |
-ข่าว | ฉัน ฟัง ข่าว ทุก วัน | I listen to the news every day. | Low tone; do not confuse with ข้าว "rice". |
+ข่าว | ฉัน ฟัง ข่าว ทุก วัน | I listen to the news every day. |  | 
 ตำรวจ | เรา รอ ตำรวจ อยู่ ที่นี่ | We're waiting for the police here. |  |
 ทหาร | คุณ เป็น ทหาร หรือ ครับ | Are you a soldier? |  |
 บริษัท | ฉัน เคย ทำงาน ที่ บริษัท นี้ | I used to work at this company. |  |
@@ -79,8 +79,8 @@
 ความรัก | ความรัก สำคัญ กว่า เงิน ค่ะ | Love matters more than money. | |
 ความสุข | เงิน ซื้อ ความสุข ไม่ ได้ ค่ะ | Money can't buy happiness. | |
 มีความสุข | ฉัน มีความสุข กับ งาน ใหม่ | I'm happy with my new job. |  |
-นาย | แล้ว นาย ชื่อ อะไร ล่ะ | And what's your name? | นาย as "you" is casual, used between male friends. |
-พระ | วัด นี้ มี พระ หลาย รูป ค่ะ | This temple has many monks. | Monks are counted with รูป. |
+นาย | แล้ว นาย ชื่อ อะไร ล่ะ | And what's your name? |  | 
+พระ | วัด นี้ มี พระ หลาย รูป ค่ะ | This temple has many monks. |  | 
 พระเจ้า | คุณ เชื่อ ใน พระเจ้า ไหม | Do you believe in God? |  |
 ผู้ | ผู้ ซื้อ กับ ผู้ ขาย ตกลง ราคา กัน แล้ว ครับ | The buyer and the seller have agreed on a price. | ผู้ซื้อ "buyer", ผู้ขาย "seller". |
 ผู้ใหญ่ | เด็ก ต้อง ฟัง ผู้ใหญ่ ค่ะ | Children must listen to adults. | |
@@ -103,21 +103,21 @@
 สนใจ | คุณ สนใจ ภาษา ต่างประเทศ ไหม | Are you interested in foreign languages? |  |
 นำ | เธอ จะ นำ ทาง ให้ เรา | She'll lead the way for us. | นำทาง "lead the way, guide". |
 หัวหน้า | นี่ คือ หัวหน้า ของ ผม | This is my boss. |  |
-เออ | เออ _ รู้ แล้ว | Yeah, I know. | Very casual; use ครับ or ค่ะ when being polite. |
+เออ | เออ _ รู้ แล้ว | Yeah, I know. |  | 
 เสมอ | เขา มา ตรง เวลา เสมอ | He's always on time. | ตรงเวลา "on time", literally "exactly at the time". |
-ติด | วันนี้ รถ ติด ไหม | Is the traffic bad today? | รถติด "traffic jam", literally "cars stuck". |
+ติด | วันนี้ รถ ติด ไหม | Is the traffic bad today? | Literally "cars stuck". | 
 จัดการ | ให้ เรา จัดการ เรื่อง นั้น เอง | Let us handle that. |  |
 เงียบ | ห้อง นี้ เงียบ มาก | This room is very quiet. |  |
 รอบ | ฉัน อยาก เดินทาง รอบ โลก | I want to travel around the world. | รอบ here is "around"; it also counts rounds or showings. |
 ต่าง | ความ เห็น เรา ต่าง กัน | Our opinions are different. | ความเห็น "opinion", from ความ + เห็น "see". |
-ใบ | พ่อ ของ ฉัน ซื้อ หมวก ใบ นี้ ให้ ฉัน | My dad bought me this hat. | ใบ is the classifier for hats, bags, cups and other containers. |
+ใบ | พ่อ ของ ฉัน ซื้อ หมวก ใบ นี้ ให้ ฉัน | My dad bought me this hat. |  | 
 ชม | ครู ชม ฉัน วันนี้ | The teacher praised me today. |  |
 ช่าง | ช่าง กำลัง ดู รถ อยู่ ครับ | The mechanic is looking at the car. | |
 ด้าน | ห้องน้ำ อยู่ ด้าน หลัง ครับ | The bathroom is at the back. | |
 สุดท้าย | รถเมล์ เที่ยว สุดท้าย เมื่อไหร่ ครับ | When is the last bus? | เที่ยว counts trips or runs of a bus or train. |
 อ้อ | อ้อ _ เข้าใจ แล้ว ครับ | Oh, I see. | |
 ทิ้ง | เสื้อ เก่า ทิ้ง ได้ แล้ว ค่ะ | You can throw the old shirt away now. | |
-ขอบใจ | ขอบใจ นะ | Thanks! | To a friend or someone younger; otherwise say ขอบคุณ. |
+ขอบใจ | ขอบใจ นะ | Thanks! |  | 
 เหลือ | ฉัน เหลือ เงิน สอง ร้อย บาท | I have two hundred baht left. |  |
 คอย | เชิญ เข้า มา นั่ง คอย ข้างใน ก่อน | Please come in and wait inside. | นั่งคอย "sit and wait". |
 วิธี | ฉัน ไม่ รู้ วิธี ใช้ มัน | I don't know how to use it. | วิธีใช้ "how to use, instructions". |
@@ -126,7 +126,7 @@
 ยอม | เธอ ไม่ ยอม ให้ เขา เข้า มา | She wouldn't let him in. | ไม่ยอม "refuse to, won't allow". |
 สงสัย | ผม สงสัย ว่า นี่ คือ อะไร | I wonder what this is. |  |
 นก | ผม ชอบ นก ตัว นั้น | I like that bird. |  |
-ลุง | ลุง ครับ _ ร้าน นี้ เปิด กี่ โมง | Excuse me, sir, what time does this shop open? | ลุง is a friendly way to address an older man. |
+ลุง | ลุง ครับ _ ร้าน นี้ เปิด กี่ โมง | Excuse me, sir, what time does this shop open? |  | 
 เกือบ | บ้าน หลัง นี้ อายุ เกือบ สาม สิบ ปี | This house is almost thirty years old. | หลัง is the classifier for houses. |
 ข้อความ | ฉัน ส่ง ข้อความ ถึง เขา แล้ว | I've sent him a message. |  |
 อีเมล | ผม ส่ง อีเมล ไป แล้ว ครับ | I've already sent the email. | |
@@ -142,12 +142,12 @@
 โต | เรา โต มา ด้วยกัน | We grew up together. |  |
 แปล | ช่วย แปล นี่ ให้ หน่อย ได้ ไหม | Could you translate this for me? |  |
 กลุ่ม | เรา เป็น ส่วน หนึ่ง ของ กลุ่ม | We're part of the group. |  |
-ยิ่ง | ยิ่ง กิน ยิ่ง อร่อย ครับ | The more you eat, the better it tastes. | ยิ่ง… ยิ่ง… "the more …, the more …". |
+ยิ่ง | ยิ่ง กิน ยิ่ง อร่อย ครับ | The more you eat, the better it tastes. |  | 
 ปกติ | ปกติ คุณ ตื่น นอน กี่ โมง | What time do you usually get up? | ตื่นนอน "wake up, get up". |
 ขนาด | มี ขนาด ใหญ่ กว่า นี้ ไหม คะ | Do you have a bigger size? | |
 ยก | ผม ยก แขน ขวา ไม่ ได้ | I can't lift my right arm. |  |
 ป่า | มัน วิ่ง เข้า ไป ใน ป่า | It ran into the forest. |  |
-สู้ | สู้ ๆ นะ | Keep going, you can do it! | สู้ๆ is a common cheer of encouragement. |
+สู้ | สู้ ๆ นะ | Keep going, you can do it! |  | 
 อธิบาย | มัน ยาก ที่#which จะ อธิบาย | It's hard to explain. | ยากที่จะ "hard to (do)". |
 ตั้งใจ | ผม ตั้งใจ จะ กลับ บ้าน วันนี้ | I intend to go home today. | ตั้งใจจะ "intend to, plan to". |
 สัตว์ | คุณ กลัว สัตว์ อะไร มาก ที่สุด | What animal are you most afraid of? |  |
@@ -158,17 +158,17 @@
 ยอมรับ | ฉัน ยอมรับ ว่า ฉัน ผิด | I admit I was wrong. |  |
 ชัดเจน | คุณ ออก เสียง ภาษา ไทย ได้ ชัดเจน | You pronounce Thai very clearly. | ออกเสียง "pronounce", literally "put out sound". |
 พิเศษ | วันนี้ มี อะไร พิเศษ ไหม คะ | Is there anything special today? | |
-ช่วง | ราคา อาหาร ขึ้น มาก ใน ช่วง นี้ | Food prices have gone up a lot lately. | ช่วงนี้ "these days, lately". |
+ช่วง | ราคา อาหาร ขึ้น มาก ใน ช่วง นี้ | Food prices have gone up a lot lately. |  | 
 รักษา | หมอ รักษา เขา จน หาย ค่ะ | The doctor treated him until he recovered. | หาย here means "get well". |
 จากนั้น | จากนั้น เลี้ยว ขวา ตรง ถนน แรก ครับ | After that, turn right at the first street. |  |
-เครื่อง | ทีวี เครื่อง นี้ ใหม่ มาก | This TV is brand new. | เครื่อง is also the classifier for machines and appliances. |
+เครื่อง | ทีวี เครื่อง นี้ ใหม่ มาก | This TV is brand new. |  | 
 ดูเหมือน | ดูเหมือน ว่า คุณ จะ หิว | It looks like you're hungry. |  |
 แย่ | อากาศ แย่ มาก | The weather is terrible. |  |
 หลังจาก | หลังจาก ทำงาน ฉัน อ่าน หนังสือ | After work, I read a book. |  |
 โง่ | ไม่ มี ใคร คิด ว่า คุณ โง่ | Nobody thinks you're stupid. |  |
 พัก | พัก ที่นี่ สัก พัก เถอะ | Let's rest here for a bit. | สักพัก "for a little while". |
 ระดับ | ระดับ น้ำ สูง มาก | The water level is very high. |  |
-เลี้ยง | ขอบคุณ ที่#which เลี้ยง ค่ะ | Thanks for treating me. | เลี้ยง "treat someone (to a meal)". |
+เลี้ยง | ขอบคุณ ที่#which เลี้ยง ค่ะ | Thanks for treating me. |  | 
 ล้าน | ฉัน จะ ขาย บ้าน ของ ฉัน ห้า ล้าน บาท | I'm going to sell my house for five million baht. |  |
 นับ | นับ ถึง สิบ | Count to ten. |  |
 บิน | พรุ่งนี้ ฉัน จะ บิน ไป ประเทศ ไทย | Tomorrow I'm flying to Thailand. |  |
@@ -182,19 +182,19 @@
 เห็นด้วย | คุณ เห็นด้วย กับ ฉัน ไหม | Do you agree with me? |  |
 เกิน | ผม รอ เกิน หนึ่ง ชั่วโมง แล้ว ครับ | I've waited over an hour. | |
 เกินไป | คุณ ทำงาน มาก เกินไป | You work too much. |  |
-เลิก | ฉัน เลิก ดื่ม แล้ว | I've quit drinking. | เลิก + verb "quit doing something"; เลิกงาน "finish work". |
+เลิก | ฉัน เลิก ดื่ม แล้ว | I've quit drinking. | เลิก + verb: "quit doing something". | 
 ประจำ | เขา เป็น ลูกค้า ประจำ | He's a regular customer. |  |
-ตัด | ฉัน จะ ไป ตัด ผม#hair | I'm going to get a haircut. | ตัดผม "cut hair"; here ผม means "hair". |
+ตัด | ฉัน จะ ไป ตัด ผม#hair | I'm going to get a haircut. | Here ผม means "hair", not "I". | 
 ขอร้อง | ขอร้อง ล่ะ _ อย่า บอก ใคร นะ | Please, I'm begging you, don't tell anyone. | |
 พอใจ | ฉัน พอใจ กับ ห้อง นี้ | I'm happy with this room. |  |
-ค่อย | ค่อย ๆ เดิน นะ คะ | Walk slowly and carefully. | ค่อยๆ "slowly, gently". |
+ค่อย | ค่อย ๆ เดิน นะ คะ | Walk slowly and carefully. |  | 
 โดยเฉพาะ | ผม ชอบ ผลไม้ _ โดยเฉพาะ มะม่วง ครับ | I like fruit, especially mangoes. | |
 เลือด | ฉัน มี เลือด ออก | I'm bleeding. | เลือดออก "bleed", literally "blood comes out". |
 ถอย | ถอย รถ ช้า ๆ นะ ครับ | Reverse the car slowly. | |
 แต่งงาน | คุณ แต่งงาน หรือ ยัง | Are you married? |  |
 เกาะ | โรงแรม นั้น อยู่ บน เกาะ | That hotel is on the island. |  |
 แหละ | แค่ นั้น แหละ | That's all. | แค่นั้นแหละ "that's all, that's it". |
-ป้า | ผม อยาก ไป เยี่ยม ป้า ใน สัปดาห์ นี้ | I want to visit my aunt this week. | ป้า is also a friendly way to address an older woman. |
+ป้า | ผม อยาก ไป เยี่ยม ป้า ใน สัปดาห์ นี้ | I want to visit my aunt this week. |  | 
 ยาย | ยาย อยู่ กับ เรา ที่ บ้าน ค่ะ | Grandma lives with us at home. | |
 ปู่ | ปู่ ของ ฉัน อายุ เก้า สิบ ปี | My grandfather is ninety years old. |  |
 ย่า | ย่า ทำอาหาร อร่อย มาก ครับ | Grandma cooks very well. | |

@@ -144,15 +144,31 @@ def best_lingopolo(items: list, meaning: str) -> dict:
 
 
 def commons_meta(title: str) -> dict:
-    params = {'action': 'query', 'titles': title, 'prop': 'imageinfo', 'iiprop': 'url|extmetadata', 'format': 'json'}
+    params = {'action': 'query', 'titles': title, 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|user', 'format': 'json'}
     data = requests.get('https://commons.wikimedia.org/w/api.php', params=params, headers=UA, timeout=30).json()
     page = next(iter(data['query']['pages'].values()))
     info = page['imageinfo'][0]
     meta = info.get('extmetadata', {})
     strip = lambda s: re.sub('<[^>]+>', '', s or '').strip()
-    return {'url': info['url'], 'page': info['descriptionurl'],
+    return {'url': info['url'], 'page': info['descriptionurl'], 'user': info.get('user', ''),
             'licence': strip(meta.get('LicenseShortName', {}).get('value')),
             'artist': strip(meta.get('Artist', {}).get('value'))}
+
+
+def native_thai(user: str) -> bool:
+    """True when the uploader's Commons user page declares Thai as a native language (Babel th / th-N)."""
+    cache = CACHE / 'speakers.json'
+    known = json.loads(cache.read_text()) if cache.exists() else {}
+    if user not in known:
+        try:
+            text = requests.get('https://commons.wikimedia.org/w/index.php', headers=UA, timeout=30,
+                                params={'title': 'User:' + user, 'action': 'raw'}).text
+        except requests.RequestException:
+            text = ''
+        codes = re.findall(r'(?<![\w-])(th(?:-[0-5N])?)(?![\w-])', ' '.join(re.findall(r'\{\{#?[Bb]abel[:|]([^}]*)\}\}', text)))
+        known[user] = any(code in ('th', 'th-N') for code in codes)
+        cache.write_text(json.dumps(known, ensure_ascii=False, indent=1))
+    return known[user]
 
 
 def human_word(entry, sources) -> dict | None:
@@ -167,11 +183,15 @@ def human_word(entry, sources) -> dict | None:
     if files:
         title = files[0]['file']
         meta = commons_meta(title)
-        return {'type': 'human', 'provider': 'Lingua Libre (Wikimedia Commons)', 'source_url': meta['page'],
-                'audio_url': meta['url'], 'source_text': entry.thai, 'speaker': files[0]['speaker'],
-                'licence': meta['licence'] or 'CC BY-SA 4.0', 'attribution': f'{meta["artist"] or files[0]["speaker"]}, {meta["page"]}'}
+        if native_thai(meta['user']):
+            return {'type': 'human', 'provider': 'Lingua Libre (Wikimedia Commons)', 'source_url': meta['page'],
+                    'audio_url': meta['url'], 'source_text': entry.thai, 'speaker': files[0]['speaker'],
+                    'licence': meta['licence'] or 'CC BY-SA 4.0',
+                    'attribution': f'{meta["artist"] or files[0]["speaker"]}, {meta["page"]}'}
     for name in wiki.get(entry.thai, {}).get('audio', []):
         meta = commons_meta('File:' + name)
+        if not native_thai(meta['user']):
+            continue  # README §7: Commons recordings only from speakers who declare native Thai
         return {'type': 'human', 'provider': 'Wikimedia Commons (linked from Wiktionary)', 'source_url': meta['page'],
                 'audio_url': meta['url'], 'source_text': entry.thai, 'speaker': meta['artist'] or 'unnamed',
                 'licence': meta['licence'], 'attribution': f'{meta["artist"]}, {meta["page"]}'}

@@ -84,7 +84,7 @@
 กวาด | ผม กวาด พื้น ทุก เช้า ครับ | I sweep the floor every morning. | |
 เช็ด | เช็ด โต๊ะ ให้ สะอาด ด้วย นะ | Wipe the table clean, please. | |
 นวด | ปวด หลัง _ อยาก ไป นวด ค่ะ | My back aches; I want to go for a massage. | |
-ฉีด | ผม จะ ฉีด ยา ให้ คุณ | I'm going to give you an injection. | ฉีดยา "inject medicine" means "give an injection". |
+ฉีด | ผม จะ ฉีด ยา ให้ คุณ | I'm going to give you an injection. |  | 
 ผ่าตัด | เขา จำเป็น ต้อง ผ่าตัด หัวใจ | He needs to have heart surgery. | |
 ผู้ป่วย | ผู้ป่วย ต้องการ พบ ญาติ | The patient wants to see his relatives. | |
 เป็นลม | ฉัน เป็นลม | I fainted. | |
@@ -168,7 +168,7 @@
 ประชากร | ประเทศ นี้ มี ประชากร เท่าไหร่ คะ | What's the population of this country? | |
 ยาเสพติด | เขา ติด ยาเสพติด | He's addicted to drugs. | ติด "stuck to" also means "addicted to". |
 บาป | การ โกหก เป็น บาป ค่ะ | Lying is a sin. | การโกหก "lying": การ turns the verb into a noun. |
-น้ำใจ | เขา เป็น คน มี น้ำใจ | He's a kind-hearted person. | มีน้ำใจ "have น้ำใจ" means "kind, generous". |
+น้ำใจ | เขา เป็น คน มี น้ำใจ | He's a kind-hearted person. |  | 
 กิจกรรม | นี่ เป็น กิจกรรม ที่#which สนุก | This is a fun activity. | |
 ข้อเสนอ | ฉัน ยอมรับ ข้อเสนอ ของ เขา | I accepted his offer. | |
 ทักษะ | เธอ มี ทักษะ พิเศษ | She has a special skill. | |

@@ -318,7 +318,7 @@
 เกิด | v | to be born; to happen | be born; happen | | | action
 อายุ | n | age | age | | อายุเท่าไหร่ "How old are you?" | people
 ชีวิต | n | life | life | | | abstract
-ตา | n | eye | eye | ข้าง | Also "maternal grandfather". | body
+ตา | n | eye | eye | ข้าง/ดวง | Also "maternal grandfather". | body
 หู | n | ear | ear | ข้าง | | body
 ปาก | n | mouth | mouth | | | body
 มือ | n | hand | hand | ข้าง | | body
@@ -941,7 +941,7 @@
 ผ้าห่ม | n | blanket | blanket | ผืน | | home
 สบู่ | n | soap | soap | ก้อน | | home
 ผ้าเช็ดตัว | n | towel | towel | ผืน | | home
-พัดลม | n | electric fan | fan | ตัว | | home
+พัดลม | n | electric fan | fan | ตัว/เครื่อง |  | home
 ตู้ | n | cabinet; cupboard | cabinet | ตู้ | | home
 กุญแจ | n | key; lock | key | ดอก | | home
 บันได | n | stairs; ladder | stairs | | | home
@@ -1130,7 +1130,7 @@
 ศัตรู | n | enemy | enemy | คน | | people
 รู้ตัว | v | to realise; to be aware | realise | | | communication
 ทะเลาะ | v | to quarrel | quarrel | | | communication
-กล้อง | n | camera | camera | ตัว | | media
+กล้อง | n | camera | camera | ตัว/กล้อง |  | media
 สวม | v | to wear; to put on | wear | | More formal than ใส่. | clothing
 เรียนรู้ | v | to learn | learn | | | school
 เม็ด | clf | classifier for pills and seeds | (classifier: pill) | | ยาสองเม็ด "two pills". | classifier
@@ -1275,7 +1275,7 @@
 กระเทียม | n | garlic | garlic | หัว | | food
 พริกไทย | n | pepper (black or white) | pepper | | | food
 น้ำผึ้ง | n | honey | honey | | | food
-ไส้กรอก | n | sausage | sausage | ชิ้น | | food
+ไส้กรอก | n | sausage | sausage | ชิ้น/อัน |  | food
 เครื่องดื่ม | n | drink; beverage | drink | | | drink
 รสชาติ | n | taste; flavour | taste | | | food
 ปรุง | v | to season; to cook | season | | | food
@@ -1342,7 +1342,7 @@
 จราจร | n | traffic | traffic | | | travel
 ทางเข้า | n | entrance | entrance | ทาง | | place
 ทางออก | n | exit; way out | exit | ทาง | | place
-เส้นทาง | n | route | route | เส้นทาง | | travel
+เส้นทาง | n | route | route | เส้นทาง/เส้น |  | travel
 ขี่ | v | to ride (a bike, a horse) | ride | | | travel
 อีสาน | n | the Northeast (Isan) | Isan | | | place
 ลาว | n | Laos; Lao | Lao | | | place

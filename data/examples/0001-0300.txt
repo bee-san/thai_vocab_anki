@@ -1,6 +1,6 @@
 # Examples for positions 1-300.
 # Columns: ID | tokens (space separated; _ = real space) | English translation | sentence note | extras (token=gloss; …)
-สวัสดี | สวัสดี ครับ | Hello. | ครับ makes it polite; a man is speaking. |
+สวัสดี | สวัสดี ครับ | Hello. | A man is speaking. | 
 ครับ | สวัสดี ครับ | Hello. | |
 ค่ะ | สวัสดี ค่ะ | Hello. | A woman is speaking. |
 ขอบคุณ | ขอบคุณ ครับ | Thank you. | |
@@ -12,7 +12,7 @@
 ไหม | ไป ไหม ครับ | Shall we go? | With no subject it can mean "you" or "we". |
 คุณ | คุณ ไป ไหม ครับ | Are you going? | |
 คะ | คุณ มา ไหม คะ | Are you coming? | |
-ฉัน | ฉัน ไป | I'm going. | ฉัน is the usual "I" for a woman, and casual for anyone. |
+ฉัน | ฉัน ไป | I'm going. |  | 
 กิน | กิน ไหม คะ | Would you like some? | Literally "Eat?" — a common way to offer food. |
 ข้าว | ไป กิน ข้าว ไหม ครับ | Shall we go and eat? | กินข้าว "eat rice" means "have a meal". |
 เอา | ไม่ เอา ค่ะ | No thanks, I don't want it. | ไม่เอา is the everyday way to decline something. |
@@ -32,7 +32,7 @@
 นี่ | นี่ อะไร ครับ | What is this? |  |
 นั่น | นั่น อะไร ครับ | What is that? | |
 ใคร | นั่น ใคร | Who is that? |  |
-ไหน | ไป ไหน ครับ | Where are you going? | Also a friendly greeting, like "Off somewhere?" |
+ไหน | ไป ไหน ครับ | Where are you going? |  | 
 อยู่ | คุณ อยู่ ไหน ครับ | Where are you? | |
 บ้าน | ผม อยู่ บ้าน | I'm at home. |  |
 ที่ไหน | บ้าน คุณ อยู่ ที่ไหน | Where is your house? |  |
@@ -84,7 +84,7 @@
 นอน | ฉัน อยาก นอน แล้ว | I want to go to bed now. |  |
 เหนื่อย | คุณ เหนื่อย ไหม | Are you tired? |  |
 สบาย | ผม ไม่ สบาย ครับ | I'm not feeling well. | ไม่สบาย "not well" is the usual way to say you are ill. |
-สบายดี | สบายดี ครับ ขอบคุณ | I'm fine, thank you. | The usual answer to สบายดีไหม "How are you?" |
+สบายดี | สบายดี ครับ ขอบคุณ | I'm fine, thank you. |  | 
 ด้วย | ฉัน ด้วย | Me too. |  |
 ก็ | ฉัน ก็ ไป ค่ะ | I'm going too. | |
 แต่ | ผม มา แล้ว แต่ เขา ยัง ไม่ มา | I'm here already, but he hasn't come yet. |  |
@@ -252,7 +252,7 @@
 กำลัง | เขา กำลัง ทำ อะไร | What is he doing? |  |
 เคย | คุณ เคย ไป ไทย ไหม | Have you ever been to Thailand? |  |
 ควร | ฉัน ควร ทำ อะไร | What should I do? |  |
-อาจ | เขา อาจ จะ มา ที่นี่ | He might come here. | อาจจะ is the usual spoken form. |
+อาจ | เขา อาจ จะ มา ที่นี่ | He might come here. |  | 
 คง | เขา คง ไม่ มา แล้ว ค่ะ | He's probably not coming now. | |
 เลย | มัน ไม่ อร่อย เลย | It's not tasty at all. |  |
 จริง | นั่น ไม่ จริง เลย | That's not true at all. |  |
@@ -280,7 +280,7 @@
 อย่าง | ฉัน ไม่ คิด อย่าง นั้น | I don't think so. | อย่างนั้น "like that, so". |
 แบบ | คุณ ชอบ อาหาร แบบ ไหน | What kind of food do you like? |  |
 สิ่ง | ขอบคุณ สำหรับ ทุก สิ่ง ทุก อย่าง ค่ะ | Thank you for everything. | ทุกสิ่งทุกอย่าง "everything". |
-เรื่อง | ใคร บอก คุณ เรื่อง นั้น | Who told you about that? | เรื่อง is also the classifier for stories and films. |
+เรื่อง | ใคร บอก คุณ เรื่อง นั้น | Who told you about that? |  | 
 ปัญหา | ไม่ มี ปัญหา | No problem. |  |
 งาน | คุณ ชอบ งาน ของ คุณ ไหม | Do you like your job? |  |
 เสียง | นั่น คือ เสียง อะไร | What's that sound? |  |

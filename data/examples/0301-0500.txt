@@ -1,7 +1,7 @@
 # Examples for positions 301-500.
 # Columns: ID | tokens (space separated; _ = real space) | English translation | sentence note | extras (token=gloss; …)
 ส่ง | ช่วย ส่ง น้ำ ให้ หน่อย ครับ | Could you pass me the water, please? | ส่ง "send" is also used for passing things at the table. |
-รับ | ฉัน ต้อง ไป รับ ลูก ที่ โรงเรียน | I have to go and pick up my kids at school. | ไปรับ "go and pick (someone) up". |
+รับ | ฉัน ต้อง ไป รับ ลูก ที่ โรงเรียน | I have to go and pick up my kids at school. |  | 
 พา | ฉัน อยาก พา คุณ ไป กิน อาหาร เย็น | I want to take you out for dinner. | อาหารเย็น "dinner", literally "evening food". |
 ถือ | ถือ ให้ หน่อย ได้ ไหม | Could you hold this for me? |  |
 วาง | วาง หนังสือ ลง ก่อน ค่ะ | Put the book down first. | |
@@ -16,7 +16,7 @@
 ปาก | เปิด ปาก หน่อย ครับ | Open your mouth, please. | |
 มือ | มือ ของ เธอ สวย มาก | Her hands are very beautiful. |  |
 หัว | หัว ปลา กิน ได้ ไหม คะ | Can you eat the fish head? | |
-หน้า | รถ อยู่ หน้า บ้าน | The car is in front of the house. | หน้า here means "in front of"; it also means "face" and "next" (เดือนหน้า "next month"). |
+หน้า | รถ อยู่ หน้า บ้าน | The car is in front of the house. | หน้า here means "in front of". | 
 พี่ชาย | ผม มี พี่ชาย หนึ่ง คน ครับ | I have one older brother. |  |
 พี่สาว | เขา เป็น พี่สาว ผม | She's my older sister. |  |
 น้องชาย | เขา เป็น น้องชาย ผม | He's my younger brother. |  |
@@ -36,16 +36,16 @@
 เก้าอี้ | ขอ เก้าอี้ อีก หนึ่ง ตัว ค่ะ | One more chair, please. | ตัว is the classifier for chairs and tables. |
 เตียง | เขา นอน อยู่ บน เตียง | He's sleeping on the bed. |  |
 หน้าต่าง | ผม ขอ เปิด หน้าต่าง ได้ ไหม | May I open the window? |  |
-ไฟ | ช่วย เปิด ไฟ หน่อย ครับ | Could you turn on the light, please? | เปิดไฟ "turn on the light". |
+ไฟ | ช่วย เปิด ไฟ หน่อย ครับ | Could you turn on the light, please? |  | 
 แอร์ | อย่า ลืม ปิด แอร์ นะ | Don't forget to turn off the air conditioning. |  |
 ตู้เย็น | มี น้ำ ใน ตู้เย็น ครับ | There's water in the fridge. | |
 นม | ผม ขอ กาแฟ ใส่ นม | I'd like a coffee with milk. |  |
 น้ำแข็ง | ฉัน ไม่ เอา น้ำแข็ง | I don't want ice. |  |
-ขวด | ผม ซื้อ นม สอง ขวด | I bought two bottles of milk. | ขวด is also the classifier for bottles. |
+ขวด | ผม ซื้อ นม สอง ขวด | I bought two bottles of milk. |  | 
 กุ้ง | ฉัน ไม่ ชอบ กิน กุ้ง | I don't like eating shrimp. |  |
 เนื้อ | เขา ไม่ กิน เนื้อ | He doesn't eat meat. | On its own เนื้อ often means beef. |
 ก๋วยเตี๋ยว | ก๋วยเตี๋ยว ร้าน นี้ อร่อย มาก ครับ | The noodles at this place are very good. | |
-ชาม | ขอ ก๋วยเตี๋ยว สอง ชาม ค่ะ | Two bowls of noodles, please. | ชาม is also the classifier for bowls. |
+ชาม | ขอ ก๋วยเตี๋ยว สอง ชาม ค่ะ | Two bowls of noodles, please. |  | 
 น้ำตาล | ฉัน ขอ น้ำตาล หน่อย ค่ะ | Could I have some sugar, please? |  |
 เค็ม | อาหาร นี้ เค็ม ไป หน่อย ครับ | This food is a bit too salty. | …ไปหน่อย "a bit too …". |
 เปรี้ยว | มัน เปรี้ยว ไหม | Is it sour? |  |
@@ -54,7 +54,7 @@
 กล้วย | กล้วย หนึ่ง ลูก เท่าไหร่ คะ | How much is one banana? | ลูก is the classifier for many fruits. |
 มะม่วง | มะม่วง ลูก นี้ หวาน | This mango is sweet. | ลูก is the classifier for many fruits. |
 ส้ม | ฉัน ซื้อ ส้ม มา จาก ตลาด ค่ะ | I bought oranges at the market. | |
-ทอด | เธอ กำลัง ทำ ไก่ ทอด | She's making fried chicken. | ไก่ทอด "fried chicken": the cooking word follows the food. |
+ทอด | เธอ กำลัง ทำ ไก่ ทอด | She's making fried chicken. | The cooking word follows the food. | 
 ผัด | แม่ ผัด ผัก ให้ ลูก กิน ค่ะ | Mum stir-fries vegetables for the kids. | |
 ข้าวผัด | ฉัน ทำ ข้าวผัด ได้ | I can make fried rice. |  |
 ผัดไทย | ฉัน อยาก กิน ผัดไทย | I want to eat pad thai. |  |
@@ -80,7 +80,7 @@
 ตรงนั้น | มี ร้านกาแฟ อยู่ ตรงนั้น | There's a coffee shop over there. |  |
 เดินทาง | คุณ จะ เดินทาง วัน ไหน | What day are you travelling? |  |
 หนังสือเดินทาง | ขอ ดู หนังสือเดินทาง หน่อย ครับ | May I see your passport? | |
-เที่ยว | คุณ ไป เที่ยว กับ ใคร | Who did you go on the trip with? | ไปเที่ยว "go out for fun, go on a trip". |
+เที่ยว | คุณ ไป เที่ยว กับ ใคร | Who did you go on the trip with? |  | 
 ทะเล | บ้าน ฉัน อยู่ ใกล้ ทะเล | My house is near the sea. |  |
 ภูเขา | เรา ไป เที่ยว ภูเขา กัน ดี ไหม ครับ | Shall we take a trip to the mountains? |  |
 แม่น้ำ | คุณ เห็น แม่น้ำ ตรงนั้น ไหม ครับ | Do you see the river over there? |  |
@@ -109,7 +109,7 @@
 ฟ้า | วันนี้ ฟ้า สวย มาก ครับ | The sky is beautiful today. | |
 กางเกง | ฉัน ลอง กางเกง ตัว นี้ ได้ ไหม | Can I try these trousers on? | ตัว is the classifier for clothes. |
 รองเท้า | รองเท้า อยู่ ที่ไหน | Where are the shoes? |  |
-คู่ | รองเท้า คู่ ไหน เป็น ของ คุณ | Which pair of shoes is yours? | คู่ is also the classifier for pairs. |
+คู่ | รองเท้า คู่ ไหน เป็น ของ คุณ | Which pair of shoes is yours? |  | 
 หมวก | เอา หมวก ไป ด้วย นะ | Take a hat with you. |  |
 กระเป๋า | ข้างใน กระเป๋า มี อะไร | What's inside the bag? |  |
 ผม#hair | ผม#hair เธอ สวย จัง ครับ | Her hair is so beautiful. | Here ผม means "hair", not "I". |
@@ -125,7 +125,7 @@
 ปวด | ฉัน ปวด ท้อง | I have a stomach ache. | ปวดท้อง "stomach ache". |
 ป่วย | วันนี้ ฉัน รู้สึก ป่วย | I feel sick today. |  |
 ไข้ | ลูกชาย ของ ฉัน เป็น ไข้ | My son has a fever. | เป็นไข้ "have a fever". |
-ยา | อย่า ลืม กิน ยา หลัง อาหาร | Don't forget to take your medicine after meals. | กินยา "take medicine", literally "eat medicine". |
+ยา | อย่า ลืม กิน ยา หลัง อาหาร | Don't forget to take your medicine after meals. | Literally "eat medicine". | 
 แก่ | พ่อแม่ ของ ฉัน แก่ แล้ว | My parents are old now. |  |
 หนุ่ม | ตอนนั้น พ่อ ยัง หนุ่ม อยู่ ครับ | Back then my father was still young. | |
 สาว | ตอนนั้น แม่ ยัง สาว อยู่ ค่ะ | Back then my mother was still young. | |
@@ -192,7 +192,7 @@
 ต่อไป | คน ต่อไป คือ ใคร | Who's next? |  |
 น่ะ | ฉัน น่ะ ไม่ ชอบ กาแฟ | Me, I don't like coffee. | น่ะ puts casual emphasis on ฉัน. |
 หรอก | มัน ไม่ ยาก หรอก | It's not that hard, really. |  |
-แก | แก ทำ อะไร อยู่ | What are you up to? | แก is very casual, only between close friends. |
+แก | แก ทำ อะไร อยู่ | What are you up to? |  | 
 พอ | ฉัน มี เงิน ไม่ พอ | I don't have enough money. |  |
 เถอะ | กลับ เข้า บ้าน กัน เถอะ | Let's go back inside. |  |
 เปล่า | เปล่า ครับ _ ผม ไม่ ได้ ไป | No, I didn't go. | ไม่ได้ before a verb means "didn't". |

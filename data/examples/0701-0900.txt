@@ -8,13 +8,13 @@
 ชนิด | คุณ ชอบ ผลไม้ ชนิด ไหน | What kind of fruit do you like? | ชนิด is also its own classifier: ผลไม้ชนิดไหน "which kind of fruit". |
 แทน | วันนี้ ผม ทำงาน แทน เพื่อน ครับ | Today I'm working in my friend's place. | |
 หัวใจ | หมอ ดู หัวใจ ของ ผม ครับ | The doctor checked my heart. | |
-ฝาก | ผม ไป ฝาก เงิน ที่ ธนาคาร ครับ | I'm going to deposit money at the bank. | ฝากเงิน "deposit money". |
-รวม | รวม กัน เท่าไหร่ คะ | How much is it altogether? | รวมกัน "altogether". |
+ฝาก | ผม ไป ฝาก เงิน ที่ ธนาคาร ครับ | I'm going to deposit money at the bank. |  | 
+รวม | รวม กัน เท่าไหร่ คะ | How much is it altogether? |  | 
 ไม่ค่อย | ไม่ _ ฉัน ไม่ค่อย ยุ่ง | No, I'm not that busy. | |
 ปัจจุบัน | ปัจจุบัน เขา อยู่ ที่ ต่างประเทศ ค่ะ | At present she lives abroad. | |
 ลึก | น้ำ ลึก ไหม | Is the water deep? | |
 อย่างน้อย | คุณ มี อย่างน้อย สาม ทาง เลือก | You have at least three options. | ทางเลือก "option, choice". |
-ไหว | ฉัน เดิน ไม่ ไหว แล้ว | I can't walk any more. | ไม่ไหว "can't manage any more". |
+ไหว | ฉัน เดิน ไม่ ไหว แล้ว | I can't walk any more. |  | 
 หวัง | ผม หวัง ว่า เขา จะ มา | I hope he comes. | |
 ชาว | ชาว ไทย ชอบ กิน เผ็ด ค่ะ | Thai people like spicy food. | |
 รายงาน | คุณ ได้ อ่าน รายงาน นี้ หรือ ยัง | Have you read this report yet? | |
@@ -46,18 +46,18 @@
 ร่วม | เรา จะ ยินดี เมื่อ คุณ เข้า ร่วม กับ เรา | We'll be glad when you join us. | เข้าร่วม "join; take part". |
 เพื่อนร่วมงาน | ผม มี เพื่อนร่วมงาน หลาย คน | I have many colleagues. | |
 สงคราม | สงคราม จบ แล้ว | The war is over. | |
-คอ | ผม เจ็บ คอ มา สอง วัน แล้ว ครับ | I've had a sore throat for two days. | เจ็บคอ "sore throat". |
+คอ | ผม เจ็บ คอ มา สอง วัน แล้ว ครับ | I've had a sore throat for two days. |  | 
 ย้าย | คุณ ย้าย มา ที่นี่ เมื่อไหร่ | When did you move here? | ย้ายมา "move (to) here". |
 กลาง | ผม ขอ นอน ตรง กลาง ได้ ไหม ครับ | Can I sleep in the middle? | ตรงกลาง "in the middle". |
 เบา | กระเป๋า นี้ เบา มาก ค่ะ | This bag is very light. | |
-ก็ได้ | ซื้อ อะไร ก็ได้ ที่#which คุณ ต้องการ | Buy whatever you want. | อะไรก็ได้ "anything, whatever". |
+ก็ได้ | ซื้อ อะไร ก็ได้ ที่#which คุณ ต้องการ | Buy whatever you want. |  | 
 คัน | คุณ มี รถ กี่ คัน | How many cars do you have? | |
 เจ้านาย | ตอนนี้ ฉัน เป็น เจ้านาย ของ คุณ | I'm your boss now. | |
 ประเภท | หนัง ประเภท นี้ ผม ไม่ ชอบ ครับ | I don't like this type of film. | |
-อารมณ์ | วันนี้ เขา อารมณ์ ดี ค่ะ | She's in a good mood today. | อารมณ์ดี "in a good mood". |
+อารมณ์ | วันนี้ เขา อารมณ์ ดี ค่ะ | She's in a good mood today. |  | 
 ชุด | ชุด ของ คุณ สวย มาก | Your outfit is lovely. | |
 ฉบับ | รายงาน หลาย ฉบับ หาย ไป | Several reports have gone missing. | |
-มัก | ผม มัก จะ อาบน้ำ ตอน กลางคืน | I usually shower at night. | มักจะ "usually". |
+มัก | ผม มัก จะ อาบน้ำ ตอน กลางคืน | I usually shower at night. |  | 
 ดึง | ประตู นี้ ต้อง ดึง ครับ | You have to pull this door. | |
 ข้อมูล | ข้อมูล นี้ ถูกต้อง ไหม | Is this information correct? | |
 รัฐบาล | พวกเขา ทำงาน ให้ รัฐบาล | They work for the government. | |
@@ -79,9 +79,9 @@
 พี่น้อง | เขา ไม่ มี พี่น้อง | He has no brothers or sisters. | |
 ที่อยู่ | กรุณา บอก ที่อยู่ ของ คุณ ได้ ไหม | Could you tell me your address, please? | |
 อืม | อืม _ ก็ ดี นะ | Hmm, that's nice. | |
-แถว | แถว นี้ มี ร้านอาหาร ไหม คะ | Is there a restaurant around here? | แถวนี้ "around here". |
+แถว | แถว นี้ มี ร้านอาหาร ไหม คะ | Is there a restaurant around here? |  | 
 เตรียม | แม่ กำลัง เตรียม อาหาร เย็น | Mum is getting dinner ready. | |
-แพ้ | วันนี้ เรา แพ้ อีก แล้ว ครับ | We lost again today. | แพ้ also means "allergic to": แพ้กุ้ง. |
+แพ้ | วันนี้ เรา แพ้ อีก แล้ว ครับ | We lost again today. |  | 
 แตกต่าง | ความคิด คุณ แตกต่าง จาก ผม | Your ideas are different from mine. | แตกต่างจาก "different from". |
 ใจเย็น | ใจเย็น ๆ นะ ครับ | Calm down. | |
 หมายความ | หมายความ ว่า อะไร คะ | What does that mean? | |
@@ -116,7 +116,7 @@
 เลว | เขา เป็น คน เลว ค่ะ | He's a bad person. | |
 กระโดด | ม้า กำลัง จะ กระโดด | The horse is about to jump. | |
 ผู้คน | ผู้คน มากมาย มา ที่ วัด ค่ะ | Lots of people come to the temple. | |
-โดน | น้อง โดน แม่ ตี ครับ | My little brother got hit by Mum. | Casual passive: โดนตี "got hit". |
+โดน | น้อง โดน แม่ ตี ครับ | My little brother got hit by Mum. |  | 
 หยิบ | กรุณา หยิบ ปากกา ให้ ผม ได้ ไหม ครับ | Could you pick up the pen for me, please? | |
 พื้น | พื้น ห้อง สกปรก | The floor of the room is dirty. | |
 นาฬิกา | นาฬิกา ของ ผม หาย ครับ | My watch is missing. | |
@@ -154,13 +154,13 @@
 ผี | คุณ เชื่อ เรื่อง ผี ไหม | Do you believe in ghosts? | |
 สงบ | ตอนนี้ ทุก อย่าง เงียบ สงบ | Everything is quiet and peaceful now. | เงียบสงบ "quiet and peaceful". |
 รุ่น | โทรศัพท์ รุ่น นี้ ใหม่ ที่สุด ค่ะ | This phone model is the newest. | |
-รบกวน | ฉัน ไม่ อยาก รบกวน คุณ | I don't want to bother you. | ขอรบกวนหน่อย is the polite way to get someone's attention. |
+รบกวน | ฉัน ไม่ อยาก รบกวน คุณ | I don't want to bother you. |  | 
 หมายเลข | หมายเลข ห้อง ของ คุณ คือ อะไร | What's your room number? | |
 พยาบาล | แม่ เป็น พยาบาล | My mother is a nurse. | |
 แยก | เรา แยก กัน ที่ สถานี ค่ะ | We split up at the station. | |
 อาศัย | ฉัน อาศัย อยู่ กับ น้องสาว | I live with my younger sister. | อาศัยอยู่ "live (in, with)". |
 ส่วนตัว | นี่ เป็น เรื่อง ส่วนตัว ค่ะ | This is a private matter. | |
-ต้อนรับ | ยินดี ต้อนรับ | Welcome! | ยินดีต้อนรับ is the standard "Welcome". |
+ต้อนรับ | ยินดี ต้อนรับ | Welcome! |  | 
 ทัน | ผม ไป ไม่ ทัน รถไฟ ครับ | I didn't make the train. | ไม่ทัน "not in time". |
 กฎ | เรา จำเป็น ต้อง ทำ ตาม กฎ | We have to follow the rules. | ทำตามกฎ "follow the rules". |
 สมาชิก | ฉัน เป็น สมาชิก ของ ที่นี่ | I'm a member here. | |
@@ -198,5 +198,5 @@
 มีด | คุณ มี มีด สำหรับ ตัด นี่ ไหม | Do you have a knife to cut this with? | |
 คะแนน | ผม ได้ คะแนน ดี ครับ | I got a good score. | |
 ที่รัก | ที่รัก _ กลับ บ้าน กี่ โมง | Honey, what time are you coming home? | |
-ทาน | คุณ ทาน อะไร มา คะ | What did you eat? | ทาน is politer than กิน. |
+ทาน | คุณ ทาน อะไร มา คะ | What did you eat? |  | 
 รับประทาน | คุณ อยาก รับประทาน อะไร ครับ | What would you like to eat? | Formal, as a waiter would say. |

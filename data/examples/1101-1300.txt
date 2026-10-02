@@ -12,10 +12,10 @@
 กระต่าย | ฉัน อยาก เลี้ยง กระต่าย | I want to keep a rabbit. |  |
 ติดตาม | ผม ติดตาม ข่าว ทุก เช้า ครับ | I follow the news every morning. | |
 ล้ม | ต้นไม้ ล้ม ลง | The tree fell down. |  |
-นิสัย | เขา นิสัย ดี มาก ครับ | He's a really good person. | นิสัยดี is literally "good character". |
+นิสัย | เขา นิสัย ดี มาก ครับ | He's a really good person. | Literally "good character". | 
 ทีม | ทีม ของ เรา มี ห้า คน | There are five people in our team. |  |
 ประทับใจ | ผม ประทับใจ อาหาร ที่ ร้าน นี้ มาก ครับ | I was really impressed by the food at this restaurant. | |
-ประโยชน์ | คอมพิวเตอร์ มี ประโยชน์ หลาย อย่าง | Computers are useful in many ways. | มีประโยชน์ "useful". |
+ประโยชน์ | คอมพิวเตอร์ มี ประโยชน์ หลาย อย่าง | Computers are useful in many ways. |  | 
 บ่น | คุณ บ่น ตลอด | You're always complaining. |  |
 เผา | เขา เผา ใบไม้ ข้างหลัง บ้าน ครับ | He burns leaves behind the house. | |
 ถุง | คุณ ใส่ มัน ลง ใน ถุง ได้ ไหม | Can you put it in a bag? |  |
@@ -23,7 +23,7 @@
 รู้ตัว | เขา ไม่ รู้ตัว ว่า พูด เสียง ดัง ค่ะ | He didn't realise he was talking loudly. | |
 ทะเลาะ | พ่อแม่ ผม กำลัง ทะเลาะ กัน | My parents are quarrelling. |  |
 กล้อง | ทุก คน มอง กล้อง หน่อย | Everyone, look at the camera, please. |  |
-สวม | ผู้ชาย สวม หมวก | The man is wearing a hat. | สวม is more formal than ใส่. |
+สวม | ผู้ชาย สวม หมวก | The man is wearing a hat. |  | 
 เรียนรู้ | นี่ เป็น วิธี ที่#which ดี มาก ใน การ เรียนรู้ ภาษา | This is a very good way to learn a language. |  |
 เม็ด | กิน ยา สอง เม็ด ก่อน นอน | Take two pills before bed. |  |
 เจ็บปวด | ความรัก ทำให้ เจ็บปวด ได้ ค่ะ | Love can be painful. | |
@@ -55,10 +55,10 @@
 กำหนด | คุณ กำหนด วัน แต่งงาน หรือ ยัง | Have you set a wedding date yet? |  |
 ถัง | ถัง น้ำ อยู่ ข้างหลัง บ้าน ค่ะ | The water tank is behind the house. | |
 ดุ | หมา ดุ ไหม | Is the dog fierce? | ดุ also means "to scold". |
-เบอร์ | นี่ คือ เบอร์ โทร ของ ฉัน | This is my phone number. | เบอร์โทร "phone number". |
+เบอร์ | นี่ คือ เบอร์ โทร ของ ฉัน | This is my phone number. |  | 
 ชื่อเสียง | เขา เป็น หมอ ที่#which มี ชื่อเสียง | He's a famous doctor. | มีชื่อเสียง "famous". |
 ความผิด | มัน ไม่ ใช่ ความผิด ของ คุณ | It's not your fault. |  |
-สุนัข | คุณ มี สุนัข ไหม ครับ | Do you have a dog? | สุนัข is the formal word used on signs; in speech people say หมา. |
+สุนัข | คุณ มี สุนัข ไหม ครับ | Do you have a dog? | Common on signs. | 
 เทียน | ผม จุด เทียน | I lit a candle. | จุดเทียน "light a candle". |
 บัญชี | ผม ต้อง เปิด บัญชี ธนาคาร | I need to open a bank account. |  |
 ไว้ใจ | คุณ ไว้ใจ เขา ไหม | Do you trust him? |  |
@@ -72,9 +72,9 @@
 กำแพง | กำแพง บ้าน นี้ สูง มาก | The wall around this house is very high. |  |
 เพศ | กรุณา เขียน ชื่อ อายุ และ เพศ ครับ | Please write your name, age and sex. | |
 สุดยอด | อาหาร ที่นี่ สุดยอด เลย ครับ | The food here is awesome. | |
-ไหม้ | คุณ ทำ ไข่ ดาว ไหม้ แล้ว | You've burnt the fried egg. | ไหม้ has a falling tone; the question word ไหม is rising. ไข่ดาว "fried egg". |
+ไหม้ | คุณ ทำ ไข่ ดาว ไหม้ แล้ว | You've burnt the fried egg. | ไข่ดาว "fried egg". | 
 นักเขียน | เขา เป็น นักเขียน ที่#which มี ชื่อเสียง ค่ะ | She's a famous writer. | |
-ขณะ | เรา ร้องเพลง ขณะ เดิน ป่า | We sang while hiking in the forest. | ขณะ "while" links two actions; ในขณะที่ is the fuller form. |
+ขณะ | เรา ร้องเพลง ขณะ เดิน ป่า | We sang while hiking in the forest. | ขณะ links two actions happening at the same time. | 
 เอกสาร | เอกสาร ของ คุณ ยัง ไม่ ครบ | Your documents aren't complete yet. |  |
 สนาม | ลูก วัว กำลัง วิ่ง ใน สนาม | The calf is running in the field. | ลูกวัว "calf", literally "child cow". |
 ชุมชน | ชุมชน นี้ สงบ มาก ค่ะ | This community is very peaceful. | |
@@ -82,14 +82,14 @@
 ขุด | หมา ขุด ดิน ใน สวน ค่ะ | The dog dug up the soil in the garden. | |
 ฝั่ง | บ้าน ฉัน อยู่ ริม ฝั่ง แม่น้ำ | My house is on the bank of the river. | ฝั่งแม่น้ำ "river bank". |
 ขั้นตอน | ขั้นตอน แรก คือ ล้าง ผัก ค่ะ | The first step is to wash the vegetables. | |
-หลง | ฉัน คิด ว่า เรา หลง ทาง | I think we're lost. | หลงทาง "get lost". |
+หลง | ฉัน คิด ว่า เรา หลง ทาง | I think we're lost. |  | 
 คนไข้ | ฉัน มี นัด กับ คนไข้ | I have an appointment with a patient. |  |
 ท้องฟ้า | มี ดาว มากมาย บน ท้องฟ้า | There are lots of stars in the sky. |  |
 รูปร่าง | เขา รูปร่าง สูง และ ผอม ค่ะ | He's tall and thin. | Literally "his figure is tall and thin". |
 กระจก | เธอ มอง ตัวเอง ใน กระจก ค่ะ | She looked at herself in the mirror. | |
 ตัวเลข | ตัวเลข ใน รายงาน ไม่ ถูกต้อง ครับ | The figures in the report are wrong. | |
 แผล | แสดง แผล ให้ ผม ดู หน่อย | Show me the wound, please. |  |
-ดับ | เทียน ดับ ไป แล้ว | The candle has gone out. | ไฟดับ "power cut". |
+ดับ | เทียน ดับ ไป แล้ว | The candle has gone out. |  | 
 มัด | เขา มัด หนังสือพิมพ์ ด้วย เชือก ค่ะ | She tied the newspapers up with string. | |
 แตะ | กรุณา อย่า แตะ มัน | Please don't touch it. |  |
 ลาออก | เธอ ลาออก เมื่อวาน นี้ | She resigned yesterday. |  |
@@ -112,7 +112,7 @@
 หัวข้อ | หัวข้อ วันนี้ คือ อะไร คะ | What's today's topic? | |
 เงา | เด็ก กลัว เงา ของ ตัวเอง ครับ | The child is afraid of his own shadow. | |
 เล็บ | เล็บ ยาว แล้ว _ ต้อง ตัด ค่ะ | My nails are long; I need to cut them. | |
-ภาพยนตร์ | ภาพยนตร์ เรื่อง นี้ ยาว สาม ชั่วโมง ครับ | This film is three hours long. | In speech people say หนัง. |
+ภาพยนตร์ | ภาพยนตร์ เรื่อง นี้ ยาว สาม ชั่วโมง ครับ | This film is three hours long. |  | 
 เปิดเผย | เขา ไม่ เปิดเผย ชื่อ จริง ค่ะ | He didn't reveal his real name. | |
 ลบ | ผม ลบ ข้อความ นั้น แล้ว ครับ | I've deleted that message. | |
 คุก | โจร ติด คุก ห้า ปี ค่ะ | The robber went to prison for five years. | ติดคุก "be in jail". |
@@ -124,7 +124,7 @@
 แกะ | มี ลูก แกะ สิบ ตัว ใน สนาม | There are ten lambs in the field. | ลูกแกะ "lamb", literally "child sheep". |
 ถั่ว | ผม แพ้ ถั่ว ครับ | I'm allergic to nuts. | แพ้ also means "to be allergic to". |
 ว่ายน้ำ | คุณ ว่ายน้ำ ได้ ไหม | Can you swim? | ว่ายน้ำเป็น, with เป็น "know how to", is also common. |
-วาด | คุณ วาด รูป เก่ง | You're good at drawing. | วาดรูป "draw a picture". |
+วาด | คุณ วาด รูป เก่ง | You're good at drawing. |  | 
 เป่า | เป่า ก่อน กิน นะ _ ร้อน ครับ | Blow on it before you eat; it's hot. | |
 แวะ | เรา ต้อง แวะ พัก ที่ กรุงเทพ ก่อน | We have to stop over in Bangkok first. | แวะพัก "stop over, take a break on the way". |
 กิโลเมตร | เขา วิ่ง สิบ กิโลเมตร ทุก วัน | He runs ten kilometres every day. |  |
@@ -133,7 +133,7 @@
 ห่อ | เรา จะ ห่อ ของขวัญ ให้ คุณ | We'll wrap the gift for you. |  |
 ปลูก | เธอ ปลูก ดอกไม้ ใน สวน | She grows flowers in the garden. |  |
 ทดสอบ | พรุ่งนี้ ครู จะ ทดสอบ คำ ใหม่ ค่ะ | Tomorrow the teacher will test us on the new words. | |
-ย่าง | พ่อ กำลัง ย่าง ไก่ | Dad is grilling chicken. | With the verb after the noun, ไก่ย่าง is "grilled chicken". |
+ย่าง | พ่อ กำลัง ย่าง ไก่ | Dad is grilling chicken. | Here ย่าง is the verb: "grill (the chicken)". | 
 ตรงข้าม | ธนาคาร อยู่ ตรงข้าม โรงเรียน ค่ะ | The bank is opposite the school. | |
 ปรับปรุง | เรา ต้อง ปรับปรุง บริการ ให้ ดี ขึ้น ครับ | We need to improve the service. | |
 พัง | โต๊ะ นี้ พัง | This table is broken. |  |
@@ -153,7 +153,7 @@
 เอ็ด | ฉัน จะ กลับ มา สิบ เอ็ด โมง เช้า | I'll be back at eleven in the morning. | เอ็ด replaces หนึ่ง at the end of 11, 21, 31 and so on. |
 กลายเป็น | เธอ กลายเป็น นักร้อง ที่#which มี ชื่อเสียง | She became a famous singer. |  |
 เผื่อ | เอา เสื้อ หนา ไป ด้วย เผื่อ หนาว นะ คะ | Take a thick jacket in case it gets cold. | |
-อรุณสวัสดิ์ | อรุณสวัสดิ์ ทุก คน ครับ | Good morning, everyone. | Most people simply say สวัสดี. |
+อรุณสวัสดิ์ | อรุณสวัสดิ์ ทุก คน ครับ | Good morning, everyone. |  | 
 ราตรีสวัสดิ์ | ราตรีสวัสดิ์ ค่ะ _ ฝัน ดี นะ | Good night, sweet dreams. | ฝันดี "sweet dreams". |
 ฮัลโหล | ฮัลโหล _ สมชาย อยู่ ไหม ครับ | Hello, is Somchai there? | |
 ไหว้ | ผู้หญิง ไทย ไหว้ พระ | A Thai woman wais a monk. | ไหว้พระ: paying respect to a monk or a Buddha image. |

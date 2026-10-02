@@ -119,9 +119,12 @@ def build_notes(require_audio: bool = True) -> list[dict]:
         # Tone chips and rules.
         chips, rules = [], []
         for s in p['syllables']:
-            chips.append(f'<span class="syl"><span class="syl-thai thai">{e(s["thai"])}</span>'
-                         f'<span class="syl-roman">{e(s["roman"])}</span>'
-                         f'<span class="syl-tone">{contour(s["tone"])}{e(s["tone"])}</span></span>')
+            klass = {'mid': 'middle class', 'high': 'high class', 'low': 'low class'}.get(s.get('klass'), '')
+            if s.get('rule', '').startswith('Leading'):
+                klass += ' (leading)'
+            chips.append(f'<span class="syl" title="{e(s["roman"])}"><span class="syl-thai thai">{e(s["thai"])}</span>'
+                         f'<span class="syl-tone">{contour(s["tone"])}{e(s["tone"])}</span>'
+                         f'<span class="syl-class">{e(klass)}</span></span>')
             if s['rule']:
                 verdict = '' if s['regular'] else ' Irregular: the dictionary tone is ' + s['tone'] + '.'
                 rules.append(f'<li><span class="thai">{e(s["thai"])}</span> {e(s["rule"])}{e(verdict)}</li>')
@@ -172,8 +175,26 @@ def build_notes(require_audio: bool = True) -> list[dict]:
         else:
             frequency = 'Outside the 6,000 ranked candidates; included as everyday vocabulary.'
         wiki = 'https://en.wiktionary.org/wiki/' + x.thai + '#Thai'
-        credits = (f'Pronunciation: <a href="{e(wiki)}">Wiktionary</a> (CC BY-SA 4.0)'
-                   + (f'; {e(p["source"].replace("Wiktionary, ", ""))}' if 'composed' in p['source'] else '') + '.')
+        if sentence_audio and sentence_audio['type'] == 'human' and sentence_audio['provider'] == 'Lingopolo':
+            example_source = 'Lingopolo'
+            example_credit = f'Example: <a href="{e(sentence_audio["source_url"])}">Lingopolo</a> (CC BY-NC-SA 4.0); translation ours'
+        elif sentence_audio and sentence_audio['type'] == 'human' and sentence_audio['provider'] == 'Tatoeba':
+            example_source = 'Tatoeba'
+            example_credit = f'Example: <a href="{e(sentence_audio["source_url"])}">Tatoeba</a> (CC BY 2.0 FR); translation ours'
+        else:
+            example_source = 'authored'
+            example_credit = 'Example written for this deck (CC BY-SA 4.0)'
+
+        def audio_credit(name, record):
+            if not record:
+                return ''
+            if record['type'] == 'synthetic':
+                return f'{name} audio: synthetic, Microsoft Edge TTS {e(record["voice"])}'
+            return f'{name} audio: {e(record["attribution"])} ({e(record["licence"])})'
+        credits = '. '.join(filter(None, [
+            f'Pronunciation: <a href="{e(wiki)}">Wiktionary</a> (CC BY-SA 4.0)'
+            + (f', {e(p["source"].replace("Wiktionary, ", ""))}' if 'composed' in p['source'] else ''),
+            example_credit, audio_credit('Word', word_audio), audio_credit('Sentence', sentence_audio)])) + '.'
         alternates = ', '.join(p['alternates'])
         notes.append({
             'id': x.id, 'position': x.position, 'thai': x.thai, 'pos': x.pos, 'pos_name': x.pos_name,
@@ -188,7 +209,7 @@ def build_notes(require_audio: bool = True) -> list[dict]:
             'word_audio_label': word_label, 'sentence_audio_label': sentence_label,
             'word_audio_label_plain': word_label_plain, 'sentence_audio_label_plain': sentence_label_plain,
             'frequency': frequency, 'candidate_rank': int(cand['rank']) if cand else None,
-            'credits_html': credits, 'example_file': x.example_file,
+            'credits_html': credits, 'example_file': x.example_file, 'example_source': example_source,
             'speaker': 'male' if {base(t) for t in tokens} & {'ผม', 'ครับ'} else
                        'female' if {base(t) for t in tokens} & {'ค่ะ', 'คะ', 'ดิฉัน'} else 'neutral'})
     return notes
