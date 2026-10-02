@@ -1,0 +1,10 @@
+# Word-specific pronunciation overrides and notes (applied after Wiktionary data).
+# Keys: Thai headword (plain spelling). Allowed fields: paiboon, rtgs, ipa, respelling, note.
+# Composed words (no Wiktionary entry of their own) are built automatically from their
+# longest Wiktionary parts; list them here only when that result needs a note or a fix.
+ใช่ไหม:
+  note: Composed from ใช่ + ไหม. In speech ไหม is usually said mái, so you will hear châi-mái.
+แปรงฟัน:
+  note: Composed from แปรง "brush" + ฟัน "teeth".
+มีความสุข:
+  note: Composed from มี + ความสุข.
