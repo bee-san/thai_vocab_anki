@@ -1,5 +1,7 @@
 # Thai From Zero · 1.5K
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 ## Project status
 
 **Built and released as v1.0.0.** The plan below has been implemented: 1,500 notes, word and sentence audio for every note, light and dark templates, a three-a-day preset, a 30-card pilot, and automated, native-Anki and browser validation. Native-speaker proofreading and phone-app testing are still pending (see [docs/VALIDATION.md](docs/VALIDATION.md)). Progress and decisions are logged in [PROGRESS.md](PROGRESS.md).
